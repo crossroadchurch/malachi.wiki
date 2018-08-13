@@ -1,0 +1,1 @@
+WebSocket connections to the Malachi server are made on port 9001.  This page details the syntax of messages that are sent to and from the server.
