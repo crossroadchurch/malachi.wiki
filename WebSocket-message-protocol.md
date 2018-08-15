@@ -29,10 +29,10 @@ This section details the various requests that clients can make and the correspo
   `params = { "index": n }`
 * **command.move-item**:  
   Move item at index `m` to index `n` in the Service  
-  `params = { "from_index": m, "to_index": n}`
+  `params = { "from-index": m, "to-index": n}`
 * **query.bible-by-text**:  
   Search for the text `t` in the specified Bible version `v`.  
-  `params = { "version": v, "search_text": t }`  
+  `params = { "version": v, "search-text": t }`  
   **Server response:** `result.bible-verses`
 * **query.bible-by-ref**:  
   Search for the reference `r` in the specified Bible version `v`.  
