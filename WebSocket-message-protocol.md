@@ -6,18 +6,43 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
 * All **action** values must be strings
 * All **params** values must be object (empty objects if necessary)
 
-## Requests
+## Client requests
 This section details the various requests that clients can make and the corresponding structure of `params`.
 
-* **command.next-slide**: `params = {}` - Advance to next slide in current item, if possible
-* **command.previous-slide**: `params = {}` - Advance to previous slide in current item, if possible
-* **command.next-item**: `params = {}` - Advance to next item in Service, if possible
-* **command.previous-item**: `params = {}` - Advance to previous item in Service, if possible
+* **command.next-slide**:    
+  Advance to next slide in current item, if possible  
+  `params = {}`
+* **command.previous-slide**:  
+  Advance to previous slide in current item, if possible  
+  `params = {}`
+* **command.next-item**:  
+  Advance to next item in Service, if possible  
+ `params = {}`
+* **command.previous-item**:  
+  Advance to previous item in Service, if possible  
+  `params = {}`
 * **command.add-item**: 
-* **command.remove-item**: `params = { "index": n }` - Remove item at index `n` from the Service
-* **command.move-item**: `params = { "from-index": m, "to-index": n}` - Remove item at index `m` to index `n` in the Service
+* **command.remove-item**:  
+  Remove item at index `n` from the Service  
+  `params = { "index": n }`
+* **command.move-item**:  
+  Move item at index `m` to index `n` in the Service  
+  `params = { "from-index": m, "to-index": n}`
+* **query.bible-by-text**:  
+  Search for the text `t` in the specified Bible version `v`.  
+  `params = { "version": v, "search-for": t }`  
+  **Server response:** `result.bible-verses`
 
-## Responses
-* **update.service-overview-update**: `params = { "items": [item_1, ..., item_n], "item-index": m, "slide-index": n}` - The Service overview has been updated.  `items` contains the titles of the Service items.  The currently selected service item is given by `item-index` and the currently selected slide is given by `slide-index`.
-* **update.slide-index-update**: `params = { "item-index": m, "slide-index": n }` - The selected slide in the current service item has changed
-* **update.item-index-update**: `params = { "item-index": m, "slide-index": n, "item_slides": [slide_1, ..., slide_n] }` - The current service item has changed. `item_slides` is an array of slides for the current service item.
+## Server responses and messages
+* **update.service-overview-update**:  
+  The Service overview has been updated.  `items` contains the titles of the Service items.  The currently selected service item is given by `item-index` and the currently selected slide is given by `slide-index`.  
+  `params = { "items": [item_1, ..., item_n], "item-index": m, "slide-index": n}`
+* **update.slide-index-update**:  
+  The selected slide in the current service item has changed.  
+  `params = { "item-index": m, "slide-index": n }`
+* **update.item-index-update**:  
+  The current service item has changed. `item_slides` is an array of slides for the current service item.  
+  `params = { "item-index": m, "slide-index": n, "item_slides": [slide_1, ..., slide_n] }`
+* **result.bible-verses**:  
+  Displays the result of a Bible search performed by the client.  `verses` contains all matching verses, each element being an array of the form `[verse_id, book_name, chapter_no, verse_no, verse_text]`.  `status` is `invalid` if an invalid Bible reference has been entered, `ok` otherwise.  
+  `params = { "verses": [], "status": ok | invalid }`
