@@ -30,7 +30,11 @@ This section details the various requests that clients can make and the correspo
   `params = { "from-index": m, "to-index": n}`
 * **query.bible-by-text**:  
   Search for the text `t` in the specified Bible version `v`.  
-  `params = { "version": v, "search-for": t }`  
+  `params = { "version": v, "search-text": t }`  
+  **Server response:** `result.bible-verses`
+* **query.bible-by-ref**:  
+  Search for the reference `r` in the specified Bible version `v`.  
+  `params = { "version": v, "search-ref": r }`  
   **Server response:** `result.bible-verses`
 
 ## Server responses and messages
@@ -44,5 +48,5 @@ This section details the various requests that clients can make and the correspo
   The current service item has changed. `item_slides` is an array of slides for the current service item.  
   `params = { "item-index": m, "slide-index": n, "item_slides": [slide_1, ..., slide_n] }`
 * **result.bible-verses**:  
-  Displays the result of a Bible search performed by the client.  `verses` contains all matching verses, each element being an array of the form `[verse_id, book_name, chapter_no, verse_no, verse_text]`.  `status` is `invalid` if an invalid Bible reference has been entered, `ok` otherwise.  
-  `params = { "verses": [], "status": ok | invalid }`
+  Displays the result of a Bible search performed by the client.  `verses` contains all matching verses, each element being an array of the form `[verse_id, book_name, chapter_no, verse_no, verse_text]`.  `status` is `invalid-ref` if an invalid Bible reference has been entered, `invalid-version` if an invalid Bible version has been specified, or `ok` otherwise.  
+  `params = { "verses": [], "status": ok | invalid-version | invalid-ref }`
