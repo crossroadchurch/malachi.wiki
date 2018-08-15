@@ -21,7 +21,9 @@ This section details the various requests that clients can make and the correspo
 * **command.previous-item**:  
   Advance to previous item in Service, if possible  
   `params = {}`
-* **command.add-item**: 
+* **command.add-bible-item**:  
+  Adds Bible verse(s) as a new item to the Service, in the specified version between verse_id `m` and `n`  
+   `params = { "version": v, "start-verse": m, "end-verse": n }`
 * **command.remove-item**:  
   Remove item at index `n` from the Service  
   `params = { "index": n }`
