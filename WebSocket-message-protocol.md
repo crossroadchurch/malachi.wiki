@@ -24,6 +24,9 @@ This section details the various requests that clients can make and the correspo
 * **command.add-bible-item**:  
   Adds Bible verse(s) as a new item to the Service, in the specified version between verse_id `m` and `n`  
    `params = { "version": v, "start-verse": m, "end-verse": n }`
+* **command.add-song-item**:  
+  Adds a Song with the specified id as a new item to the Service  
+  `params = { "song-id": id }`
 * **command.remove-item**:  
   Remove item at index `n` from the Service  
   `params = { "index": n }`
@@ -38,6 +41,10 @@ This section details the various requests that clients can make and the correspo
   Search for the reference `r` in the specified Bible version `v`.  
   `params = { "version": v, "search-ref": r }`  
   **Server response:** `result.bible-verses`
+* **query.song-by-text**:  
+  Search for the text `t` in the titles and lyrics of the song database.  
+  `params = { "search-text": t }`  
+  **Server response:** `result.song-titles`
 
 ## Server responses and messages
 * **update.service-overview-update**:  
@@ -50,5 +57,8 @@ This section details the various requests that clients can make and the correspo
   The current service item has changed. `item_slides` is an array of slides for the current service item.  
   `params = { "item-index": m, "slide-index": n, "item_slides": [slide_1, ..., slide_n] }`
 * **result.bible-verses**:  
-  Displays the result of a Bible search performed by the client.  `verses` contains all matching verses, each element being an array of the form `[verse_id, book_name, chapter_no, verse_no, verse_text]`.  `status` is `invalid-ref` if an invalid Bible reference has been entered, `invalid-version` if an invalid Bible version has been specified, or `ok` otherwise.  
+  Provides the result of a Bible search performed by the client.  `verses` contains all matching verses, each element being an array of the form `[verse_id, book_name, chapter_no, verse_no, verse_text]`.  `status` is `invalid-ref` if an invalid Bible reference has been entered, `invalid-version` if an invalid Bible version has been specified, or `ok` otherwise.  
   `params = { "verses": [], "status": ok | invalid-version | invalid-ref }`
+* **result.song-titles**:  
+  Provides the result of a Song search performed by the client.  `songs` contains all matching songs, each element being an array of the form `[song_id, song_title]`.  
+  `params = { "songs": [] }`
