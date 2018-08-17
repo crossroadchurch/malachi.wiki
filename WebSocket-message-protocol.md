@@ -68,7 +68,7 @@ This section details the various requests that clients can make and the correspo
   `params = { "songs": [] }`
 * **result.song-details**:  
   Provides all details about a specified song.  `status` is `invalid-id` if the specified id doesn't exist, `ok` otherwise.  
-  `params = { "status": ok | invalid-id, "song-id": id, "title": str, "author": str, "song-key": str, "transpose-by": int, "parts": str, "verse-order": str, "copyright": str, "song-book-name": str, "song-number": str }`  
+  `params = { "status": ok | invalid-id, "song-data": {"song-id": id, "title": str, "author": str, "song-key": str, "transpose-by": int, "parts": str, "verse-order": str, "copyright": str, "song-book-name": str, "song-number": str }}`  
 `parts` follows the grammar:  
   `<parts> ::= [{"part":"<part-marker>", "data":"<lyrics-chords>"}, ... ]` (JSON array)  
   `<part-marker> ::= v1 | v2 | ... | c1 | c2 | ... | b1 | b2 | ...`  
