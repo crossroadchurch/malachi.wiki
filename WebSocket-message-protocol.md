@@ -68,8 +68,10 @@ This section details the various requests that clients can make and the correspo
   `params = { "songs": [] }`
 * **result.song-details**:  
   Provides all details about a specified song.  `status` is `invalid-id` if the specified id doesn't exist, `ok` otherwise.  
-  `params = { "status": ok | invalid-id, "song-id": id, "title": str, "author": str, "song-key": str, "transpose-by": int, "lyrics-chords": str, "verse-order": str, "copyright": str, "song-book-name": str, "song-number": str }`  
-`lyrics-chords` follows the grammar:  
-  `<lyrics-chords> ::= ((<chord-line><lyric-line>) | <lyric-line>)*`  
+  `params = { "status": ok | invalid-id, "song-id": id, "title": str, "author": str, "song-key": str, "transpose-by": int, "parts": str, "verse-order": str, "copyright": str, "song-book-name": str, "song-number": str }`  
+`parts` follows the grammar:  
+  `<parts> ::= [{"part":"<part-marker>", "data":"<lyrics-chords>"}, ... ]` (JSON array)  
+  `<part-marker> ::= v1 | v2 | ... | c1 | c2 | ... | b1 | b2 | ...`  
+  `<lyrics-chords> ::= ((<chord-line><lyric-line>) | <lyric-line> | "[br]\n")*`  
   `<chord-line> ::= chords spaced to align with lyrics on following line, finishing with "@\n"`  
   `<lyric-line> ::= lyrics padded with # to align with chords, finishing with "\n"`
