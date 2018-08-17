@@ -45,6 +45,10 @@ This section details the various requests that clients can make and the correspo
   Search for the text `t` in the titles and lyrics of the song database.  
   `params = { "search-text": t }`  
   **Server response:** `result.song-titles`
+* **request.full-song**:  
+  Request all data held on the Song with the specified id.  
+  `params = { "song-id": id }`  
+  **Server response:** `result.song-details`
 
 ## Server responses and messages
 * **update.service-overview-update**:  
@@ -62,3 +66,10 @@ This section details the various requests that clients can make and the correspo
 * **result.song-titles**:  
   Provides the result of a Song search performed by the client.  `songs` contains all matching songs, each element being an array of the form `[song_id, song_title]`.  
   `params = { "songs": [] }`
+* **result.song-details**:  
+  Provides all details about a specified song.  `status` is `invalid-id` if the specified id doesn't exist, `ok` otherwise.  
+  `params = { "status": ok | invalid-id, "song-id": id, "title": str, "author": str, "song-key": str, "transpose-by": int, "lyrics-chords": str, "verse-order": str, "copyright": str, "song-book-name": str, "song-number": str }`  
+`lyrics-chords` follows the grammar:  
+  `<lyrics-chords> ::= ((<chord-line><lyric-line>) | <lyric-line>)*`  
+  `<chord-line> ::= chords spaced to align with lyrics on following line, finishing with "@\n"`  
+  `<lyric-line> ::= lyrics padded with # to align with chords, finishing with "\n"`
