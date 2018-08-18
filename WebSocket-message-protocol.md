@@ -15,12 +15,18 @@ This section details the various requests that clients can make and the correspo
 * **command.previous-slide**:  
   Advance to previous slide in current item, if possible  
   `params = {}`
+* **command.goto-slide**:  
+  Advance to slide `n` in current item, if possible  
+  `params = { "index": n }`
 * **command.next-item**:  
   Advance to next item in Service, if possible  
  `params = {}`
 * **command.previous-item**:  
   Advance to previous item in Service, if possible  
   `params = {}`
+* **command.goto-item**:  
+  Advance to item `n` in Service, if possible  
+  `params = { "index": n }`
 * **command.add-bible-item**:  
   Adds Bible verse(s) as a new item to the Service, in the specified version between verse_id `m` and `n`  
    `params = { "version": v, "start-verse": m, "end-verse": n }`
