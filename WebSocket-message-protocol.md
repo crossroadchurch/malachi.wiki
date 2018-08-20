@@ -39,6 +39,9 @@ This section details the various requests that clients can make and the correspo
 * **command.move-item**:  
   Move item at index `m` to index `n` in the Service  
   `params = { "from-index": m, "to-index": n}`
+* **command.set-display-state**:  
+  Change the state of the main display, currently between `on` and `off`.  
+  `params = { "state": "on"|"off" }`
 * **client.set-capo**:  
   Set the capo for this client to `n`.    
   `params = { "capo": n }`  
@@ -70,6 +73,9 @@ This section details the various requests that clients can make and the correspo
 * **update.item-index-update**:  
   The current service item has changed. `cur_item` is a JSON object containing the `type`, `title` and `slides` of the current item and, for Songs, the `played-key`, `verse-order` and `part-counts`.  
   `params = { "item-index": m, "slide-index": n, "current_item": cur_item }`
+* **update.display-state**:  
+  The main screen display state has changed.  This is only sent to main screen client(s).  
+  `params = { "state": "on"|"off" }`
 * **result.bible-verses**:  
   Provides the result of a Bible search performed by the client.  `verses` contains all matching verses, each element being an array of the form `[verse_id, book_name, chapter_no, verse_no, verse_text]`.  `status` is `invalid-ref` if an invalid Bible reference has been entered, `invalid-version` if an invalid Bible version has been specified, or `ok` otherwise.  
   `params = { "verses": [], "status": ok | invalid-version | invalid-ref }`
