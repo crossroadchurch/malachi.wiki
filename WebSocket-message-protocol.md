@@ -63,9 +63,17 @@ This section details the various requests that clients can make and the correspo
   `params = { "song-id": id }`  
   **Server response:** `result.song-details`
 * **request.bible-versions**:  
-  Request all Bible versions that can be used.  
+  Requests all Bible versions that can be used.  
   `params = {}`  
   **Server response:** `result.bible-versions`
+* **request.bible-books**:  
+  Request book names for the specified version of the Bible.  
+  `params = { "version": v }`  
+  **Server response:** `result:bible-books`
+* **request.chapter-structure**:  
+  Request chapter structure for the specified version of the Bible.  
+  `params = { "version": v }`  
+  **Server response: `result.chapter-structure`
 
 ## Server responses and messages
 * **update.service-overview-update**:  
@@ -98,3 +106,9 @@ This section details the various requests that clients can make and the correspo
 * **result.bible-versions**:  
   Provides all valid Bible versions.  
   `params = { "versions": [ version1, ..., version_n ] }`
+* **result.bible-books**:  
+  Provides the book names for a specified version of the Bible.  `status` is `invalid-version` if an invalid version was specified, `ok` otherwise.  
+  `params = { "status": ok | invalid-version, "books": [book1, ..., book_n] }`
+* **result.chapter-structure**:  
+  Provides the chapter structure for a specified version of the Bible.  `status` is `invalid-version` if an invalid version was specified, `ok` otherwise.  
+  `params = { "status": ok | invalid-version, "chapter-structure": [[book1, chapters1], ..., [book_n, chapters_n]] }`
