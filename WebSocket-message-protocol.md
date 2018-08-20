@@ -62,6 +62,10 @@ This section details the various requests that clients can make and the correspo
   Request all data held on the Song with the specified id.  
   `params = { "song-id": id }`  
   **Server response:** `result.song-details`
+* **request.bible-versions**:  
+  Request all Bible versions that can be used.  
+  `params = {}`  
+  **Server response:** `result.bible-versions`
 
 ## Server responses and messages
 * **update.service-overview-update**:  
@@ -91,3 +95,6 @@ This section details the various requests that clients can make and the correspo
   `<lyrics-chords> ::= ((<chord-line><lyric-line>) | <lyric-line> | "[br]\n")*`  
   `<chord-line> ::= chords spaced to align with lyrics on following line, finishing with "@\n"`  
   `<lyric-line> ::= lyrics padded with # to align with chords, finishing with "\n"`
+* **result.bible-versions**:  
+  Provides all valid Bible versions.  
+  `params = { "versions": [ version1, ..., version_n ] }`
