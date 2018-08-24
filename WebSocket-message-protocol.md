@@ -33,6 +33,10 @@ This section details the various requests that clients can make and the correspo
 * **command.add-song-item**:  
   Adds a Song with the specified id as a new item to the Service  
   `params = { "song-id": id }`
+* **command.add-presentation**:  
+  Adds the Presentation at the specified id (if it exists) as a new item to the Service.  The value of `u` should be given relative to the root directory of Malachi (e.g. `./presentations/test.odp`).  
+  `params = { "url": u }`
+
 * **command.remove-item**:  
   Remove item at index `n` from the Service  
   `params = { "index": n }`
@@ -73,7 +77,11 @@ This section details the various requests that clients can make and the correspo
 * **request.chapter-structure**:  
   Request chapter structure for the specified version of the Bible.  
   `params = { "version": v }`  
-  **Server response: `result.chapter-structure`
+  **Server response:** `result.chapter-structure`
+* **request.all-presentations**:  
+  Request all presentations stored in `./presentations/`  
+  `params = {}`  
+  **Server response:** `result.all-presentations`
 
 ## Server responses and messages
 * **update.service-overview-update**:  
@@ -112,3 +120,6 @@ This section details the various requests that clients can make and the correspo
 * **result.chapter-structure**:  
   Provides the chapter structure for a specified version of the Bible.  `status` is `invalid-version` if an invalid version was specified, `ok` otherwise.  
   `params = { "status": ok | invalid-version, "chapter-structure": [[book1, chapters1], ..., [book_n, chapters_n]] }`
+* **result.all-presentations**:  
+  Provides URLs for all presentations saved in `./presentations/`.  The URLs are given relative to the root directory of Malachi (i.e. `.`).  
+  `params = { "urls": [ url1, ..., url_n] }`
