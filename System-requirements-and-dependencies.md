@@ -7,4 +7,5 @@
 * requests `pip install requests`
 * mss `pip install mss`
 * Windows only: win32com.client
+* Linux only: python3-uno `sudo apt-get install python3-uno`
 
