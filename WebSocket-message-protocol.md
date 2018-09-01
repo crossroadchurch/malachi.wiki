@@ -36,7 +36,6 @@ This section details the various requests that clients can make and the correspo
 * **command.add-presentation**:  
   Adds the Presentation at the specified id (if it exists) as a new item to the Service.  The value of `u` should be given relative to the root directory of Malachi (e.g. `./presentations/test.odp`).  
   `params = { "url": u }`
-
 * **command.remove-item**:  
   Remove item at index `n` from the Service  
   `params = { "index": n }`
@@ -46,6 +45,18 @@ This section details the various requests that clients can make and the correspo
 * **command.set-display-state**:  
   Change the state of the main display, currently between `on` and `off`.  
   `params = { "state": "on"|"off" }`
+* **command.new-service**:  
+  Starts a new (blank) Service.  
+  `params = {}`
+* **command.load-service**:  
+  Loads the Service contained in the specified JSON file.  The file is stored in the folder `./services/`, relative to the Malachi root folder.  
+  `params = { "filename": f }`
+* **command.save-service**:  
+  Saves the Service to its JSON file.  
+  `params = {}`
+* **command.save-service-as**:  
+  Saves the Service to the specified JSON file.  The file will be saved in the folder `./services/`, relative to the Malachi root folder.  
+  `params = { "filename": f }`
 * **client.set-capo**:  
   Set the capo for this client to `n`.    
   `params = { "capo": n }`  
@@ -82,6 +93,10 @@ This section details the various requests that clients can make and the correspo
   Request all presentations stored in `./presentations/`  
   `params = {}`  
   **Server response:** `result.all-presentations`
+* **request.all-services**:
+  Request all services stored in `./services/`  
+  `params = {}`  
+  **Server response:** `result.all-services`
 
 ## Server responses and messages
 * **update.service-overview-update**:  
@@ -122,4 +137,7 @@ This section details the various requests that clients can make and the correspo
   `params = { "status": ok | invalid-version, "chapter-structure": [[book1, chapters1], ..., [book_n, chapters_n]] }`
 * **result.all-presentations**:  
   Provides URLs for all presentations saved in `./presentations/`.  The URLs are given relative to the root directory of Malachi (i.e. `.`).  
-  `params = { "urls": [ url1, ..., url_n] }`
+  `params = { "urls": [url1, ..., url_n] }`
+* **result.all-services**:  
+  Provides filenames for all services saved in `./services/`.  
+  `params = { "filenames": [f1, ..., f_n] }`
