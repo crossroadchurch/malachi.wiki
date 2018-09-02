@@ -57,10 +57,12 @@ This section details the various requests that clients can make and the correspo
   **Server response:** `response.load-service`
 * **command.save-service**:  
   Saves the Service to its JSON file.  
-  `params = {}`
+  `params = {}`  
+  **Server response**: `response.save-service`
 * **command.save-service-as**:  
   Saves the Service to the specified JSON file.  The file will be saved in the folder `./services/`, relative to the Malachi root folder.  
-  `params = { "filename": f }`
+  `params = { "filename": f }`  
+  **Server response**: `response.save-service`
 * **client.set-capo**:  
   Set the capo for this client to `n`.    
   `params = { "capo": n }`  
@@ -157,3 +159,6 @@ This section details the various requests that clients can make and the correspo
 * **response.add-presentation**:  
   Response to `command.add-presentation`.  
   `params = { "status": ok | invalid-presentation, "details": text }`
+* **response.save-service**:  
+  Response to `command.save-service` and `command.save-service-as`.   
+  `params = { "status": ok | unspecified-service, "details": text }`
