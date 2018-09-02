@@ -50,7 +50,8 @@ This section details the various requests that clients can make and the correspo
   `params = {}`
 * **command.load-service**:  
   Loads the Service contained in the specified JSON file.  The file is stored in the folder `./services/`, relative to the Malachi root folder.  
-  `params = { "filename": f }`
+  `params = { "filename": f }`  
+  **Server response:** `response.load-service`
 * **command.save-service**:  
   Saves the Service to its JSON file.  
   `params = {}`
@@ -141,3 +142,6 @@ This section details the various requests that clients can make and the correspo
 * **result.all-services**:  
   Provides filenames for all services saved in `./services/`.  
   `params = { "filenames": [f1, ..., f_n] }`
+* **response.load-service**:  
+  Response to `command.load-service`.  `status` is either `ok`, `invalid-url` or `malformed-json`, with further information given in `details`.  
+  `params = { "status" : ok | invalid-url | malformed-json, "details": text }`
