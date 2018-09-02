@@ -29,13 +29,16 @@ This section details the various requests that clients can make and the correspo
   `params = { "index": n }`
 * **command.add-bible-item**:  
   Adds Bible verse(s) as a new item to the Service, in the specified version between verse_id `m` and `n`  
-   `params = { "version": v, "start-verse": m, "end-verse": n }`
+   `params = { "version": v, "start-verse": m, "end-verse": n }`  
+  **Server response:** `response.add-bible-item`
 * **command.add-song-item**:  
   Adds a Song with the specified id as a new item to the Service  
-  `params = { "song-id": id }`
+  `params = { "song-id": id }`  
+  **Server response:** `response.add-song-item`
 * **command.add-presentation**:  
   Adds the Presentation at the specified id (if it exists) as a new item to the Service.  The value of `u` should be given relative to the root directory of Malachi (e.g. `./presentations/test.odp`).  
-  `params = { "url": u }`
+  `params = { "url": u }`  
+  **Server response:** `response.add-presentation`
 * **command.remove-item**:  
   Remove item at index `n` from the Service  
   `params = { "index": n }`
@@ -143,5 +146,14 @@ This section details the various requests that clients can make and the correspo
   Provides filenames for all services saved in `./services/`.  
   `params = { "filenames": [f1, ..., f_n] }`
 * **response.load-service**:  
-  Response to `command.load-service`.  `status` is either `ok`, `invalid-url` or `malformed-json`, with further information given in `details`.  
+  Response to `command.load-service`.  
   `params = { "status" : ok | invalid-url | malformed-json, "details": text }`
+* **response.add-bible-item**:  
+  Response to `command.add-bible-item`.  
+  `params = { "status": ok | invalid-version | invalid-verse, "details": text }`
+* **response.add-song-item**:  
+  Response to `command.add-song-item`.  
+  `params = { "status": ok | invalid-song, "details": text }`
+* **response.add-presentation**:  
+  Response to `command.add-presentation`.  
+  `params = { "status": ok | invalid-presentation, "details": text }`
