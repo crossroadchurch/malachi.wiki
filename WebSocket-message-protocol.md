@@ -50,7 +50,8 @@ This section details the various requests that clients can make and the correspo
   `params = { "from-index": m, "to-index": n}`
 * **command.set-display-state**:  
   Change the state of the main display, currently between `on` and `off`.  
-  `params = { "state": "on"|"off" }`
+  `params = { "state": "on"|"off" }`  
+  **Server response:** `response.set-display-state`
 * **command.new-service**:  
   Starts a new (blank) Service.  
   `params = {}`
@@ -174,3 +175,6 @@ This section details the various requests that clients can make and the correspo
 * **response.goto-item**:  
   Response to `command.goto-item`.  
   `params = { "status": ok | invalid-index, "details": text }`
+* **response.set-display-state**:  
+  Response to `command.set-display-state`.  
+  `params = { "status": ok, "details": "" }`
