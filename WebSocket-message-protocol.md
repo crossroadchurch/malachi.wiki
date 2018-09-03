@@ -20,13 +20,16 @@ This section details the various requests that clients can make and the correspo
   `params = { "index": n }`
 * **command.next-item**:  
   Advance to next item in Service, if possible  
- `params = {}`
+ `params = {}`  
+  **Server response:** `response.next-item`
 * **command.previous-item**:  
   Advance to previous item in Service, if possible  
-  `params = {}`
+  `params = {}`  
+  **Server response:** `response.previous-item`
 * **command.goto-item**:  
   Advance to item `n` in Service, if possible  
-  `params = { "index": n }`
+  `params = { "index": n }`  
+  **Server response:** `response.goto-item`
 * **command.add-bible-item**:  
   Adds Bible verse(s) as a new item to the Service, in the specified version between verse_id `m` and `n`  
    `params = { "version": v, "start-verse": m, "end-verse": n }`  
@@ -162,3 +165,12 @@ This section details the various requests that clients can make and the correspo
 * **response.save-service**:  
   Response to `command.save-service` and `command.save-service-as`.   
   `params = { "status": ok | unspecified-service, "details": text }`
+* **response.next-item**:  
+  Response to `command.next-item`.  
+  `params = { "status": ok | invalid-index, "details": text }`
+* **response.previous-item**:  
+  Response to `command.previous-item`.  
+  `params = { "status": ok | invalid-index, "details": text }`
+* **response.goto-item**:  
+  Response to `command.goto-item`.  
+  `params = { "status": ok | invalid-index, "details": text }`
