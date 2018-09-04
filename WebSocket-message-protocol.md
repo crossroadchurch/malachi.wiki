@@ -7,7 +7,7 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
 * All **params** values must be object (empty objects if necessary)
 
 ## Client requests
-This section details the various requests that clients can make and the corresponding structure of `params`.
+### Commands
 
 * **command.next-slide**:    
   Advance to next slide in current item, if possible  
@@ -75,6 +75,8 @@ This section details the various requests that clients can make and the correspo
   Set the capo for this client to `n`.    
   `params = { "capo": n }`  
   **Server response:** `update.item-index-update` is sent, but only to the client issuing the request
+
+### Queries
 * **query.bible-by-text**:  
   Search for the text `t` in the specified Bible version `v`.  
   `params = { "version": v, "search-text": t }`  
@@ -87,6 +89,8 @@ This section details the various requests that clients can make and the correspo
   Search for the text `t` in the titles and lyrics of the song database.  
   `params = { "search-text": t }`  
   **Server response:** `result.song-titles`
+
+### Data requests
 * **request.full-song**:  
   Request all data held on the Song with the specified id.  
   `params = { "song-id": id }`  
@@ -113,6 +117,7 @@ This section details the various requests that clients can make and the correspo
   **Server response:** `result.all-services`
 
 ## Server responses and messages
+### Service and slide updates
 * **update.service-overview-update**:  
   The Service overview has been updated.  `items` contains the titles of the Service items.  The currently selected service item is given by `item-index` and the currently selected slide is given by `slide-index`.  
   `params = { "items": [item_1, ..., item_n], "item-index": m, "slide-index": n}`
@@ -125,6 +130,8 @@ This section details the various requests that clients can make and the correspo
 * **update.display-state**:  
   The main screen display state has changed.  This is only sent to main screen client(s).  
   `params = { "state": "on"|"off" }`
+
+### Query results
 * **result.bible-verses**:  
   Provides the result of a Bible search performed by the client.  `verses` contains all matching verses, each element being an array of the form `[verse_id, book_name, chapter_no, verse_no, verse_text]`.  `status` is `invalid-ref` if an invalid Bible reference has been entered, `invalid-version` if an invalid Bible version has been specified, or `ok` otherwise.  
   `params = { "verses": [], "status": ok | invalid-version | invalid-ref }`
@@ -155,6 +162,8 @@ This section details the various requests that clients can make and the correspo
 * **result.all-services**:  
   Provides filenames for all services saved in `./services/`.  
   `params = { "filenames": [f1, ..., f_n] }`
+
+### Command responses
 * **response.load-service**:  
   Response to `command.load-service`.  
   `params = { "status" : ok | invalid-url | malformed-json, "details": text }`
