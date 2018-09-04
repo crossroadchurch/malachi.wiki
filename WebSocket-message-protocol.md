@@ -117,6 +117,11 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
   **Server response:** `result.all-services`
 
 ## Server responses and messages
+### JSON parsing errors
+* **error.json**:  
+  This is generated if an invalid message is sent to the server.  A message is classified as invalid if it either (a) is not JSON encoded, (b) doesn't have `action` and `params` keys, (c) `action` is not a valid command string, or (d) not all the required `params` have been provided for the specified `action`.  
+  `params = { "status": decode-error | missing-keys | invalid-command | missing-params, "details": text }`
+
 ### Service and slide updates
 * **update.service-overview-update**:  
   The Service overview has been updated.  `items` contains the titles of the Service items.  The currently selected service item is given by `item-index` and the currently selected slide is given by `slide-index`.  
