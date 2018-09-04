@@ -53,8 +53,9 @@ This section details the various requests that clients can make and the correspo
   `params = { "state": "on"|"off" }`  
   **Server response:** `response.set-display-state`
 * **command.new-service**:  
-  Starts a new (blank) Service.  
-  `params = {}`
+  Starts a new (blank) Service.  Server will not do this if the current service is unsaved and will indicate this in the response.  This can be overriden by the `force` parameter.  
+  `params = { "force": boolean }`  
+  **Server response:** `response.new-service`
 * **command.load-service**:  
   Loads the Service contained in the specified JSON file.  The file is stored in the folder `./services/`, relative to the Malachi root folder.  
   `params = { "filename": f }`  
@@ -178,3 +179,6 @@ This section details the various requests that clients can make and the correspo
 * **response.set-display-state**:  
   Response to `command.set-display-state`.  
   `params = { "status": ok, "details": "" }`
+* **response.new-service**:  
+  Response to `command.new-service`.  
+  `params = { "status": ok | unsaved-service, "details": "" }`
