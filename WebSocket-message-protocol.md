@@ -11,13 +11,16 @@ This section details the various requests that clients can make and the correspo
 
 * **command.next-slide**:    
   Advance to next slide in current item, if possible  
-  `params = {}`
+  `params = {}`  
+  **Server response:** `response.next-slide`
 * **command.previous-slide**:  
   Advance to previous slide in current item, if possible  
-  `params = {}`
+  `params = {}`  
+  **Server response:** `response.previous-slide`
 * **command.goto-slide**:  
   Advance to slide `n` in current item, if possible  
-  `params = { "index": n }`
+  `params = { "index": n }`  
+  **Server response:** `response.goto-slide`
 * **command.next-item**:  
   Advance to next item in Service, if possible  
  `params = {}`  
@@ -182,3 +185,12 @@ This section details the various requests that clients can make and the correspo
 * **response.new-service**:  
   Response to `command.new-service`.  
   `params = { "status": ok | unsaved-service, "details": "" }`
+* **response.next-slide**:  
+  Response to `command.next-slide`.  
+  `params = { "status": ok | invalid-index | no-current-item, "details": text }`
+* **response.previous-slide**:  
+  Response to `command.previous-slide`.  
+  `params = { "status": ok | invalid-index | no-current-item, "details": text }`
+* **response.goto-slide**:  
+  Response to `command.goto-slide`.  
+  `params = { "status": ok | invalid-index | no-current-item, "details": text }`
