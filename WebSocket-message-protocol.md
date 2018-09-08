@@ -50,7 +50,8 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
   `params = { "index": n }`
 * **command.move-item**:  
   Move item at index `m` to index `n` in the Service  
-  `params = { "from-index": m, "to-index": n}`
+  `params = { "from-index": m, "to-index": n }`
+  **Server response:** `response.move-item`
 * **command.set-display-state**:  
   Change the state of the main display, currently between `on` and `off`.  
   `params = { "state": "on"|"off" }`  
@@ -208,3 +209,6 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
 * **response.goto-slide**:  
   Response to `command.goto-slide`.  
   `params = { "status": ok | invalid-index | no-current-item, "details": text }`
+* **response.move-item**:  
+  Response to `command.move-item`.  
+  `params = { "status": ok | invalid-index, "details": text }`
