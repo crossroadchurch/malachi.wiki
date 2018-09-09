@@ -62,8 +62,8 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
   `params = { "force": boolean }`  
   **Server response:** `response.new-service`
 * **command.load-service**:  
-  Loads the Service contained in the specified JSON file.  The file is stored in the folder `./services/`, relative to the Malachi root folder.  
-  `params = { "filename": f }`  
+  Loads the Service contained in the specified JSON file.  The file is stored in the folder `./services/`, relative to the Malachi root folder.  Server will not do this if the current service is unsaved and will indicate this in the response.  This can be overriden by the `force` parameter.  
+  `params = { "filename": f, "force": boolean }`  
   **Server response:** `response.load-service`
 * **command.save-service**:  
   Saves the Service to its JSON file.  
@@ -173,7 +173,7 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
 ### Command responses
 * **response.load-service**:  
   Response to `command.load-service`.  
-  `params = { "status" : ok | invalid-url | malformed-json, "details": text }`
+  `params = { "status" : ok | unsaved-service | invalid-url | malformed-json, "details": text }`
 * **response.add-bible-item**:  
   Response to `command.add-bible-item`.  
   `params = { "status": ok | invalid-version | invalid-verse, "details": text }`
