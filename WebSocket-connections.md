@@ -10,5 +10,10 @@ The type of websocket is registered at connection time by the path used to conne
 # Data flow
 We want to minimize the amount of data sent by the server to websockets to reduce the network load.  The table below specifies what data each type of websocket receives:
 
-| Data | `app` | `control` | `display` | `music` | `singers` |
-| ---- | ----- | --------- | --------- | ------- | --------- |
+| Data            | `app`     | `control`  | `display` | `music`   | `singers` | Details |
+| --------------- | --------- | ---------- | --------- | --------- | --------- | ------- |
+| `item-index`    | Yes       | Yes        | Yes       | Yes       | Yes       | (int) Current item index |
+| `slide-index`   | Yes       | Yes        | Yes       | Yes       | Yes       | (int) Current slide index |
+| `style-list`    | Yes       | No         | No        | No        | No        | (JSON array) All global styles |
+| `current-style` | Yes       | No         | Yes       | No        | No        | (JSON) The current global style |
+| `screen-state`  | Yes       | Yes        | Yes       | No        | No        | ("on", "off") Main display screen state |
