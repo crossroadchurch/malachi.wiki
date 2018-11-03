@@ -128,6 +128,9 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
 * **update.service-overview-update**:  
   The Service overview has been updated.  `items` contains the titles of the Service items.  The currently selected service item is given by `item-index` and the currently selected slide is given by `slide-index`.  
   `params = { "items": [item_1, ..., item_n], "item-index": m, "slide-index": n}`
+* **update.styled-service-overview-update**:  
+  The Service overview has been updated.  `items` contains the full JSON versions of the Service items.  The currently selected service item is given by `item-index` and the currently selected slide is given by `slide-index`.  The current global style is given in `style`.
+  `params = { "items": [item_1, ..., item_n], "item-index": m, "slide-index": n, "style": s}`
 * **update.slide-index-update**:  
   The selected slide in the current service item has changed.  
   `params = { "item-index": m, "slide-index": n }`
