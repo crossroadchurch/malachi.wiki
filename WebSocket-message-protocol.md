@@ -73,6 +73,10 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
   Saves the Service to the specified JSON file.  The file will be saved in the folder `./services/`, relative to the Malachi root folder.  
   `params = { "filename": f }`  
   **Server response**: `response.save-service`
+* **command.set-current-style**:  
+  Changes the current global style.  
+  `params = { "index": n }`  
+  **Server response**: `response.set-current-style`
 * **client.set-capo**:  
   Set the capo for this client to `n`.    
   `params = { "capo": n }`  
@@ -144,6 +148,9 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
 * **update.display-state**:  
   The main screen display state has changed.  This is only sent to main screen client(s).  
   `params = { "state": "on"|"off" }`
+*  **update.style-update**:  
+  The current global style has changed, `s` is a JSON object containing details of the new style.  
+  `params = { "style": s }`
 
 ### Query results
 * **result.bible-verses**:  
@@ -226,3 +233,6 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
 * **response.remove-item**:  
   Response to `command.remove-item`.  
   `params = { "status": ok | invalid-index, "details": text }`
+* **response.set-current-style**:  
+  Response to `command.set-current-style`.  
+  `params = { "status": ok | invalivd-index, "details": text}`
