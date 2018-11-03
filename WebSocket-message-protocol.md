@@ -113,10 +113,14 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
   Request all presentations stored in `./presentations/`  
   `params = {}`  
   **Server response:** `result.all-presentations`
-* **request.all-services**:
+* **request.all-services**:  
   Request all services stored in `./services/`  
   `params = {}`  
   **Server response:** `result.all-services`
+* **request.all-styles**:  
+  Request all styles stored in `./styles/global_styles.json`  
+  `params = {}`  
+  **Server response:** `result.all-styles`
 
 ## Server responses and messages
 ### JSON parsing errors
@@ -172,6 +176,9 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
 * **result.all-services**:  
   Provides filenames for all services saved in `./services/`.  
   `params = { "filenames": [f1, ..., f_n] }`
+* **result.all-styles**:  
+  Provides all styles saved in `./styles/global_styles.json`.  
+  `params = { "styles": [s1, ..., s_n] }`
 
 ### Command responses
 * **response.load-service**:  
