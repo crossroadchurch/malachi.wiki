@@ -77,6 +77,9 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
   Changes the current global style.  
   `params = { "index": n }`  
   **Server response**: `response.set-current-style`
+* **command.rename-style**:  
+  Renames style at index `n` of the style list to the specified name.  
+  **Server response**: `response.rename-style`
 * **client.set-capo**:  
   Set the capo for this client to `n`.    
   `params = { "capo": n }`  
@@ -151,6 +154,9 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
 *  **update.style-update**:  
   The current global style has changed, `s` is a JSON object containing details of the new style.  
   `params = { "style": s }`
+*  **update.style-list-update**:  
+  The list of styles has been updated.  `styles` is an array of JSON objects representing the new style list, `n` is the index of the currently selected global style.  
+  `params = { "styles": [s1, ..., s_n], "index": n }
 
 ### Query results
 * **result.bible-verses**:  
@@ -235,4 +241,7 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
   `params = { "status": ok | invalid-index, "details": text }`
 * **response.set-current-style**:  
   Response to `command.set-current-style`.  
-  `params = { "status": ok | invalivd-index, "details": text}`
+  `params = { "status": ok | invalid-index, "details": text }`
+* **response.rename-style**:  
+  Response to `command.rename-style`.  
+  `params = { "status": ok | invalid-index, "details": text }`
