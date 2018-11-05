@@ -156,7 +156,7 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
   `params = { "style": s }`
 *  **update.style-list-update**:  
   The list of styles has been updated.  `styles` is an array of JSON objects representing the new style list, `n` is the index of the currently selected global style.  
-  `params = { "styles": [s1, ..., s_n], "index": n }
+  `params = { "styles": [s1, ..., s_n], "index": n }`
 
 ### Query results
 * **result.bible-verses**:  
