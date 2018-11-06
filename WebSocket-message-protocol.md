@@ -80,6 +80,9 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
 * **command.rename-style**:  
   Renames style at index `n` of the style list to the specified name.  
   **Server response**: `response.rename-style`
+* **command.add-style**:  
+  Add a style to the global style list.  
+  **Server response**: `response.add-style`
 * **client.set-capo**:  
   Set the capo for this client to `n`.    
   `params = { "capo": n }`  
@@ -245,3 +248,6 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
 * **response.rename-style**:  
   Response to `command.rename-style`.  
   `params = { "status": ok | invalid-index, "details": text }`
+* **response.add-style**:  
+  Response to `command.add-style`.  
+  `params = { "status": ok | invalid-json, "details": text }`
