@@ -85,6 +85,10 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
   Add a style to the global style list.  
   `params = { "style": s }`   
   **Server response**: `response.add-style`
+* **command.delete-style**:  
+  Delete the style at index `n` from the global style list.  The currently selected style cannot be deleted.  
+  `params = { "index": n }`  
+  **Server response**: `response.delete-style`
 * **client.set-capo**:  
   Set the capo for this client to `n`.    
   `params = { "capo": n }`  
@@ -253,3 +257,6 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
 * **response.add-style**:  
   Response to `command.add-style`.  
   `params = { "status": ok | invalid-json, "details": text }`
+* **response.delete-style**:  
+  Response to `command.delete-style`.  
+  `params = { "status": ok | invalid-index, "details": text }`
