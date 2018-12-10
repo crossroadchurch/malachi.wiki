@@ -171,6 +171,23 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
   The list of styles has been updated.  `styles` is an array of JSON objects representing the new style list, `n` is the index of the currently selected global style.  
   `params = { "styles": [s1, ..., s_n], "index": n }`
 
+### Client connection initialisation
+* **update.basic-init**:  
+  Sent out when a `basic` websocket connects.  `items` contains the titles of all items in the current service, `c` is a JSON object of the currently selected service item, `n` is the index of the current item in the service and `s` is the index of the current slide in the current item.  
+  `params = { "items": [title1, ..., title_n], "current_item": c, "item_index": n, "slide_index": s }`
+* **update.leader-init**:  
+  Sent out when a `leader` websocket connects.  `items` contains the titles of all items in the current service, `c` is a JSON object of the currently selected service item, `n` is the index of the current item in the service and `s` is the index of the current slide in the current item.  
+  `params = { "items": [title1, ..., title_n], "current_item": c, "item_index": n, "slide_index": s }` 
+* **update.display-init**:  
+  Sent out when a `display` websocket connects.  `items` contains the titles of all items in the current service, `c` is a JSON object of the currently selected service item, `n` is the index of the current item in the service, `m` is the index of the current slide in the current item and `s` is a JSON object of the current style.  
+  `params = { "items": [title1, ..., title_n], "current_item": c, "item_index": n, "slide_index": m, "style": s }` 
+* **update.app-init**:  
+  Sent out when an `app` websocket connects.  `items` contains the titles of all items in the current service, `i` is a JSON object of the currently selected service item, `n` is the index of the current item in the service, `m` is the index of the current slide in the current item, `s` is a JSON object of the current style, `t` is an array of style objects, `c` is the index of the currently selected style in `t`, and `l` is an array of lighting presets.  
+  `params = { "items": [title1, ..., title_n], "current_item": i, "item_index": n, "slide_index": m, "style": s, "style-list": t, "current-style": c, "light-preset-list": l }`
+* **update.light-init**:  
+  Sent out when a `light` websocket connects.  `channels` is an array of arrays `[c_i, v_i]` where `v_i` is the value of channel `c_i`, and `l` is an array of lighting presets.  
+  `params = { "channels": [[c1,v1], ..., [c_n, v_n]], "light-present-list": l }` 
+
 ### Query results
 * **result.bible-verses**:  
   Provides the result of a Bible search performed by the client.  `verses` contains all matching verses, each element being an array of the form `[verse_id, book_name, chapter_no, verse_no, verse_text]`.  `status` is `invalid-ref` if an invalid Bible reference has been entered, `invalid-version` if an invalid Bible version has been specified, or `ok` otherwise.  
