@@ -93,6 +93,34 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
   Edit the style at index `n` in the global style list by replacing it with `s`.  
   `params = { "index": n, "style": s }`  
   **Server response**: `response.edit-style`
+* **command.set-light-channel**:  
+  Set the value of lighting channel `c` to `v`.  
+  `params = { "channel": c, "value": v }`  
+  **Server response**: `response.set-light-channel`
+* **command.set-light-channels**:  
+  Set the values of multiple channels `c_i` to multiple values `v_i`.  
+  `params = { "channels": [[c_1,v_1], ..., [c_n,v_n]] }`  
+  **Server response**: `response.set-light-channels`
+* **command.get-light-channels**:  
+  Get the current values of the light channels.  
+  `params = {}`  
+  **Server response**: `result.get-light-channels`
+* **command.fade-light-channels**:  
+  Fade the lighting to the specified channel settings, where `c_i` is a channel number and `v_i` is the corresponding channel value.  
+  `params = { "end-channels": [[c_1,v_1], ..., [c_n,v_n]] }`  
+  **Server response**: `response.fade-light-channels`
+* **command.blackout-lights**:  
+  Instruct the lighting controller to blackout the lights.  The current lighting state will be saved and can be restored by using the command `command.unblackout-lights`.  
+  `params = {}`  
+  **Server response**: `response.blackout-lights`
+* **command.unblackout-lights**:  
+  Instruct the lighting controller to restore the lights to the saved values from `command.blackout-lights`.  
+  `params = {}`  
+  **Server response**: `response.unblackout-lights`
+* **command.save-preset**:  
+  Save the current lighting setup as a new lighting preset.  
+  `params = {}`  
+  **Server response**: `response.save-preset`
 * **client.set-capo**:  
   Set the capo for this client to `n`.    
   `params = { "capo": n }`  
@@ -170,6 +198,18 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
 *  **update.style-list-update**:  
   The list of styles has been updated.  `styles` is an array of JSON objects representing the new style list, `n` is the index of the currently selected global style.  
   `params = { "styles": [s1, ..., s_n], "index": n }`
+* **update.light-channel-update**:  
+  The light channel `c` has changed value to `v`.  
+  `params = { "channel": c, "value": v }`
+* **update.light-channels-update**:  
+  Multiple light channels have changed value.  `c_i` are the channel numbers and `v_i` are the corresponding values.  
+  `params = { "channels": [[c_1,v_1], ..., [c_n,v_n]] }`
+* **update.fade-update**:  
+  A fade of duration `d` milliseconds is occuring.  `c_i` are the channel numbers and `v_i` are the corresponding post-fade values.  
+  `params = { "channels": [[c_1,v_1], ..., [c_n,v_n]], "duration": d }`
+* **update.light-preset-list-update**:  
+  The list of lighting presets has been updated.  Each preset p_i is of the form `[[c_1,v_1], ..., [c_n,v_n]]`, where `c_i` is a channel number and `v_i` is the corresponding value.  
+  `params = { "light-preset-list": [ p_1, ..., p_n ] }`
 
 ### Client connection initialisation
 * **update.basic-init**:  
@@ -284,3 +324,24 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
 * **response.edit-style**:  
   Response to `command.edit-style`.  
   `params = { "status": ok | invalid-index | invalid-json, "details": text }`
+* **response.set-light-channel**:  
+  Response to `command.set-light-channel`.  
+  `params = { "status": ok | no-connection | lighting-blocked, "details": text }'
+* **response.set-light-channels**:  
+  Response to `command.set-light-channels`.  
+  `params = { "status": ok | no-connection | lighting-blocked, "details": text }'
+* **result.get-light-channels**:  
+  Response to `command.get-light-channels`.  
+  `params = { "status": ok | no-connection | lighting-blocked, "details": [[c_1,v_1], ..., [c_n,v_n]] | text }'
+* **response.fade-light-channels**:  
+  Response to `command.fade-light-channels`.  
+  `params = { "status": ok | no-connection | lighting-blocked, "details": text }'
+* **response.blackout-lights**:  
+  Response to `command.blackout-lights`.  
+  `params = { "status": ok | no-connection | lighting-blocked, "details": text }'
+* **response.unblackout-lights**:  
+  Response to `command.unblackout-lights`.  
+  `params = { "status": ok | no-connection | lighting-blocked, "details": text }'
+* **response.save-preset**:  
+  Response to `command.save-preset`.  
+  `params = { "status": ok | no-connection, "details": text }'
