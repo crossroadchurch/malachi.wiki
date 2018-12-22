@@ -7,6 +7,7 @@
 * websocket `pip install websocket-client`
 * requests `pip install requests`
 * mss `pip install mss`
+* opencv-python `pip install opencv-python`
 * Pillow `pip install Pillow`
 * Windows only: win32com.client
 * Linux only: python3-uno `sudo apt-get install python3-uno`
