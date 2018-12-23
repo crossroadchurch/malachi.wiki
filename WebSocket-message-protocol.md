@@ -4,7 +4,7 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
 * All requests must be validated by the server before being publicly broadcast
 * All requests must have both **action** and **params** attributes
 * All **action** values must be strings
-* All **params** values must be object (empty objects if necessary)
+* All **params** values must be objects (empty objects if necessary)
 
 ## Client requests
 ### Commands
@@ -125,6 +125,26 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
   Save the current lighting setup as a new lighting preset.  
   `params = {}`  
   **Server response**: `response.save-preset`
+* **command.play-video**:  
+  Send trigger to all media clients to play the current video.  The trigger is only sent if the current item is a video.  
+  `params = {}`  
+  **Trigger**: `trigger.play-video`  
+  **Server response**: `response.play-video`
+* **command.pause-video**:  
+  Send trigger to all media clients to pause the current video.  The trigger is only sent if the current item is a video.  
+  `params = {}`  
+  **Trigger**: `trigger.pause-video`  
+  **Server response**: `response.pause-video`
+* **command.stop-video**:  
+  Send trigger to all media clients to stop the current video.  The trigger is only sent if the current item is a video.  
+  `params = {}`  
+  **Trigger**: `trigger.stop-video`  
+  **Server response**: `response.stop-video`
+* **command.seek-video**:  
+  Send trigger to all media clients to seek to a specific time, `t` (in seconds), in the current video.  The trigger is only sent if the current item is a video and `t` is a valid number of seconds for this video.  
+  `params = { "seconds": t }`  
+  **Trigger**: `trigger.seek-video`  
+  **Server response**: `response.seek-video`
 * **client.set-capo**:  
   Set the capo for this client to `n`.    
   `params = { "capo": n }`  
@@ -165,6 +185,10 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
   Request all presentations stored in `./presentations/`  
   `params = {}`  
   **Server response:** `result.all-presentations`
+* **request.all-videos**:  
+  Request all videos stored in `./videos/`  
+  `params = {}`  
+  **Server response:** `result.all-videos`
 * **request.all-services**:  
   Request all services stored in `./services/`  
   `params = {}`  
@@ -264,6 +288,9 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
 * **result.all-presentations**:  
   Provides URLs for all presentations saved in `./presentations/`.  The URLs are given relative to the root directory of Malachi (i.e. `.`).  
   `params = { "urls": [url1, ..., url_n] }`
+* **result.all-videos**:  
+  Provides URLs for all videos saved in `./videos/`.  The URLs are given relative to the root directory of Malachi (i.e. `.`).  
+  `params = { "urls": [url1, ..., url_n] }`
 * **result.all-services**:  
   Provides filenames for all services saved in `./services/`.  
   `params = { "filenames": [f1, ..., f_n] }`
@@ -273,6 +300,20 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
 * **result.all-presets**:  
   Provides all lighting presets saved in `./lights/light_presets.json`.  
   `params = { "presets": [l1, ..., l_n] }`
+
+### Triggers
+* **trigger.play-video**:  
+  Trigger for all media clients to play the current item, which is a video.  
+  `params = {}`
+* **trigger.pause-video**:  
+  Trigger for all media clients to pause the current item, which is a video.  
+  `params = {}`
+* **trigger.stop-video**:  
+  Trigger for all media clients to stop the current item, which is a video.  
+  `params = {}`
+* **trigger.seek-video**:  
+  Trigger for all media clients to seek to `t` seconds into the current item, which is a video.  
+  `params = { "seconds": t }`
 
 ### Command responses
 * **response.load-service**:  
@@ -340,22 +381,34 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
   `params = { "status": ok | invalid-index | invalid-json, "details": text }`
 * **response.set-light-channel**:  
   Response to `command.set-light-channel`.  
-  `params = { "status": ok | no-connection | lighting-blocked, "details": text }'
+  `params = { "status": ok | no-connection | lighting-blocked, "details": text }`
 * **response.set-light-channels**:  
   Response to `command.set-light-channels`.  
-  `params = { "status": ok | no-connection | lighting-blocked, "details": text }'
+  `params = { "status": ok | no-connection | lighting-blocked, "details": text }`
 * **result.get-light-channels**:  
   Response to `command.get-light-channels`.  
-  `params = { "status": ok | no-connection | lighting-blocked, "details": [[c_1,v_1], ..., [c_n,v_n]] | text }'
+  `params = { "status": ok | no-connection | lighting-blocked, "details": [[c_1,v_1], ..., [c_n,v_n]] | text }`
 * **response.fade-light-channels**:  
   Response to `command.fade-light-channels`.  
-  `params = { "status": ok | no-connection | lighting-blocked, "details": text }'
+  `params = { "status": ok | no-connection | lighting-blocked, "details": text }`
 * **response.blackout-lights**:  
   Response to `command.blackout-lights`.  
-  `params = { "status": ok | no-connection | lighting-blocked, "details": text }'
+  `params = { "status": ok | no-connection | lighting-blocked, "details": text }`
 * **response.unblackout-lights**:  
   Response to `command.unblackout-lights`.  
-  `params = { "status": ok | no-connection | lighting-blocked, "details": text }'
+  `params = { "status": ok | no-connection | lighting-blocked, "details": text }`
 * **response.save-preset**:  
   Response to `command.save-preset`.  
-  `params = { "status": ok | no-connection, "details": text }'
+  `params = { "status": ok | no-connection, "details": text }`
+* **response.play-video**:  
+  Response to `command.play-video`.  
+  `params = { "status": ok | invalid-item, "details": text }`
+* **response.pause-video**:  
+  Response to `command.pause-video`.  
+  `params = { "status": ok | invalid-item, "details": text }`
+* **response.stop-video**:  
+  Response to `command.stop-video`.  
+  `params = { "status": ok | invalid-item, "details": text }`
+* **response.seek-video**:  
+  Response to `command.seek-video`.  
+  `params = { "status": ok | invalid-item | invalid-time, "details": text }`
