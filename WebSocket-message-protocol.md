@@ -42,9 +42,13 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
   `params = { "song-id": id }`  
   **Server response:** `response.add-song-item`
 * **command.add-presentation**:  
-  Adds the Presentation at the specified id (if it exists) as a new item to the Service.  The value of `u` should be given relative to the root directory of Malachi (e.g. `./presentations/test.odp`).  
+  Adds the Presentation at the specified url (if it exists) as a new item to the Service.  The value of `u` should be given relative to the root directory of Malachi (e.g. `./presentations/test.odp`).  
   `params = { "url": u }`  
   **Server response:** `response.add-presentation`
+* **command.add-video**:  
+  Adds the Video at the specified url (if it exists) as a new item to the Service.  The value of `u` should be given relative to the root directory of Malachi (e.g. `./videos/video1.mp4`).  
+  `params = { "url": u }`  
+  **Server response:** `response.add-video`
 * **command.remove-item**:  
   Remove item at index `n` from the Service  
   `params = { "index": n }`  
@@ -169,6 +173,10 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
   Request all styles stored in `./styles/global_styles.json`  
   `params = {}`  
   **Server response:** `result.all-styles`
+* **request.all-presets**:  
+  Request all lighting presets stored in `./lights/light_presets.json`  
+  `params = {}`  
+  **Server response:** `result.all-presets`
 
 ## Server responses and messages
 ### JSON parsing errors
@@ -262,6 +270,9 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
 * **result.all-styles**:  
   Provides all styles saved in `./styles/global_styles.json`.  
   `params = { "styles": [s1, ..., s_n] }`
+* **result.all-presets**:  
+  Provides all lighting presets saved in `./lights/light_presets.json`.  
+  `params = { "presets": [l1, ..., l_n] }`
 
 ### Command responses
 * **response.load-service**:  
@@ -276,6 +287,9 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
 * **response.add-presentation**:  
   Response to `command.add-presentation`.  
   `params = { "status": ok | invalid-presentation, "details": text }`
+* **response.add-video**:  
+  Response to `command.add-video`.  
+  `params = { "status": ok | invalid-video, "details": text }`
 * **response.save-service**:  
   Response to `command.save-service` and `command.save-service-as`.   
   `params = { "status": ok | unspecified-service, "details": text }`
