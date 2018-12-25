@@ -125,6 +125,23 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
   Save the current lighting setup as a new lighting preset.  
   `params = {}`  
   **Server response**: `response.save-preset`
+* **command.create-song**:  
+  Creates a new song with title `t` (cannot be an empty string) and optional song data, stored as a JSON dict in `f`.  Any unrecognised keys in `f` are ignored.  The possible keys in `f` are listed below:  
+  * `author`: The song's author(s)  
+  * `song_key`:  The key of the song  
+  * `transpose_by`:  The tranpose amount - must be an integer  
+  * `lyrics_chords`:  Lyrics and, optionally, chords for this song.  This is a JSON array of song sections, each section having the form (for example) `{"part": "v1", "data": "Lyrics for this section"}`.  Chords can be inserted in the lyrics within square brackets, and mandatory slide breaks are indicated with `[br]`.  If chords are used at any point in `lyrics_chords` then `song_key` must be included.  
+  * `verse_order`:  The running order for this song (e.g. `V1 C1 V2 C1`)  
+  * `song_book_name`:  Name of song book where this song is found  
+  * `song_number`:  Song number of this song  
+  * `copyright`:  Copyright information for this song  
+
+  `params = { "title": t, "fields": f }`  
+  **Server response**: `response.create-song`
+* **command.edit-song**:  
+  Edits the song with id `i`, using the field data stored in the JSON dict `f`.  The possible keys in `f` are the same as those in **command.create-song**, with the addition of `title`, which cannot be empty.  Any fields not referenced in `f` retain their existing value and any unrecognised keys in `f` are ignored.  
+  `params = { "song-id": i, "fields": f }`  
+  **Server response**: `response.edit-song`
 * **command.play-video**:  
   Send trigger to all media clients to play the current video.  The trigger is only sent if the current item is a video.  
   `params = {}`  
@@ -400,6 +417,12 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
 * **response.save-preset**:  
   Response to `command.save-preset`.  
   `params = { "status": ok | no-connection, "details": text }`
+* **response.create-song**:  
+  Response to `command.create-song`.  
+  `params = { "status": ok | invalid-field, "details": text }`
+* **response.edit-song**:  
+  Response to `command.edit-song`.  
+  `params = { "status": ok | invalid-id | invalid-field | invalid-style, "details": text }`
 * **response.play-video**:  
   Response to `command.play-video`.  
   `params = { "status": ok | invalid-item, "details": text }`
