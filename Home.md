@@ -7,8 +7,8 @@ Clone the repository onto your system (Windows or Linux supported).  See the [Sy
 
 ## Running Malachi
 **On Windows:**
-Run `python malachi_server.py`
+Run `python Malachi.py`
 
 **On Linux:**
 In one terminal run `soffice --accept="socket,host=localhost,port=2002;urp" --quickstart`.
-In a separate terminal run `python3 malachi_server.py`
+In a separate terminal run `python3 Malachi.py`
