@@ -383,7 +383,7 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
   `params = { "status": ok | invalid-index, "details": text }`
 * **response.set-current-style**:  
   Response to `command.set-current-style`.  
-  `params = { "status": ok | invalid-index, "details": text }`
+  `params = { "status": ok | invalid-index | invalid-style, "details": text }`
 * **response.rename-style**:  
   Response to `command.rename-style`.  
   `params = { "status": ok | invalid-index, "details": text }`
