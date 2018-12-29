@@ -335,7 +335,7 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
 ### Command responses
 * **response.load-service**:  
   Response to `command.load-service`.  
-  `params = { "status" : ok | unsaved-service | invalid-url | malformed-json, "details": text }`
+  `params = { "status" : ok | unsaved-service | invalid-url | malformed-json | invalid-style, "details": text }`
 * **response.add-bible-item**:  
   Response to `command.add-bible-item`.  
   `params = { "status": ok | invalid-version | invalid-verse, "details": text }`
