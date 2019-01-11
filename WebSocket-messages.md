@@ -162,6 +162,14 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
   `params = { "seconds": t }`  
   **Trigger**: `trigger.seek-video`  
   **Server response**: `response.seek-video`
+* **command.transpose-up**:  
+  Transpose the current song up by one semitone.  
+  `params = {}`  
+  **Server response**: `response.transpose-up`
+* **command.transpose-down**:  
+  Transpose the current song down by one semitone.  
+  `params = {}`  
+  **Server response**: `response.transpose-down`
 * **client.set-capo**:  
   Set the capo for this client to `n`.    
   `params = { "capo": n }`  
@@ -435,3 +443,9 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
 * **response.seek-video**:  
   Response to `command.seek-video`.  
   `params = { "status": ok | invalid-item | invalid-time, "details": text }`
+* **response.transpose-up**:  
+  Response to `command.transpose-up`.  
+  `params = { "status": ok | invalid-item, "details": text }`
+* **response.transpose-down**:  
+  Response to `command.transpose-down`.  
+  `params = { "status": ok | invalid-item, "details": text }`
