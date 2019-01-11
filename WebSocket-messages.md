@@ -130,7 +130,7 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
   * `author`: The song's author(s)  
   * `song_key`:  The key of the song  
   * `transpose_by`:  The tranpose amount - must be an integer  
-  * `lyrics_chords`:  Lyrics and, optionally, chords for this song.  This is a JSON array of song sections, each section having the form (for example) `{"part": "v1", "data": "Lyrics for this section"}`.  Chords can be inserted in the lyrics within square brackets, and mandatory slide breaks are indicated with `[br]`.  If chords are used at any point in `lyrics_chords` then `song_key` must be included.  
+  * `lyrics_chords`:  Lyrics and, optionally, chords for this song.  This is a JSON array of song sections, each section having the form (for example) `{"part": "v1", "data": [line_1, ..., line_n]}`.  Lines can contain either lyrics, chords or a mandatory slide break.  A chord line is indicated with a closing `@` and the chords refer to the next line of lyrics.  Lyric lines can be padded with `#` to make the lyrics fit the chords on the previous line.  A mandatory slide break line is just `[br]`.  If chords are used at any point in `lyrics_chords` then `song_key` must be included.  
   * `verse_order`:  The running order for this song (e.g. `V1 C1 V2 C1`)  
   * `song_book_name`:  Name of song book where this song is found  
   * `song_number`:  Song number of this song  
