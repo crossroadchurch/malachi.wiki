@@ -77,26 +77,10 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
   Saves the Service to the specified JSON file.  The file will be saved in the folder `./services/`, relative to the Malachi root folder.  
   `params = { "filename": f }`  
   **Server response**: `response.save-service`
-* **command.set-current-style**:  
-  Changes the current global style.  
-  `params = { "index": n }`  
-  **Server response**: `response.set-current-style`
-* **command.rename-style**:  
-  Renames style at index `n` of the style list to the specified name.  
-  `params = { "index": n, "name": m }`  
-  **Server response**: `response.rename-style`
-* **command.add-style**:  
-  Add a style to the global style list.  
-  `params = { "style": s }`   
-  **Server response**: `response.add-style`
-* **command.delete-style**:  
-  Delete the style at index `n` from the global style list.  The currently selected style cannot be deleted.  
-  `params = { "index": n }`  
-  **Server response**: `response.delete-style`
-* **command.edit-style**:  
-  Edit the style at index `n` in the global style list by replacing it with `s`.  
-  `params = { "index": n, "style": s }`  
-  **Server response**: `response.edit-style`
+* **command.edit-style-param**:  
+  Set the value of global style parameter `p` to a new value of `v`.  
+  `params = { "param": p, "value": v }`  
+  **Server response**: `response.edit-style-param`
 * **command.set-light-channel**:  
   Set the value of lighting channel `c` to `v`.  
   `params = { "channel": c, "value": v }`  
@@ -222,10 +206,6 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
   Request all services stored in `./services/`  
   `params = {}`  
   **Server response:** `result.all-services`
-* **request.all-styles**:  
-  Request all styles stored in `./styles/global_styles.json`  
-  `params = {}`  
-  **Server response:** `result.all-styles`
 * **request.all-presets**:  
   Request all lighting presets stored in `./lights/light_presets.json`  
   `params = {}`  
@@ -242,7 +222,7 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
   The Service overview has been updated.  `items` contains the titles of the Service items.  The currently selected service item is given by `item-index` and the currently selected slide is given by `slide-index`.  
   `params = { "items": [item_1, ..., item_n], "item-index": m, "slide-index": n}`
 * **update.styled-service-overview-update**:  
-  The Service overview has been updated.  `items` contains the full JSON versions of the Service items.  The currently selected service item is given by `item-index` and the currently selected slide is given by `slide-index`.  The current global style is given in `style`.
+  The Service overview has been updated.  `items` contains the full JSON versions of the Service items.  The currently selected service item is given by `item-index` and the currently selected slide is given by `slide-index`.  The global style is given in `style`.
   `params = { "items": [item_1, ..., item_n], "item-index": m, "slide-index": n, "style": s}`
 * **update.slide-index-update**:  
   The selected slide in the current service item has changed.  
@@ -254,11 +234,8 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
   The main screen display state has changed.  This is only sent to main screen client(s).  
   `params = { "state": "on"|"off" }`
 *  **update.style-update**:  
-  The current global style has changed, `s` is a JSON object containing details of the new style.  
+  The global style has changed, `s` is a JSON object containing details of the new style.  
   `params = { "style": s }`
-*  **update.style-list-update**:  
-  The list of styles has been updated.  `styles` is an array of JSON objects representing the new style list, `n` is the index of the currently selected global style.  
-  `params = { "styles": [s1, ..., s_n], "index": n }`
 * **update.light-channel-update**:  
   The light channel `c` has changed value to `v`.  
   `params = { "channel": c, "value": v }`
@@ -280,11 +257,11 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
   Sent out when a `leader` websocket connects.  `items` contains the titles of all items in the current service, `c` is a JSON object of the currently selected service item, `n` is the index of the current item in the service and `s` is the index of the current slide in the current item.  
   `params = { "items": [title1, ..., title_n], "current_item": c, "item_index": n, "slide_index": s }` 
 * **update.display-init**:  
-  Sent out when a `display` websocket connects.  `items` contains the titles of all items in the current service, `c` is a JSON object of the currently selected service item, `n` is the index of the current item in the service, `m` is the index of the current slide in the current item and `s` is a JSON object of the current style.  
+  Sent out when a `display` websocket connects.  `items` contains the titles of all items in the current service, `c` is a JSON object of the currently selected service item, `n` is the index of the current item in the service, `m` is the index of the current slide in the current item and `s` is a JSON object of the global style.  
   `params = { "items": [title1, ..., title_n], "current_item": c, "item_index": n, "slide_index": m, "style": s }` 
 * **update.app-init**:  
-  Sent out when an `app` websocket connects.  `items` contains the titles of all items in the current service, `i` is a JSON object of the currently selected service item, `n` is the index of the current item in the service, `m` is the index of the current slide in the current item, `s` is a JSON object of the current style, `t` is an array of style objects, `c` is the index of the currently selected style in `t`, and `l` is an array of lighting presets.  
-  `params = { "items": [title1, ..., title_n], "current_item": i, "item_index": n, "slide_index": m, "style": s, "style-list": t, "current-style": c, "light-preset-list": l }`
+  Sent out when an `app` websocket connects.  `items` contains the titles of all items in the current service, `i` is a JSON object of the currently selected service item, `n` is the index of the current item in the service, `m` is the index of the current slide in the current item, `s` is a JSON object of the global style and `l` is an array of lighting presets.  
+  `params = { "items": [title1, ..., title_n], "current_item": i, "item_index": n, "slide_index": m, "style": s, "light-preset-list": l }`
 * **update.light-init**:  
   Sent out when a `light` websocket connects.  `channels` is an array of arrays `[c_i, v_i]` where `v_i` is the value of channel `c_i`, and `l` is an array of lighting presets.  
   `params = { "channels": [[c1,v1], ..., [c_n, v_n]], "light-present-list": l }` 
@@ -323,9 +300,6 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
 * **result.all-services**:  
   Provides filenames for all services saved in `./services/`.  
   `params = { "filenames": [f1, ..., f_n] }`
-* **result.all-styles**:  
-  Provides all styles saved in `./styles/global_styles.json`.  
-  `params = { "styles": [s1, ..., s_n] }`
 * **result.all-presets**:  
   Provides all lighting presets saved in `./lights/light_presets.json`.  
   `params = { "presets": [l1, ..., l_n] }`
@@ -393,21 +367,9 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
 * **response.remove-item**:  
   Response to `command.remove-item`.  
   `params = { "status": ok | invalid-index, "details": text }`
-* **response.set-current-style**:  
-  Response to `command.set-current-style`.  
-  `params = { "status": ok | invalid-index | invalid-style, "details": text }`
-* **response.rename-style**:  
-  Response to `command.rename-style`.  
-  `params = { "status": ok | invalid-index, "details": text }`
-* **response.add-style**:  
-  Response to `command.add-style`.  
-  `params = { "status": ok | invalid-json, "details": text }`
-* **response.delete-style**:  
-  Response to `command.delete-style`.  
-  `params = { "status": ok | invalid-index, "details": text }`
-* **response.edit-style**:  
-  Response to `command.edit-style`.  
-  `params = { "status": ok | invalid-index | invalid-json, "details": text }`
+* **response.edit-style-param**:  
+  Response to `command.edit-style-param`.  
+  `params = { "status": ok | invalid-param, "details": text }`
 * **response.set-light-channel**:  
   Response to `command.set-light-channel`.  
   `params = { "status": ok | no-connection | lighting-blocked, "details": text }`
