@@ -158,6 +158,14 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
   Transpose the current song up by `amount` semitones.  
   `params = { "amount": n }`  
   **Server response**: `response.transpose-by`
+* **command.set-loop**:  
+  Set the currently playing looped video background to `u`.  The value of `u` should be given relative to the root directory of Malachi (e.g. `./loops/loop1.mp4`).  
+  `params = { "url": u }`  
+  **Server response**: `response.set-loop`
+* **command.clear-loop**:  
+  Clear the currently playing looped video background so there is no looped video playing at all.  
+  `params = {}`  
+  **Server response**: `response.clear-loop`
 * **client.set-capo**:  
   Set the capo for this client to `n`.    
   `params = { "capo": n }`  
@@ -206,6 +214,10 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
   Request all services stored in `./services/`  
   `params = {}`  
   **Server response:** `result.all-services`
+* **request.all-loops**:  
+  Request all loop videos stored in `./loops/`  
+  `params = {}`  
+  **Server response:** `result.all-loops`
 * **request.all-presets**:  
   Request all lighting presets stored in `./lights/light_presets.json`  
   `params = {}`  
@@ -236,6 +248,9 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
 *  **update.style-update**:  
   The global style has changed, `s` is a JSON object containing details of the new style.  
   `params = { "style": s }`
+* **update.video-loop**:  
+  The current video loop background has changed to `u`, which can be an empty string to clear the video background.  The width and height of `u` are given by `w` and `h` respectively.  
+  `params = { "url": u, "loop-width": w, "loop-height": h }`
 * **update.light-channel-update**:  
   The light channel `c` has changed value to `v`.  
   `params = { "channel": c, "value": v }`
@@ -296,6 +311,9 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
   `params = { "urls": [url1, ..., url_n] }`
 * **result.all-videos**:  
   Provides URLs for all videos saved in `./videos/`.  The URLs are given relative to the root directory of Malachi (i.e. `.`).  
+  `params = { "urls": [url1, ..., url_n] }`
+* **result.all-loops**:  
+  Provides URLs for all loop videos saved in `./loops/`.  The URLs are given relative to the root directory of Malachi (i.e. `.`).  
   `params = { "urls": [url1, ..., url_n] }`
 * **result.all-services**:  
   Provides filenames for all services saved in `./services/`.  
@@ -418,3 +436,9 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
 * **response.transpose-by**:  
   Response to `command.transpose-by`.  
   `params = { "status": ok | invalid-item, "details": text }`
+* **response.set-loop**:  
+  Response to `command.set-loop`.  
+  `params = { "status": ok | invalid-url, "details": text }`
+* **response.clear-loop**:  
+  Response to `command.clear-loop`.  
+  `params = { "status": ok, "details": text }`
