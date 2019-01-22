@@ -57,6 +57,10 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
   Move item at index `m` to index `n` in the Service  
   `params = { "from-index": m, "to-index": n }`  
   **Server response:** `response.move-item`
+* **command.change-bible-version**:  
+  Change the version of the current item to `v`.  
+  `params = { "version": v }`  
+  **Server response:** `response.change-bible-version`
 * **command.set-display-state**:  
   Change the state of the main display, currently between `on` and `off`.  
   `params = { "state": "on"|"off" }`  
@@ -442,3 +446,6 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
 * **response.clear-loop**:  
   Response to `command.clear-loop`.  
   `params = { "status": ok, "details": text }`
+* **response.change-bible-version**:  
+  Response to `command.change-bible-version`.  
+  `params = { "status": ok | invalid-item | invalid-verse, "details": text }`
