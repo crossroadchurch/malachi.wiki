@@ -8,3 +8,4 @@
 * Chaining events (e.g. fade/unfade lights at video start/end)
 * Video playlists
 * Image backgrounds in addition to loops
+* Clients can save capo options for songs
