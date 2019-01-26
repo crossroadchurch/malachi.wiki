@@ -1,7 +1,7 @@
 ## Remaining tasks for 1.0 release:
-* UX polish, especially Bible search tab
-* Deal with remaining TODO items in code
-* Beta testing
+- [x] UX polish, especially Bible search tab
+- [ ] Deal with remaining TODO items in code
+- [ ] Beta testing
 
 ## Future release ideas:
 * Integration of lighting controls
