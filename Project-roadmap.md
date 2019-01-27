@@ -1,7 +1,7 @@
 ## Remaining tasks for 1.0 release:
 - [x] UX polish, especially Bible search tab
 - [x] Deal with remaining TODO items in code
-- [ ] Clients attempt to reconnect if websocket to server closes (to allow for server restarts during service)
+- [x] Clients attempt to reconnect if websocket to server closes (to allow for server restarts during service)
 - [ ] Beta testing
 
 ## Future release ideas:
