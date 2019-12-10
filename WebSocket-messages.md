@@ -150,6 +150,10 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
   `params = { "seconds": t }`  
   **Trigger**: `trigger.seek-video`  
   **Server response**: `response.seek-video`
+* **command.start-presentation**:  
+  Start running the current presentation in LibreOffice. 
+  `params = {}`  
+  **Server response**: `response.start-presentation`
 * **command.transpose-up**:  
   Transpose the current song up by one semitone.  
   `params = {}`  
@@ -162,6 +166,18 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
   Transpose the current song up by `amount` semitones.  
   `params = { "amount": n }`  
   **Server response**: `response.transpose-by`
+* **command.start-capture**:  
+  Start capturing the specified monitor, output to be displayed on clients that use the /monitor websocket.  
+  `params = { "monitor": m }`  
+  **Server response**: `response.start-capture`
+* **command.stop-capture**:  
+  Stop any capturing that is taking place.  
+  `params = {}`  
+  **Server response**: `response.stop-capture`
+* **command.change-capture-monitor**:  
+  Change the currently selected capture monitor to monitor `m`.  
+  `params = { "monitor": m }`  
+  **Server response**: `response.change-capture-monitor`
 * **command.set-loop**:  
   Set the currently playing looped video background to `u`.  The value of `u` should be given relative to the root directory of Malachi (e.g. `./loops/loop1.mp4`).  
   `params = { "url": u }`  
@@ -255,6 +271,12 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
 * **update.video-loop**:  
   The current video loop background has changed to `u`, which can be an empty string to clear the video background.  The width and height of `u` are given by `w` and `h` respectively.  
   `params = { "url": u, "loop-width": w, "loop-height": h }`
+* **update.capture-update**:  
+  A new capture image `i` has been generated which should be displayed by any client displaying captured images. The width and height of `i` are given by `w` and `h` respectively.  
+  `params = { "capture_url": u, "width": w, "height": h }`
+* **update.stop-capture**:  
+  Any active screen capturing has stopped, so any clients displaying captured images should revert to showing the current service item.  
+  `params = {}`
 * **update.light-channel-update**:  
   The light channel `c` has changed value to `v`.  
   `params = { "channel": c, "value": v }`
@@ -431,6 +453,18 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
 * **response.seek-video**:  
   Response to `command.seek-video`.  
   `params = { "status": ok | invalid-item | invalid-time, "details": text }`
+* **response.start-capture**:  
+  Response to `command.start-capture`.  
+  `params = { "status": ok, "details": text }`
+* **response.stop-capture**:  
+  Response to `command.stop-capture`.  
+  `params = { "status": ok, "details": text }`
+* **response.change-capture-monitor**:  
+  Response to `command.change-capture-monitor`.  
+  `params = { "status": ok, "details": text }`
+* **response.start-presentation**:  
+  Response to `command.start-presentation`.  
+  `params = { "status": ok | invalid-item, "details": text }`
 * **response.transpose-up**:  
   Response to `command.transpose-up`.  
   `params = { "status": ok | invalid-item, "details": text }`
