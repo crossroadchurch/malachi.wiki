@@ -272,7 +272,7 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
   The current video loop background has changed to `u`, which can be an empty string to clear the video background.  The width and height of `u` are given by `w` and `h` respectively.  
   `params = { "url": u, "loop-width": w, "loop-height": h }`
 * **update.capture-update**:  
-  A new capture image `i` has been generated which should be displayed by any client displaying captured images. The width and height of `i` are given by `w` and `h` respectively.  
+  A new capture image `u` has been generated which should be displayed by any client displaying captured images. The width and height of `u` are given by `w` and `h` respectively.  
   `params = { "capture_url": u, "width": w, "height": h }`
 * **update.stop-capture**:  
   Any active screen capturing has stopped, so any clients displaying captured images should revert to showing the current service item.  
