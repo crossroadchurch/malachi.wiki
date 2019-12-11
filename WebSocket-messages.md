@@ -154,6 +154,18 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
   Start running the current presentation in LibreOffice. 
   `params = {}`  
   **Server response**: `response.start-presentation`
+* **command.stop-presentation**:  
+  Stop running the current presentation in LibreOffice.  
+  `params = {}`  
+  **Server response**: `response.stop-presentation`
+* **command.next-presentation-slide**:  
+  Advance to the next presentation slide / animation in LibreOffice.  
+  `params = {}`  
+  **Server response**: `response.next-presentation-slide`
+* **command.prev-presentation-slide**:  
+  Advance to the previous presentation slide / animation in LibreOffice.  
+  `params = {}`  
+  **Server response**: `response.prev-presentation-slide`
 * **command.transpose-up**:  
   Transpose the current song up by one semitone.  
   `params = {}`  
@@ -465,6 +477,15 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
 * **response.start-presentation**:  
   Response to `command.start-presentation`.  
   `params = { "status": ok | invalid-item, "details": text }`
+* **response.stop-presentation**:  
+  Response to `command.stop-presentation`.  
+  `params = { "status": ok, "details": text }`
+* **response.next-presentation-slide**:  
+  Response to `command.next-presentation-slide`.  
+  `params = { "status": ok, "details": text }`
+* **response.prev-presentation-slide**:  
+  Response to `command.prev-presentation-slide`.  
+  `params = { "status": ok, "details": text }`
 * **response.transpose-up**:  
   Response to `command.transpose-up`.  
   `params = { "status": ok | invalid-item, "details": text }`
