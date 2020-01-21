@@ -254,6 +254,10 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
   Request all lighting presets stored in `./lights/light_presets.json`  
   `params = {}`  
   **Server response:** `result.all-presets`
+* **request.capture-update**:  
+  Request the current screen capture image.  
+  `params = {}`  
+  **Server response:** `result.capture-update`
 
 ## Server responses and messages
 ### JSON parsing errors
@@ -301,6 +305,9 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
 * **update.light-preset-list-update**:  
   The list of lighting presets has been updated.  Each preset p_i is of the form `[[c_1,v_1], ..., [c_n,v_n]]`, where `c_i` is a channel number and `v_i` is the corresponding value.  
   `params = { "light-preset-list": [ p_1, ..., p_n ] }`
+* **update.capture-ready**:  
+  Indicates to monitor clients that a new screen capture is ready to be requested.  
+  `params = {}`
 
 ### Client connection initialisation
 * **update.basic-init**:  
@@ -359,6 +366,9 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
 * **result.all-presets**:  
   Provides all lighting presets saved in `./lights/light_presets.json`.  
   `params = { "presets": [l1, ..., l_n] }`
+* **result.capture-update**:  
+  Provides the current screen capture image. `uri` is the base64 encoded URI of the image, which has width `w` and height `h`.  
+  `params = { "capture_src": uri, "width": w, "height": h }`
 
 ### Triggers
 * **trigger.play-video**:  
