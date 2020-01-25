@@ -190,6 +190,14 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
   Change the currently selected capture monitor to monitor `m`.  
   `params = { "monitor": m }`  
   **Server response**: `response.change-capture-monitor`
+* **command.change-capture-rate**:  
+  Change the screen capturing rate to one frame every `r` milliseconds.  
+  `params = { "rate": r }`  
+  **Server response**: `response.change-capture-rate`
+* **command.unlock-socket**:  
+  Indicate to the server that the client has fully received a capture and is ready to receive another.  
+  `params = {}`  
+  **Server response**: `response.unlock-socket`
 * **command.set-loop**:  
   Set the currently playing looped video background to `u`.  The value of `u` should be given relative to the root directory of Malachi (e.g. `./loops/loop1.mp4`).  
   `params = { "url": u }`  
@@ -255,7 +263,7 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
   `params = {}`  
   **Server response:** `result.all-presets`
 * **request.capture-update**:  
-  Request the current screen capture image.  
+  Request the current screen capture image.  Sending this request will lock this socket, preventing it from receiving any further capture updates which can cause server runtime errors.  Clients should send `command.unlock-socket` once the response `result.capture-update` has been fully received in order to unlock the socket and receive further frames.    Depending on network latency this may result in the client dropping some capture frames.  
   `params = {}`  
   **Server response:** `result.capture-update`
 
@@ -308,6 +316,9 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
 * **update.capture-ready**:  
   Indicates to monitor clients that a new screen capture is ready to be requested.  
   `params = {}`
+* **update.capture-rate**:  
+  The capture rate for screen captures has been updated to one frame every `r` milliseconds.  
+  `params = { "refresh_rate": r }`
 
 ### Client connection initialisation
 * **update.basic-init**:  
@@ -484,6 +495,12 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
 * **response.change-capture-monitor**:  
   Response to `command.change-capture-monitor`.  
   `params = { "status": ok, "details": text }`
+* **response.change-capture-rate**:  
+  Response to `command.change-capture-rate`.  
+  `params = { "status": ok | invalid-rate, "details": text }`
+* **response.unlock-socket**:  
+  Response to `command.unlock-socket`.  
+  `params = { "status": ok | unlock-error, "details": text }`
 * **response.start-presentation**:  
   Response to `command.start-presentation`.  
   `params = { "status": ok | invalid-item, "details": text }`
