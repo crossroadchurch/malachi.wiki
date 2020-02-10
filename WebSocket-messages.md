@@ -85,34 +85,6 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
   Set the value of global style parameter `p` to a new value of `v`.  
   `params = { "param": p, "value": v }`  
   **Server response**: `response.edit-style-param`
-* **command.set-light-channel**:  
-  Set the value of lighting channel `c` to `v`.  
-  `params = { "channel": c, "value": v }`  
-  **Server response**: `response.set-light-channel`
-* **command.set-light-channels**:  
-  Set the values of multiple channels `c_i` to multiple values `v_i`.  
-  `params = { "channels": [[c_1,v_1], ..., [c_n,v_n]] }`  
-  **Server response**: `response.set-light-channels`
-* **command.get-light-channels**:  
-  Get the current values of the light channels.  
-  `params = {}`  
-  **Server response**: `result.get-light-channels`
-* **command.fade-light-channels**:  
-  Fade the lighting to the specified channel settings, where `c_i` is a channel number and `v_i` is the corresponding channel value.  
-  `params = { "end-channels": [[c_1,v_1], ..., [c_n,v_n]] }`  
-  **Server response**: `response.fade-light-channels`
-* **command.blackout-lights**:  
-  Instruct the lighting controller to blackout the lights.  The current lighting state will be saved and can be restored by using the command `command.unblackout-lights`.  
-  `params = {}`  
-  **Server response**: `response.blackout-lights`
-* **command.unblackout-lights**:  
-  Instruct the lighting controller to restore the lights to the saved values from `command.blackout-lights`.  
-  `params = {}`  
-  **Server response**: `response.unblackout-lights`
-* **command.save-preset**:  
-  Save the current lighting setup as a new lighting preset.  
-  `params = {}`  
-  **Server response**: `response.save-preset`
 * **command.create-song**:  
   Creates a new song with title `t` (cannot be an empty string) and optional song data, stored as a JSON dict in `f`.  Any unrecognised keys in `f` are ignored.  The possible keys in `f` are listed below:  
   * `author`: The song's author(s)  
@@ -258,10 +230,6 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
   Request all loop videos stored in `./loops/`  
   `params = {}`  
   **Server response:** `result.all-loops`
-* **request.all-presets**:  
-  Request all lighting presets stored in `./lights/light_presets.json`  
-  `params = {}`  
-  **Server response:** `result.all-presets`
 * **request.capture-update**:  
   Request the current screen capture image.  Sending this request will lock this socket, preventing it from receiving any further capture updates which can cause server runtime errors.  Clients should send `command.unlock-socket` once the response `result.capture-update` has been fully received in order to unlock the socket and receive further frames.    Depending on network latency this may result in the client dropping some capture frames.  
   `params = {}`  
@@ -301,18 +269,6 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
 * **update.stop-capture**:  
   Any active screen capturing has stopped, so any clients displaying captured images should revert to showing the current service item.  
   `params = {}`
-* **update.light-channel-update**:  
-  The light channel `c` has changed value to `v`.  
-  `params = { "channel": c, "value": v }`
-* **update.light-channels-update**:  
-  Multiple light channels have changed value.  `c_i` are the channel numbers and `v_i` are the corresponding values.  
-  `params = { "channels": [[c_1,v_1], ..., [c_n,v_n]] }`
-* **update.fade-update**:  
-  A fade of duration `d` milliseconds is occuring.  `c_i` are the channel numbers and `v_i` are the corresponding post-fade values.  
-  `params = { "channels": [[c_1,v_1], ..., [c_n,v_n]], "duration": d }`
-* **update.light-preset-list-update**:  
-  The list of lighting presets has been updated.  Each preset p_i is of the form `[[c_1,v_1], ..., [c_n,v_n]]`, where `c_i` is a channel number and `v_i` is the corresponding value.  
-  `params = { "light-preset-list": [ p_1, ..., p_n ] }`
 * **update.capture-ready**:  
   Indicates to monitor clients that a new screen capture is ready to be requested.  
   `params = {}`
@@ -331,11 +287,8 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
   Sent out when a `display` websocket connects.  `items` contains the titles of all items in the current service, `c` is a JSON object of the currently selected service item, `n` is the index of the current item in the service, `m` is the index of the current slide in the current item and `s` is a JSON object of the global style.  
   `params = { "items": [title1, ..., title_n], "current_item": c, "item_index": n, "slide_index": m, "style": s }` 
 * **update.app-init**:  
-  Sent out when an `app` websocket connects.  `items` contains the titles of all items in the current service, `i` is a JSON object of the currently selected service item, `n` is the index of the current item in the service, `m` is the index of the current slide in the current item, `s` is a JSON object of the global style and `l` is an array of lighting presets.  
-  `params = { "items": [title1, ..., title_n], "current_item": i, "item_index": n, "slide_index": m, "style": s, "light-preset-list": l }`
-* **update.light-init**:  
-  Sent out when a `light` websocket connects.  `channels` is an array of arrays `[c_i, v_i]` where `v_i` is the value of channel `c_i`, and `l` is an array of lighting presets.  
-  `params = { "channels": [[c1,v1], ..., [c_n, v_n]], "light-present-list": l }` 
+  Sent out when an `app` websocket connects.  `items` contains the titles of all items in the current service, `i` is a JSON object of the currently selected service item, `n` is the index of the current item in the service, `m` is the index of the current slide in the current item and `s` is a JSON object of the global style.  
+  `params = { "items": [title1, ..., title_n], "current_item": i, "item_index": n, "slide_index": m, "style": s }`
 
 ### Query results
 * **result.bible-verses**:  
@@ -374,9 +327,6 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
 * **result.all-services**:  
   Provides filenames for all services saved in `./services/`.  
   `params = { "filenames": [f1, ..., f_n] }`
-* **result.all-presets**:  
-  Provides all lighting presets saved in `./lights/light_presets.json`.  
-  `params = { "presets": [l1, ..., l_n] }`
 * **result.capture-update**:  
   Provides the current screen capture image. `uri` is the base64 encoded URI of the image, which has width `w` and height `h`.  
   `params = { "capture_src": uri, "width": w, "height": h }`
@@ -447,27 +397,6 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
 * **response.edit-style-param**:  
   Response to `command.edit-style-param`.  
   `params = { "status": ok | invalid-param, "details": text }`
-* **response.set-light-channel**:  
-  Response to `command.set-light-channel`.  
-  `params = { "status": ok | no-connection | lighting-blocked, "details": text }`
-* **response.set-light-channels**:  
-  Response to `command.set-light-channels`.  
-  `params = { "status": ok | no-connection | lighting-blocked, "details": text }`
-* **result.get-light-channels**:  
-  Response to `command.get-light-channels`.  
-  `params = { "status": ok | no-connection | lighting-blocked, "details": [[c_1,v_1], ..., [c_n,v_n]] | text }`
-* **response.fade-light-channels**:  
-  Response to `command.fade-light-channels`.  
-  `params = { "status": ok | no-connection | lighting-blocked, "details": text }`
-* **response.blackout-lights**:  
-  Response to `command.blackout-lights`.  
-  `params = { "status": ok | no-connection | lighting-blocked, "details": text }`
-* **response.unblackout-lights**:  
-  Response to `command.unblackout-lights`.  
-  `params = { "status": ok | no-connection | lighting-blocked, "details": text }`
-* **response.save-preset**:  
-  Response to `command.save-preset`.  
-  `params = { "status": ok | no-connection, "details": text }`
 * **response.create-song**:  
   Response to `command.create-song`.  
   `params = { "status": ok | invalid-field, "details": text }`
