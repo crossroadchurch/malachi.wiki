@@ -85,6 +85,10 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
   Set the value of global style parameter `p` to a new value of `v`.  
   `params = { "param": p, "value": v }`  
   **Server response**: `response.edit-style-param`
+* **command.edit-style-params**:  
+  Set multiple style parameters simultaneously.  
+  `params = { "style_params": [ { "param": p1, "value": v1 }, ..., { "param": p_n, "value": v_n } ] }`   
+  **Server response**: `response.edit-style-params`
 * **command.create-song**:  
   Creates a new song with title `t` (cannot be an empty string) and optional song data, stored as a JSON dict in `f`.  Any unrecognised keys in `f` are ignored.  The possible keys in `f` are listed below:  
   * `author`: The song's author(s)  
@@ -230,6 +234,10 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
   Request all loop videos stored in `./loops/`  
   `params = {}`  
   **Server response:** `result.all-loops`
+* **request.all-backgrounds**:  
+  Request all background URLs  stored in `./backgrounds/`  
+  `params = {}`  
+  **Server response:** `result.all-backgrounds`
 * **request.capture-update**:  
   Request the current screen capture image.  Sending this request will lock this socket, preventing it from receiving any further capture updates which can cause server runtime errors.  Clients should send `command.unlock-socket` once the response `result.capture-update` has been fully received in order to unlock the socket and receive further frames.    Depending on network latency this may result in the client dropping some capture frames.  
   `params = {}`  
@@ -324,6 +332,9 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
 * **result.all-loops**:  
   Provides URLs for all loop videos saved in `./loops/`.  The URLs are given relative to the root directory of Malachi (i.e. `.`).  
   `params = { "urls": [url1, ..., url_n] }`
+* **result.all-backgrounds**:  
+  Provides URLs and dimensions for all backgrounds saved in `./backgrounds/`.  The URLs are given relative to the root directory of Malachi (i.e. `.`).  
+  `params = { "bg_data": [ { "url": url1, "width": w1, "height": h1 }, ..., { "url": url_n, "width": w_n, "height": h_n } ] }`
 * **result.all-services**:  
   Provides filenames for all services saved in `./services/`.  
   `params = { "filenames": [f1, ..., f_n] }`
@@ -397,6 +408,9 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
 * **response.edit-style-param**:  
   Response to `command.edit-style-param`.  
   `params = { "status": ok | invalid-param, "details": text }`
+* **response.edit-style-params**:  
+  Response to `command.edit-style-params`.  
+  `params = { "status": ok | invalid-params, "details": text }`
 * **response.create-song**:  
   Response to `command.create-song`.  
   `params = { "status": ok | invalid-field, "details": text }`
