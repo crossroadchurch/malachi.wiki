@@ -174,6 +174,16 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
   Indicate to the server that the client has fully received a capture and is ready to receive another.  
   `params = {}`  
   **Server response**: `response.unlock-socket`
+* **command.start-countdown**:  
+  Send trigger to all media clients to start a countdown of length `s`, given in seconds.  If the screen state is on, or a foreground video is playing, the client does not display the countdown; this does not raise an exception.  
+  `params = { "seconds": s }`  
+  **Trigger**: `trigger.start-countdown`  
+  **Server response**: `response.start-countdown`
+* **command.clear-countdown**:  
+  Send trigger to all media clients to clear any running countdown.  
+  `params = {}`  
+  **Trigger**: `trigger.clear-countdown`  
+  **Server response**: `response.clear-countdown`
 * **command.set-loop**:  
   Set the currently playing looped video background to `u`.  The value of `u` should be given relative to the root directory of Malachi (e.g. `./loops/loop1.mp4`).  
   `params = { "url": u }`  
@@ -355,6 +365,12 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
 * **trigger.seek-video**:  
   Trigger for all media clients to seek to `t` seconds into the current item, which is a video.  
   `params = { "seconds": t }`
+* **trigger.start-countdown**:  
+  Trigger for all media clients to display a countdown of `s` seconds.  
+  `params = { "seconds": s }`
+* **trigger.clear-countdown**:  
+  Trigger for all media clients to clear any running countdown.  
+  `params = {}`
 
 ### Command responses
 * **response.load-service**:  
@@ -444,6 +460,12 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
 * **response.unlock-socket**:  
   Response to `command.unlock-socket`.  
   `params = { "status": ok | unlock-error, "details": text }`
+* **response.start-countdown**:  
+  Response to `command.start-countdown`.  
+  `params = { "status": ok | invalid-time, "details": text }`
+* **response.clear-countdown**:  
+  Response to `command.clear-countdown`.  
+  `params = { "status": ok, "details": text }`
 * **response.start-presentation**:  
   Response to `command.start-presentation`.  
   `params = { "status": ok | invalid-item, "details": text }`
