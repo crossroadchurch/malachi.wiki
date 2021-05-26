@@ -175,8 +175,8 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
   `params = {}`  
   **Server response**: `response.unlock-socket`
 * **command.start-countdown**:  
-  Send trigger to all media clients to start a countdown of length `s`, given in seconds.  If the screen state is on, or a foreground video is playing, the client does not display the countdown; this does not raise an exception.  
-  `params = { "seconds": s }`  
+  Send trigger to all media clients to start a countdown to the time `hr:min`.  If the screen state is on, or a foreground video is playing, the client does not display the countdown; this does not raise an exception.  
+  `params = { "hr": hr, "min": min }`  
   **Trigger**: `trigger.start-countdown`  
   **Server response**: `response.start-countdown`
 * **command.clear-countdown**:  
@@ -366,8 +366,8 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
   Trigger for all media clients to seek to `t` seconds into the current item, which is a video.  
   `params = { "seconds": t }`
 * **trigger.start-countdown**:  
-  Trigger for all media clients to display a countdown of `s` seconds.  
-  `params = { "seconds": s }`
+  Trigger for all media clients to display a countdown to the time `hr:min`.  
+  `params = { "hr": hr, "min": min }`
 * **trigger.clear-countdown**:  
   Trigger for all media clients to clear any running countdown.  
   `params = {}`
