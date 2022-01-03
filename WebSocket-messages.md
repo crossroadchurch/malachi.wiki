@@ -192,6 +192,10 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
   Clear the currently playing looped video background so there is no looped video playing at all.  
   `params = {}`  
   **Server response**: `response.clear-loop`
+* **command.restore-loop**:  
+  Restore the looped video background on any connected screens.  
+  `params = {}`  
+  **Server response**: `response.restore-loop`
 * **client.set-capo**:  
   Set the capo for this client to `n`.    
   `params = { "capo": n }`  
@@ -371,6 +375,12 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
 * **trigger.clear-countdown**:  
   Trigger for all media clients to clear any running countdown.  
   `params = {}`
+* **trigger.suspend-loop**:  
+  Trigger for all media clients to suspend the active loop.  
+  `params = {}`
+* **trigger.restore-loop**:  
+  Trigger for all media clients to restore the active loop.  
+  `params = {}`
 
 ### Command responses
 * **response.load-service**:  
@@ -445,6 +455,9 @@ WebSocket connections to the Malachi server are made on port 9001. Requests and 
 * **response.seek-video**:  
   Response to `command.seek-video`.  
   `params = { "status": ok | invalid-item | invalid-time, "details": text }`
+* **response.restore-loop**:  
+  Response to `command.restore-loop`.  
+  `params = { "status": ok, "details": text }`
 * **response.start-capture**:  
   Response to `command.start-capture`.  
   `params = { "status": ok, "details": text }`
