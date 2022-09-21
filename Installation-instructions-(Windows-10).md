@@ -2,7 +2,7 @@
 * Download Python 3.8.10 from https://www.python.org/ftp/python/3.8.10/python-3.8.10-amd64.exe
 * Run the Python installer that you downloaded.  On the first screen make sure that  "Add Python 3.8 to PATH" is selected before clicking "Install Now".  If a User Account Control popup appears, allow the app to make changes to your device.
 
-![install01](https://user-images.githubusercontent.com/13667773/191518921-fd73cf7d-41b7-4499-a816-84f91e55d7e3.jpg)
+![install01](https://user-images.githubusercontent.com/13667773/191521126-51844798-924a-4d27-b534-698e593a6073.jpg)
 
 * At the end of the installation process click on the option marked "Disable path length limit" and, on the User Account Control popup that appears, allow the app to make changes to your device.
 
@@ -29,6 +29,7 @@
 ## Running Malachi
 * Open the Malachi folder and then run the program called "Start Malachi".  If a Windows Security Alert appears, allow Python to communicate on Private networks.
 
-![install06](https://user-images.githubusercontent.com/13667773/191519839-f8cc26b7-78c7-4305-84f3-db76beb2cd97.jpg)
+![install06](https://user-images.githubusercontent.com/13667773/191521151-5dd705d9-20b0-4f90-9ded-b88c2e600a97.jpg)
+
 
 
