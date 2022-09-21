@@ -37,4 +37,7 @@
 
 * There are a variety of different views of Malachi that you can open, either on the computer running Malachi or on another device on the same network.  The table below shows the address to visit for each view - simply replace `<SERVER>` with either `localhost` (if you're on the same computer as the Malachi Server) or the IP address of the computer running the Malachi Server.
 
-
+| View | Address | Description |
+| --- | --- | --- |
+| App | `http://<SERVER>:8000/app` | Main app for setting up and running a service. |
+| Music | `http://<SERVER>:8000/music` | Musician's view - displays chords and allows guitarists to specify capos. |
