@@ -40,4 +40,8 @@
 | View | Address | Description |
 | --- | --- | --- |
 | App | `http://<SERVER>:8000/app` | Main app for setting up and running a service. |
-| Music | `http://<SERVER>:8000/music` | Musician's view - displays chords and allows guitarists to specify capos. |
+| Musician View | `http://<SERVER>:8000/music` | Musician's view - displays chords and allows guitarists to specify capos. |
+| Musician Control View | `http://<SERVER>:8000/music-control` | Extended musician's view, including buttons to control the service. |
+| Screen | `http://<SERVER>:8000/screen` | Congregation view, to go on projector screen. |
+| Singers View | `http://<SERVER>:8000/singers` | Singer's view, including "look ahead" to next slide of words. |
+
