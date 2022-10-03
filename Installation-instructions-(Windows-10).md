@@ -26,6 +26,23 @@
 
 * Once the installation process is complete press any key to close the installer.
 
+## Setting up LibreOffice
+* LibreOffice needs to be installed and added to your system path if you want to display PowerPoint presentations using Malachi.
+* Download the latest version of LibreOffice from https://www.libreoffice.org/ and run the installer.
+* Press the `Start` key and start typing `environment variables`.  Click on the `Edit the environment variables for your account` option that appears.
+
+![install01](https://user-images.githubusercontent.com/13667773/193595457-c15c29f3-8e5a-4000-aff0-23f4c62907d2.jpg)
+
+* In the top list, find the `Variable` entry called `Path`.  Click it to select it and then click the `Edit` button immediately below the top list.
+
+![install02](https://user-images.githubusercontent.com/13667773/193595541-c6d1a3a8-24ae-4e85-a4c2-09bfb5bbade0.jpg)
+
+* Click the `New` button on the window that appears and enter the location of the LibreOffice `program` directory as a new entry in the list.  If you installed LibreOffice with the default options this will probably be `C:\Program Files\LibreOffice\program`.
+
+![install03](https://user-images.githubusercontent.com/13667773/193595575-978b23d8-702f-4b46-baa5-a1cc07d43674.jpg)
+
+* Click `OK` twice to complete the setup process.
+
 ## Running Malachi
 * Open the Malachi folder and then run the program called `Start Malachi` to start the Malachi Server.  If a Windows Security Alert appears, allow Python to communicate on Private networks.
 
@@ -44,4 +61,6 @@
 | Musician Control View | `http://<SERVER>:8000/music-control` | Extended musician's view, including buttons to control the service. |
 | Screen | `http://<SERVER>:8000/screen` | Congregation view, to go on projector screen. |
 | Singers View | `http://<SERVER>:8000/singers` | Singer's view, including "look ahead" to next slide of words. |
+
+* The most common setup would be to have a computer running the Malachi Server with a projector as its secondary (extended) display.  On the primary monitor, open a browser window and navigate to `http://localhost:8000/app` to display the App interface.  Then open another browser window and navigate to `http://localhost:8000/screen` to display the congregation view.  Drag this second browser over onto the projector and then press `F11` to make it fullscreen.
 
