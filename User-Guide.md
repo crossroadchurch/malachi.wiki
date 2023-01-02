@@ -4,7 +4,7 @@
 
 ## Songs
 
-### Adding to a service
+### Adding a song to a service
 * Click on the musical notes icon to access the Songs tab:
 
   ![image](https://user-images.githubusercontent.com/13667773/210229226-d378f0e3-27d3-4fdc-9e23-6e456dc471b8.png)
@@ -21,9 +21,9 @@
 
   ![image](https://user-images.githubusercontent.com/13667773/210230131-d24fc9df-8342-48bb-b6a2-ff100fe360fa.png)
 
-### Editing songs
+### Editing a song
 
-* Open the Songs tab and search for the song that you want to edit.  Click on the Edit song button (next to the Plus button) to open the Edit song screen.
+* Open the Songs tab and search for the song that you want to edit.  Click on the Edit song button (next to the Plus button) to open the Edit Song screen.
 
   ![image](https://user-images.githubusercontent.com/13667773/210230510-05af1392-7e93-4fac-8c58-9492f8da0162.png)
 
@@ -50,13 +50,33 @@
 
   ![image](https://user-images.githubusercontent.com/13667773/210231938-347b0174-3ce3-4bdd-8678-8a54f92562d2.png)
 
-* When you have finished editing the song, click on the Save button to save your changes and return to the main Malachi screen.  Alternatively, click Cancel to close the Edit song screen without saving your changes.
+* When you have finished editing the song, click on the Save button to save your changes and return to the main Malachi screen.  Alternatively, click Cancel to close the Edit Song screen without saving your changes.
 
   ![image](https://user-images.githubusercontent.com/13667773/210232046-7f80f3a0-d404-492b-8e1b-0440ae5ddd84.png)
 
-
-
 ### Adding audio to songs
+
+* An audio file can be attached to a song in Malachi.  First you will need to place the audio file (mp3 format only) in the `audio` folder in the main Malachi folder.
+
+* Open the Songs tab and search for the song.  Click on the Edit button to open the Edit Song screen.
+
+  ![image](https://user-images.githubusercontent.com/13667773/210232606-208fbb9c-e9f8-414d-95a1-3d3d87dea075.png)
+
+* Click on the Plus button in the Audio section of the screen:
+
+  ![image](https://user-images.githubusercontent.com/13667773/210233102-82bc82c9-617d-4dd6-8912-fa7f97933144.png)
+
+* All audio files in the `audio` folder will be displayed in this list. Select the correct recording by clicking on the dot to the left of its name and then click Attach.
+
+  ![image](https://user-images.githubusercontent.com/13667773/210233296-65ff61d8-1fff-4337-b795-9ab7196a7df5.png)
+
+* The Audio section is now updated to show the attached audio recording. You can click the Plus button to change the attached track, or the Minus button to unattach the recording.
+
+  ![image](https://user-images.githubusercontent.com/13667773/210233384-6cfb8d5d-709c-4495-b35a-0f59e9f0ebe5.png)
+
+* When you display the song in the service some audio controls will be added above the song lyrics.  These can be used to play, pause and stop the audio recording.
+
+  ![image](https://user-images.githubusercontent.com/13667773/210233704-8cca7bd1-c832-4c2a-84a0-67b324bfee26.png)
 
 ## Bible passages
 
