@@ -115,6 +115,24 @@
 
 ### Versions and parallel versions
 
+<details><summary><i>Show details</i></summary>
+
+* To change the Bible version used for a passage in your service plan, first make it the active service item by clicking the <code>&#8592;</code> button next to it in the service plan.
+
+  ![image](https://user-images.githubusercontent.com/13667773/210249376-20771979-3091-4cab-89f2-81b34d5dba19.png)
+
+* Use the Primary version buttons located above the passage (on the left of the screen) to pick the version used for the passage.  It may take Malachi a moment to update the passage to use the new version.
+
+  ![image](https://user-images.githubusercontent.com/13667773/210249603-0180b77b-cf1e-42a6-8f60-8e5972b5bd88.png)
+
+* You can also add a parallel version of the Bible to the current passage by using the Parallel version buttons.  It may take Malachi a moment to add the parallel version to the passage.  The reference of the passage will update to show the two versions of the passage being displayed.
+
+  ![image](https://user-images.githubusercontent.com/13667773/210249866-f917f86a-aec4-4a38-97c2-929b0f722f86.png)
+
+* To remove a parallel version, simply click on the selected parallel version button again to unselect it.
+
+</details>
+
 ***
 
 ## Presentations
