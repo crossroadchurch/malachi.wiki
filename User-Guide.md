@@ -15,8 +15,52 @@
 * You can reorder the service plan by clicking and dragging the items around the list, and you can remove an item from the service plan by clicking the `-` arrow to the right of its name.
 
 ## Saving and loading service plans
+<details><summary><i>Show details</i></summary>
+
+* Use the buttons above the service plan to save and load service plans:
+
+  ![image](https://user-images.githubusercontent.com/13667773/210260630-70f3852b-f5f4-403e-9569-ab9041361fcc.png)
+
+* Click on `New` to start a new, empty service plan.  If you have made changes to the current service plan you will be given the option to save them before proceeding.
+
+* Click on `Load` to load a saved service.  If you have made changes to the current service plan you will be given the option to save them before proceeding.  A list of saved services will then be displayed:
+
+  ![image](https://user-images.githubusercontent.com/13667773/210261523-4996a1f0-72c9-4df4-9374-68213ef8bca5.png)
+
+  * Select the correct service by clicking on the dot to the left of its name and then click `Load`.
+
+* Click on `Save` to save the current service plan.  If this is the first time that you have saved this service plan then you will be prompted to give it a filename.
+
+* Click on `Save as` to save the current service plan with a new filename.  You will be prompted to enter a filename (the `.json` file extension will be added automatically).
+
+  ![image](https://user-images.githubusercontent.com/13667773/210261572-891cf43e-eff3-4f5f-abe7-961d100d7237.png)
+
+* If you want to use the service plan on a different computer then you will need to export it by clicking the `Export` button.  You will be prompted to enter a filename (the `.zip` file extension will be added automatically).
+
+  ![image](https://user-images.githubusercontent.com/13667773/210261625-e8526f04-a0a0-4d21-b0e2-e5516788e6d6.png)
+
+  * The exported service plan will be saved in the `services` folder in the main Malachi folder and will have a `.zip` file extension. Copy this file to the corresponding `services` folder on the other computer. You can then open it using the `Load` button.
+
+</details>
 
 ## Start a countdown
+<details><summary><i>Show details</i></summary>
+
+  * A pre-service countdown can be displayed using the controls found below the service plan.  
+
+  ![image](https://user-images.githubusercontent.com/13667773/210261829-8ef1c068-48f3-4fac-a4b4-0c9cc6824379.png)
+
+  * Enter an end time for the countdown into the box and then press the `Start countdown to:` button to begin the countdown. The countdown will only be displayed if the screen is toggled off. You can either click on the `Screen OFF|ON` toggle or press the `T` button on your keyboard to turn the screen off.
+
+  ![image](https://user-images.githubusercontent.com/13667773/210262314-8498d63b-b2fb-4ad5-91f5-8810035ade8b.png)
+
+
+  * The countdown will automatically disappear when it reaches zero, but you can stop it early by clicking the `Cancel countdown` button.
+
+
+
+
+</details>
 
 ***
 
@@ -49,7 +93,7 @@
 
   ![image](https://user-images.githubusercontent.com/13667773/210256474-4065cd24-613f-46ef-b005-2185547215ca.png)
 
-* The active slide is indicated by a yellow highlight in the list of slides.  To move through the song's slides, use the <code>&uarr;</code> and <code>&darr;</code> arrow keys on your keyboard.  You can also click on a slide in the list of slides to make it the new active slide.
+* The active slide is indicated by a yellow highlight in the list of slides.  To move through the song's slides, use the <code>&uarr;</code> and <code>&darr;</code> arrow keys on your keyboard.  You can also click on a slide in the list of slides to make it the new active slide. If Malachi doesn't respond to the arrow keys then click on the active slide in the slide list, and subsequent key presses will work.
 
   ![image](https://user-images.githubusercontent.com/13667773/210256692-761f494c-defd-4405-9bb1-92d56d1503ee.png)
 
@@ -156,7 +200,7 @@
 
   ![image](https://user-images.githubusercontent.com/13667773/210256474-4065cd24-613f-46ef-b005-2185547215ca.png)
 
-* The active slide is indicated by a yellow highlight in the list of slides.  To move through the passage's slides, use the <code>&uarr;</code> and <code>&darr;</code> arrow keys on your keyboard.  You can also click on a slide in the list of slides to make it the new active slide.
+* The active slide is indicated by a yellow highlight in the list of slides.  To move through the passage's slides, use the <code>&uarr;</code> and <code>&darr;</code> arrow keys on your keyboard.  You can also click on a slide in the list of slides to make it the new active slide. If Malachi doesn't respond to the arrow keys then click on the active slide in the slide list, and subsequent key presses will work.
 
   ![image](https://user-images.githubusercontent.com/13667773/210256944-6119810a-a597-46e9-8a20-90923c8cbd61.png)
 
