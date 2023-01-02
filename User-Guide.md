@@ -1,10 +1,10 @@
-## Service Plan
+# Service Plan
 
 ***
 
-## Songs
+# Songs
 
-### Adding a song to the service
+## Adding a song to the service
 * Click on the musical notes icon to access the Songs tab:
 
   ![image](https://user-images.githubusercontent.com/13667773/210245942-7183004d-5051-463e-9f67-a0e74fb9971b.png)
@@ -21,7 +21,7 @@
 
   ![image](https://user-images.githubusercontent.com/13667773/210230131-d24fc9df-8342-48bb-b6a2-ff100fe360fa.png)
 
-### Editing a song
+## Editing a song
 <details><summary><i>Show details</i></summary>
 
 * Open the Songs tab and search for the song that you want to edit.  Click on the Edit song button (next to the `+` button) to open the Edit Song screen.
@@ -57,7 +57,7 @@
 
 </details>
 
-### Adding audio to songs
+## Adding audio to songs
 <details><summary><i>Show details</i></summary>
 
 * An audio file can be attached to a song in Malachi.  First you will need to place the audio file (mp3 format only) in the `audio` folder in the main Malachi folder.
@@ -85,9 +85,9 @@
 
 ***
 
-## Bible passages
+# Bible passages
 
-### Adding a passage to the service
+## Adding a passage to the service
 
 * Click on the book icon to access the Bible tab:
 
@@ -113,7 +113,7 @@
 
   ![image](https://user-images.githubusercontent.com/13667773/210248136-1cd6ab80-d828-4802-a2b6-51acfedd16d9.png)
 
-### Versions and parallel versions
+## Versions and parallel versions
 
 <details><summary><i>Show details</i></summary>
 
@@ -135,20 +135,51 @@
 
 ***
 
-## Presentations
+# Presentations
+
+## Adding a presentation to the service
+
+* The presentation will need to be placed in the `presentations` folder in the main Malachi folder.  All formats that can be opened by LibreOffice Impress are supported (`.ppt`, `.pptx` and `.odp`).
+
+* Click on the presentation icon to access the Presentations tab:
+
+  ![image](https://user-images.githubusercontent.com/13667773/210250818-d29a6b93-fd32-42eb-8c9e-6cb3aaff2e0b.png)
+
+* Find the presentation file in the list of presentations and click on the `+` button next to it to add it to the service plan.
+
+  ![image](https://user-images.githubusercontent.com/13667773/210251443-ac5b1dec-90f6-4225-8a21-92c96252c7c0.png)
+
+* If you have copied the presentation to the `presentations` folder after starting Malachi you will need to click the refresh button to make it show up in the list of presentations.
+
+  ![image](https://user-images.githubusercontent.com/13667773/210251610-60c30fd1-8304-4911-8d81-be5445233344.png)
+
+* After adding a presentation to the service plan a confirmation message will briefly appear in the bottom left of your screen.
+
+  ![image](https://user-images.githubusercontent.com/13667773/210251737-28668a2f-94f4-456e-9b44-666e74c2d959.png)
+
+## Showing a presentation
+
+* Make the presentation the active service item by clicking the <code>&larr;</code> button next to it in the service plan.
+
+  ![image](https://user-images.githubusercontent.com/13667773/210252171-26712d8f-64e9-491c-b2c3-e8802b23b06d.png)
+
+* Click on the play button on the left of the screen.  This will start the presentation in the presenter view of LibreOffice Impress.
+
+  ![image](https://user-images.githubusercontent.com/13667773/210252303-bea33f74-2212-44ef-9844-80db4d2ed028.png)
+
 
 ***
 
-## Videos
+# Videos
 
 ***
 
-## Loops and backgrounds
+# Loops and backgrounds
 
 ***
 
-## Settings
+# Settings
 
 ***
 
-## Updating Malachi
+# Updating Malachi
