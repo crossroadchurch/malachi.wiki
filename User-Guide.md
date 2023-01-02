@@ -1,4 +1,22 @@
-# Service Plan
+# Services
+
+## Using the service plan
+
+* Click on the list icon to access the Service Plan tab, which is the default view when you start Malachi:
+
+  ![image](https://user-images.githubusercontent.com/13667773/210254971-6979dc4e-740a-4684-806c-fb45dcbddf0e.png)
+
+* The service plan is listed on the right hand side of the page.  Initially it is empty but you can add [songs](https://github.com/crossroadchurch/malachi/wiki/User-Guide#adding-a-song-to-the-service), [Bible passages](https://github.com/crossroadchurch/malachi/wiki/User-Guide#adding-a-passage-to-the-service), [presentations](https://github.com/crossroadchurch/malachi/wiki/User-Guide#adding-a-presentation-to-the-service) and [videos](https://github.com/crossroadchurch/malachi/wiki/User-Guide#adding-a-video-to-the-service) to it.
+
+* The active service item (song, Bible passage etc) is indicated by a yellow highlight in the service plan list.  To change the active service item, either double click on its name in the service plan list or click on the <code>&larr;</code> to the left of its name.  You can also move up and down through the service plan by using the `Page Up` and `Page Down` keys on your keyboard.
+
+  ![image](https://user-images.githubusercontent.com/13667773/210255788-0a8938a1-786f-42f5-93d3-a12f795c500a.png)
+
+* You can reorder the service plan by clicking and dragging the items around the list.
+
+## Saving and loading service plans
+
+## Start a countdown
 
 ***
 
