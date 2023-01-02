@@ -167,10 +167,43 @@
 
   ![image](https://user-images.githubusercontent.com/13667773/210252303-bea33f74-2212-44ef-9844-80db4d2ed028.png)
 
+* Press the `Esc` key on your keyboard to exit the LibreOffice Impress presenter view and return to Malachi.  If you had a loop running before you can restart it by pressing the `Restore loop` button.
 
 ***
 
 # Videos
+
+## Adding a video to the service
+
+* The video will need to be placed in the `videos` folder in the main Malachi folder.  The following video formats are supported: `.mpg`, `.mp4` and `.mov`.
+
+* Click on the video icon to access the Videos tab:
+
+  ![image](https://user-images.githubusercontent.com/13667773/210253447-aa499a3d-7356-4183-a9fd-d9126d6581a3.png)
+
+* Find the video in the list of videos and click on the `+` button next to it to add it to the service plan.
+
+  ![image](https://user-images.githubusercontent.com/13667773/210253562-615ef202-860c-49b7-8efa-64a70b86c903.png)
+
+* If you have copied the video to the `videos` folder after starting Malachi you will need to click the refresh button to make it show up in the list of videos.
+
+  ![image](https://user-images.githubusercontent.com/13667773/210251610-60c30fd1-8304-4911-8d81-be5445233344.png)
+
+* After adding a video to the service plan a confirmation message will briefly appear in the bottom left of your screen.
+
+  ![image](https://user-images.githubusercontent.com/13667773/210253607-23445e5b-f6f2-45bd-853e-f47ca2d23ba4.png)
+
+## Showing a video
+
+* Make the video the active service item by clicking the <code>&larr;</code> button next to it in the service plan.
+
+  ![image](https://user-images.githubusercontent.com/13667773/210253653-f2ff8a9e-9f42-4f8d-ab6c-e9fd5a0a3f67.png)
+
+* Click on the play button on the left of the screen to start playback of the video.  The bar below the play button shows the progress of the playback and the total duration of the video is listed below this.
+
+  ![image](https://user-images.githubusercontent.com/13667773/210253959-e41bc0b8-50f1-4239-a839-a5daf54a6b68.png)
+
+* At the end of the video, press the Stop button to remove the video from the screen.  If you had a loop running before the video and it does not restart automatically, you can press the `Restore loop` button to restart it manually.
 
 ***
 
