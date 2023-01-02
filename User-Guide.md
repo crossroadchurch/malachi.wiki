@@ -1,19 +1,19 @@
-
-
 ## Service Plan
+
+***
 
 ## Songs
 
-### Adding a song to a service
+### Adding a song to the service
 * Click on the musical notes icon to access the Songs tab:
 
-  ![image](https://user-images.githubusercontent.com/13667773/210229226-d378f0e3-27d3-4fdc-9e23-6e456dc471b8.png)
+  ![image](https://user-images.githubusercontent.com/13667773/210245942-7183004d-5051-463e-9f67-a0e74fb9971b.png)
 
-* Enter all or part of the song's title in the search box.  Press Enter or click Search to find all songs that match your search terms.  You can also search using some of the song's lyrics.
+* Enter all or part of the song's title in the search box.  Press Enter or click `Search` to find all songs that match your search terms.  You can also search using some of the song's lyrics.
 
   ![image](https://user-images.githubusercontent.com/13667773/210229673-422169e1-7555-4dd0-8fbe-1a7d38e3cc3f.png)
 
-* Locate the song that you want to add in the results list and click on the Plus button to add it to the service plan.  If you want to check the lyrics of the song before adding it to the service then click on the Edit button (to the left of the Plus button).  This will open the Edit song screen (see next section for more details).
+* Locate the song that you want to add in the results list and click on the `+` button to add it to the service plan.  If you want to check the lyrics of the song before adding it to the service then click on the Edit button (to the left of the Plus button).  This will open the Edit song screen (see next section for more details).
 
   ![image](https://user-images.githubusercontent.com/13667773/210230033-48d6b6a7-e2ad-4041-95ee-8fe5c422b3b4.png)
 
@@ -22,8 +22,9 @@
   ![image](https://user-images.githubusercontent.com/13667773/210230131-d24fc9df-8342-48bb-b6a2-ff100fe360fa.png)
 
 ### Editing a song
+<details><summary><i>Show details</i></summary>
 
-* Open the Songs tab and search for the song that you want to edit.  Click on the Edit song button (next to the Plus button) to open the Edit Song screen.
+* Open the Songs tab and search for the song that you want to edit.  Click on the Edit song button (next to the `+` button) to open the Edit Song screen.
 
   ![image](https://user-images.githubusercontent.com/13667773/210230510-05af1392-7e93-4fac-8c58-9492f8da0162.png)
 
@@ -50,11 +51,14 @@
 
   ![image](https://user-images.githubusercontent.com/13667773/210231938-347b0174-3ce3-4bdd-8678-8a54f92562d2.png)
 
-* When you have finished editing the song, click on the Save button to save your changes and return to the main Malachi screen.  Alternatively, click Cancel to close the Edit Song screen without saving your changes.
+* When you have finished editing the song, click on the `Save` button to save your changes and return to the main Malachi screen.  Alternatively, click `Cancel` to close the Edit Song screen without saving your changes.
 
   ![image](https://user-images.githubusercontent.com/13667773/210232046-7f80f3a0-d404-492b-8e1b-0440ae5ddd84.png)
 
+</details>
+
 ### Adding audio to songs
+<details><summary><i>Show details</i></summary>
 
 * An audio file can be attached to a song in Malachi.  First you will need to place the audio file (mp3 format only) in the `audio` folder in the main Malachi folder.
 
@@ -62,32 +66,71 @@
 
   ![image](https://user-images.githubusercontent.com/13667773/210232606-208fbb9c-e9f8-414d-95a1-3d3d87dea075.png)
 
-* Click on the Plus button in the Audio section of the screen:
+* Click on the `+` button in the Audio section of the screen:
 
   ![image](https://user-images.githubusercontent.com/13667773/210233102-82bc82c9-617d-4dd6-8912-fa7f97933144.png)
 
-* All audio files in the `audio` folder will be displayed in this list. Select the correct recording by clicking on the dot to the left of its name and then click Attach.
+* All audio files in the `audio` folder will be displayed in this list. Select the correct recording by clicking on the dot to the left of its name and then click `Attach`.
 
   ![image](https://user-images.githubusercontent.com/13667773/210233296-65ff61d8-1fff-4337-b795-9ab7196a7df5.png)
 
-* The Audio section is now updated to show the attached audio recording. You can click the Plus button to change the attached track, or the Minus button to unattach the recording.
+* The Audio section is now updated to show the attached audio recording. You can click the `+` button to change the attached track, or the `-` button to unattach the recording.
 
   ![image](https://user-images.githubusercontent.com/13667773/210233384-6cfb8d5d-709c-4495-b35a-0f59e9f0ebe5.png)
 
 * When you display the song in the service some audio controls will be added above the song lyrics.  These can be used to play, pause and stop the audio recording.
 
   ![image](https://user-images.githubusercontent.com/13667773/210233704-8cca7bd1-c832-4c2a-84a0-67b324bfee26.png)
+</details>
+
+***
 
 ## Bible passages
 
+### Adding a passage to the service
+
+* Click on the book icon to access the Bible tab:
+
+  ![image](https://user-images.githubusercontent.com/13667773/210246352-60c63a26-fcf3-4abc-a523-80f036517204.png)
+
+* Enter the Bible reference in the search box, click on the version of the Bible that you want to use and then click on `Search` to locate the passage.
+
+  ![image](https://user-images.githubusercontent.com/13667773/210246866-0bfdbc0d-6b22-4378-ad6b-a233dd015e7d.png)
+
+* _Alternatively you can search for all occurances of a particular word or phrase by changing the search type from_ `Ref` _to_ `Text` _below the search box._
+
+  ![image](https://user-images.githubusercontent.com/13667773/210247006-e41b8030-bf0b-4d24-8794-1d15602da34f.png)
+
+* All the verses that match your search will be listed below the search box.  You can add them to the service by clicking `Add to service`.
+
+  ![image](https://user-images.githubusercontent.com/13667773/210247725-d81ecaad-262a-480e-8d30-1bf9cae937c9.png)
+
+* The tick boxes to the left of the verses can be used to specify which verses are added to the service.  Select/unselect the verses as appropriate before clicking `Add to service`.  You can also you the `Select all` and `Select none` buttons to control which verses are selected.
+
+  ![image](https://user-images.githubusercontent.com/13667773/210248009-f15dcb41-d54e-4942-a68b-9bcc49eab506.png)
+
+* After adding a passage to the service plan a confirmation message will briefly appear in the bottom left of your screen.
+
+  ![image](https://user-images.githubusercontent.com/13667773/210248136-1cd6ab80-d828-4802-a2b6-51acfedd16d9.png)
+
 ### Versions and parallel versions
+
+***
 
 ## Presentations
 
+***
+
 ## Videos
+
+***
 
 ## Loops and backgrounds
 
+***
+
 ## Settings
+
+***
 
 ## Updating Malachi
