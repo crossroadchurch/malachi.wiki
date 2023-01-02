@@ -38,6 +38,23 @@
 
   ![image](https://user-images.githubusercontent.com/13667773/210231386-d98f5d8b-db86-45ce-a5e2-ec9116920ac9.png)
 
+* Use the Verse order box to specify the running order for the song, using the section tags that you used in the song's lyrics:
+  
+  ![image](https://user-images.githubusercontent.com/13667773/210231674-0e899f85-f826-447d-8ec3-97067e64d4ec.png)
+
+* If you have added chords to the song you will also need to specify the song's key:
+
+  ![image](https://user-images.githubusercontent.com/13667773/210231868-1e2ba7cc-a9c7-4c93-85fa-707ae244f259.png)
+
+* The transpose slider can be used to transpose the song into a new key.  The transposed key will be displayed to the right of the slider:
+
+  ![image](https://user-images.githubusercontent.com/13667773/210231938-347b0174-3ce3-4bdd-8678-8a54f92562d2.png)
+
+* When you have finished editing the song, click on the Save button to save your changes and return to the main Malachi screen.  Alternatively, click Cancel to close the Edit song screen without saving your changes.
+
+  ![image](https://user-images.githubusercontent.com/13667773/210232046-7f80f3a0-d404-492b-8e1b-0440ae5ddd84.png)
+
+
 
 ### Adding audio to songs
 
