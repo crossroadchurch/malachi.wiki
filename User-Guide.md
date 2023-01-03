@@ -300,6 +300,32 @@
 
 # Loops and backgrounds
 
+The main screen in Malachi can either be blank, have a looped video background, or a still image background.  
+
+Please note that if you have opted to use a still image as the background for either songs or Bible passages, but then try to start a loop, the still image will be displayed in preference to the loop. In this case you will need to remove the still image background in order to see the looped video.
+
+## Using a looped video background
+
+* The looped video will need to be placed in the `loops` folder in the main Malachi folder.  The following video formats are supported: `.mpg`, `.mp4` and `.mov`.
+
+* Click on the picture icon to access the Backgrounds tab:
+
+  ![image](https://user-images.githubusercontent.com/13667773/210438526-94108c01-2b4d-4143-8966-78d35ceca6e6.png)
+
+* Click the `+` button next to the looped video that you want to start.  This choice is not saved with a service, so will need to be done each time Malachi is started.
+
+  ![image](https://user-images.githubusercontent.com/13667773/210438787-aaa63eb2-0a61-40af-9186-c81be57fdc94.png)
+
+* If you have copied the looped video to the `loops` folder after starting Malachi you will need to click the refresh button to make it show up in the list of looped videos.
+
+  ![image](https://user-images.githubusercontent.com/13667773/210251610-60c30fd1-8304-4911-8d81-be5445233344.png)
+
+* To cancel a running loop, click the `Clear loop` button:
+
+  ![image](https://user-images.githubusercontent.com/13667773/210438893-b7799e22-e83a-42ed-a380-afc48949c701.png)
+
+## Using a still image background
+
 ***
 
 # Settings
