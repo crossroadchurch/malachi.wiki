@@ -54,11 +54,7 @@
 
   ![image](https://user-images.githubusercontent.com/13667773/210262314-8498d63b-b2fb-4ad5-91f5-8810035ade8b.png)
 
-
   * The countdown will automatically disappear when it reaches zero, but you can stop it early by clicking the `Cancel countdown` button.
-
-
-
 
 </details>
 
@@ -308,7 +304,7 @@ Please note that if you have opted to use a still image as the background for ei
 
 * The looped video will need to be placed in the `loops` folder in the main Malachi folder.  The following video formats are supported: `.mpg`, `.mp4` and `.mov`.
 
-* Click on the picture icon to access the Backgrounds tab:
+* Click on the picture icon to access the Loops and Backgrounds tab:
 
   ![image](https://user-images.githubusercontent.com/13667773/210438526-94108c01-2b4d-4143-8966-78d35ceca6e6.png)
 
@@ -325,6 +321,27 @@ Please note that if you have opted to use a still image as the background for ei
   ![image](https://user-images.githubusercontent.com/13667773/210438893-b7799e22-e83a-42ed-a380-afc48949c701.png)
 
 ## Using a still image background
+
+* The image will need to be placed in the `backgrounds` folder in the main Malachi folder.  The following image formats are supported: `.jpg` and `.png`.
+
+* Click on the picture icon to access the Loops and Backgrounds tab:
+
+  ![image](https://user-images.githubusercontent.com/13667773/210438526-94108c01-2b4d-4143-8966-78d35ceca6e6.png)
+
+* Click on the musical notes icon next to an image to make it the background image for songs, and the book icon next to an image to make it the background image for Bible passages.
+
+  ![image](https://user-images.githubusercontent.com/13667773/210440700-5990fb6f-fd0e-4759-9f92-7d004faa2c2a.png)
+
+* The chosen background images will be shown at the top of the Backgrounds section. These choices will be saved and do not need to be re-chosen each time Malachi is started. To cancel the chosen background image for songs or Bible passages, click on the `-` sign next to Songs or Bible, as appropriate.
+
+  ![image](https://user-images.githubusercontent.com/13667773/210441440-beb2e4a6-b541-4910-b913-2f75b98cb6d9.png)
+
+* If you have copied the image to the `backgrounds` folder after starting Malachi you will need to click the refresh button to make it show up in the list of images.
+
+  ![image](https://user-images.githubusercontent.com/13667773/210251610-60c30fd1-8304-4911-8d81-be5445233344.png)
+
+
+
 
 ***
 
