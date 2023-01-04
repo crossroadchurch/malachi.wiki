@@ -340,12 +340,81 @@ Please note that if you have opted to use a still image as the background for ei
 
   ![image](https://user-images.githubusercontent.com/13667773/210251610-60c30fd1-8304-4911-8d81-be5445233344.png)
 
-
-
-
 ***
 
 # Settings
+
+* Click on the gears icon to access the Settings tab:
+
+  ![image](https://user-images.githubusercontent.com/13667773/210655496-a03f39df-77ca-4803-b462-555751d7cdd2.png)
+
+* Click on the three dots next to the settings section that you want to expand:
+
+  ![image](https://user-images.githubusercontent.com/13667773/210655637-795dc8c6-94fa-4219-ad35-3b14c3588635.png)
+
+## Main area
+
+This contains settings related to how Songs and Bible passages (without parallel versions) are displayed on the main screen.
+
+<details><summary><i>Show details of available settings</i></summary>
+
+  * **Song area width** - how much of the available screen width is used by Songs - minimum 50%, maximum 100%.
+  * **Font size** - measured in terms of the available screen height - minimum 5%, maximum 20%.
+  * **Max lines per slide** - minimum 1, maximum 10.
+  * **Top margin** - measured in terms of the available screen height - minimum 0%, maximum 25%.
+  * **Song and Bible text colour** - represented as a hex colour code (e.g. `FF0000` = red). Press `Enter` after inputting a new colour code to save your changes - the background colour of the text box will change to reflect the chosen colour.
+  * **Text outline** - the available options are `Drop shadow`, `Outlined` or `None`.
+
+</details>
+
+## Parallel Bible passages
+
+Parallel Bible passages are displayed in two columns on the main screen, with the primary version on the left and the parallel version on the right.
+
+<details><summary><i>Show details of available settings</i></summary>
+
+  * **Column width** - how much of the available screen width is used by each column - minimum 30%, maximum 50%.
+  * **Font size** - measured in terms of the available screen height - minimum 5%, maximum 20%.
+  * **Max lines per slide** - minimum 1, maximum 10.
+
+</details>
+
+## Countdowns
+
+Countdowns consist of two parts: a header message that appears above the countdown, such as "Welcome!", and the countdown itself.
+
+<details><summary><i>Show details of available settings</i></summary>
+
+  * **Header font size** - measured in terms of the available screen height - minimum 1%, maximum 50%.
+  * **Header text** - press `Enter` after inputting your new message to save the changes.
+  * **Countdown font size** - measured in terms of the available screen height - minimum 1%, maximum 50%.
+  * **Countdown top margin** - measured in terms of the available screen height - minimum 0%, maximum 100%.
+
+</details>
+
+## Copyright area
+
+The copyright information for songs can be displayed at the bottom left of Song slides.
+
+<details><summary><i>Show details of available settings</i></summary>
+
+
+  * **Display copyright** - can be toggled `On` or `Off`.
+  * **Copyright font size** - measured in terms of the available screen height, in increments of 0.1% - minimum 10 (1%), maximum 50 (5%).
+  * **Copyright area width** - measured in terms of the available screen width - minimum 20%, maximum 90%.
+
+</details>
+
+## Verse order area
+
+The running order for songs can be displayed at the bottom right of Song slides.
+
+<details><summary><i>Show details of available settings</i></summary>
+
+  * **Display verse order** - can be toggled `On` or `Off`.
+  * **Verse order font size** - measured in terms of the available screen height, in increments of 0.1% - minimum 10 (1%), maximum 50 (5%).
+  * **Verse order area width** - measured in terms of the available screen width - minimum 20%, maximum 90%.
+</details>
 
 ***
 
