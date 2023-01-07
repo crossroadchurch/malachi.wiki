@@ -130,6 +130,17 @@
 
 </details>
 
+## Creating a new song
+<details><summary><i>Show details</i></summary>
+
+* Open the songs tab and click on the `Create song` button:
+  
+  ![image](https://user-images.githubusercontent.com/13667773/211147047-1c6cc7fb-143d-48f8-91a1-96c718246319.png)
+
+* Enter the song's information into the Create Song screen that appears (refer to the previous section for details of what information can be added) and click `Save` when you have finished.  At a minimum you should add the song's name, lyrics and verse order.
+
+</details>
+
 ## Adding audio to songs
 <details><summary><i>Show details</i></summary>
 
