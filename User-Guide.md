@@ -378,15 +378,16 @@ This contains settings related to how Songs and Bible passages (without parallel
 
 </details>
 
-## Parallel Bible passages
+## Bible passages
 
-Parallel Bible passages are displayed in two columns on the main screen, with the primary version on the left and the parallel version on the right.
+Parallel Bible passages are displayed in two columns on the main screen, with the primary version on the left and the parallel version on the right.  Bible passages without a parallel version are formatted using the **Main area** settings, parallel passages use the settings in this section.
 
 <details><summary><i>Show details of available settings</i></summary>
 
-  * **Column width** - how much of the available screen width is used by each column - minimum 30%, maximum 50%.
-  * **Font size** - measured in terms of the available screen height - minimum 5%, maximum 20%.
-  * **Max lines per slide** - minimum 1, maximum 10.
+  * **Default Bible version** - which Bible version is selected for searches in the Bible tab when you open Malachi.
+  * **Parallel column width** - how much of the available screen width is used by each column - minimum 30%, maximum 50%.
+  * **Parallel font size** - measured in terms of the available screen height - minimum 5%, maximum 20%.
+  * **Parallel max lines per slide** - minimum 1, maximum 10.
 
 </details>
 
