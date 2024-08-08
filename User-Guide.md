@@ -477,3 +477,21 @@ See [Deleting a song](https://github.com/crossroadchurch/malachi/wiki/User-Guide
 ***
 
 # Updating Malachi
+
+* On startup, Malachi checks to see whether an update is available.  If so, the Update tab will be present and can be accessed by clicking on the update icon:
+
+  ![image](https://github.com/user-attachments/assets/2504c968-5934-457f-adb2-2b76a7d16724)
+
+* Before updating save your service and then click on the `Update Malachi` button.
+
+  ![image](https://github.com/user-attachments/assets/2a9bd26f-7a76-4ec8-968e-952ddace0320)
+
+* Depending on the speed of your computer and internet connection it may take a few minutes to complete the update process.  Whilst Malachi is updating the red _Connection refused_ message will pop up at bottom left.
+
+  ![image](https://github.com/user-attachments/assets/d1921749-0b97-44df-bfe7-32ef34111906)
+
+* Once the update is complete the green _Connected to Malachi_ server message will pop up at bottom left.
+
+  ![image](https://github.com/user-attachments/assets/a8ded8d4-dee6-4ec4-bd8c-b15fc7293009)
+
+* To complete the update and make sure that your browser is using the latest version of the app, refresh it by pressing `Ctrl` + `Shift` + `R`.
