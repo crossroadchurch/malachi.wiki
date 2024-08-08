@@ -207,13 +207,13 @@
 
 * Click on the book icon to access the Bible tab:
 
-  ![image](https://user-images.githubusercontent.com/13667773/210246352-60c63a26-fcf3-4abc-a523-80f036517204.png)
+  ![image](https://github.com/user-attachments/assets/2cc2fcf0-164f-4027-bbe6-14ab44038069)
 
 * Enter the Bible reference in the search box, click on the version of the Bible that you want to use and then click on `Search` to locate the passage.
 
   ![image](https://user-images.githubusercontent.com/13667773/210246866-0bfdbc0d-6b22-4378-ad6b-a233dd015e7d.png)
 
-* _Alternatively you can search for all occurances of a particular word or phrase by changing the search type from_ `Ref` _to_ `Text` _below the search box._
+* _Alternatively you can search for all occurrances of a particular word or phrase by changing the search type from_ `Ref` _to_ `Text` _below the search box._
 
   ![image](https://user-images.githubusercontent.com/13667773/210247006-e41b8030-bf0b-4d24-8794-1d15602da34f.png)
 
@@ -221,9 +221,9 @@
 
   ![image](https://user-images.githubusercontent.com/13667773/210247725-d81ecaad-262a-480e-8d30-1bf9cae937c9.png)
 
-* The tick boxes to the left of the verses can be used to specify which verses are added to the service.  Select/unselect the verses as appropriate before clicking `Add to service`.  You can also you the `Select all` and `Select none` buttons to control which verses are selected.
+* You can toggle which verses are included by clicking on them - only those verses with a blue background will be added to the service when you click `Add to service`.  You can also use the `Select all` and `Select none` buttons to control which verses are selected.
 
-  ![image](https://user-images.githubusercontent.com/13667773/210248009-f15dcb41-d54e-4942-a68b-9bcc49eab506.png)
+  ![image](https://github.com/user-attachments/assets/e60cf988-c30e-4c66-9691-376d00816810)
 
 * After adding a passage to the service plan a confirmation message will briefly appear in the bottom left of your screen.
 
@@ -273,7 +273,7 @@
 
 * Click on the presentation icon to access the Presentations tab:
 
-  ![image](https://user-images.githubusercontent.com/13667773/210250818-d29a6b93-fd32-42eb-8c9e-6cb3aaff2e0b.png)
+  ![image](https://github.com/user-attachments/assets/85ef81d5-1f68-4d3f-bc84-e070f60e3c3e)
 
 * Find the presentation file in the list of presentations and click on the `+` button next to it to add it to the service plan.
 
@@ -309,7 +309,7 @@
 
 * Click on the video icon to access the Videos tab:
 
-  ![image](https://user-images.githubusercontent.com/13667773/210253447-aa499a3d-7356-4183-a9fd-d9126d6581a3.png)
+  ![image](https://github.com/user-attachments/assets/231b802c-cea9-4753-8422-7e247d6c6ce8)
 
 * Find the video in the list of videos and click on the `+` button next to it to add it to the service plan.
 
@@ -349,7 +349,7 @@ Please note that if you have opted to use a still image as the background for ei
 
 * Click on the picture icon to access the Loops and Backgrounds tab:
 
-  ![image](https://user-images.githubusercontent.com/13667773/210438526-94108c01-2b4d-4143-8966-78d35ceca6e6.png)
+  ![image](https://github.com/user-attachments/assets/77fbbb48-d3d5-44d6-9413-ace26d251b72)
 
 * Click the `+` button next to the looped video that you want to start.  This choice is not saved with a service, so will need to be done each time Malachi is started.
 
@@ -369,7 +369,7 @@ Please note that if you have opted to use a still image as the background for ei
 
 * Click on the picture icon to access the Loops and Backgrounds tab:
 
-  ![image](https://user-images.githubusercontent.com/13667773/210438526-94108c01-2b4d-4143-8966-78d35ceca6e6.png)
+  ![image](https://github.com/user-attachments/assets/ec1bfb87-0490-4ceb-b35f-18411e203b0b)
 
 * Click on the musical notes icon next to an image to make it the background image for songs, and the book icon next to an image to make it the background image for Bible passages.
 
@@ -389,11 +389,11 @@ Please note that if you have opted to use a still image as the background for ei
 
 * Click on the gears icon to access the Settings tab:
 
-  ![image](https://user-images.githubusercontent.com/13667773/210655496-a03f39df-77ca-4803-b462-555751d7cdd2.png)
+  ![image](https://github.com/user-attachments/assets/70637fc9-544c-4fe7-bb49-32964ee5ba20)
 
 * Click on the three dots next to the settings section that you want to expand:
 
-  ![image](https://user-images.githubusercontent.com/13667773/210655637-795dc8c6-94fa-4219-ad35-3b14c3588635.png)
+  ![image](https://github.com/user-attachments/assets/eab5c613-d888-44d1-9e70-92c19fc0217a)
 
 ## Main area
 
@@ -405,7 +405,10 @@ This contains settings related to how Songs and Bible passages (without parallel
   * **Font size** - measured in terms of the available screen height - minimum 5%, maximum 20%.
   * **Max lines per slide** - minimum 1, maximum 10.
   * **Top margin** - measured in terms of the available screen height - minimum 0%, maximum 25%.
-  * **Song and Bible text colour** - represented as a hex colour code (e.g. `FF0000` = red). Press `Enter` after inputting a new colour code to save your changes - the background colour of the text box will change to reflect the chosen colour.
+  * **Song and Bible text colour** - drag the sliders to adjust the red, green and blue components of the colour - the resulting colour will be displayed in the box on the right.  Click on `Save colour` when you are happy with the colour.
+  
+    ![image](https://github.com/user-attachments/assets/ee84a340-d8c7-4f94-b381-dd468c5d9402)
+
   * **Text outline** - the available options are `Drop shadow`, `Outlined` or `None`.
 
 </details>
@@ -459,6 +462,17 @@ The running order for songs can be displayed at the bottom right of Song slides.
   * **Verse order font size** - measured in terms of the available screen height, in increments of 0.1% - minimum 10 (1%), maximum 50 (5%).
   * **Verse order area width** - measured in terms of the available screen width - minimum 20%, maximum 90%.
 </details>
+
+## App settings
+
+<details><summary><i>Show details of available settings</i></summary>
+
+  * **Song and Bible text (scale by)** - scale factor to increase the size of song text and Bible text within the app only (this does not change the size of text sent to the screen) - minimum 1, maximum 3, in increments of 0.1.
+</details>
+
+## Song Recycle Bin
+
+See [Deleting a song](https://github.com/crossroadchurch/malachi/wiki/User-Guide/_edit#deleting-a-song) for details of how the Song Recycle Bin works.
 
 ***
 
