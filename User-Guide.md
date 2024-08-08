@@ -4,7 +4,7 @@
 
 * Click on the list icon to access the Service Plan tab, which is the default view when you start Malachi:
 
-  ![image](https://user-images.githubusercontent.com/13667773/210254971-6979dc4e-740a-4684-806c-fb45dcbddf0e.png)
+  ![image](https://github.com/user-attachments/assets/0f9cd33e-2a06-47eb-bcfb-51f8c33e83d3)
 
 * The service plan is listed on the right hand side of the page.  Initially it is empty but you can add [songs](https://github.com/crossroadchurch/malachi/wiki/User-Guide#adding-a-song-to-the-service), [Bible passages](https://github.com/crossroadchurch/malachi/wiki/User-Guide#adding-a-passage-to-the-service), [presentations](https://github.com/crossroadchurch/malachi/wiki/User-Guide#adding-a-presentation-to-the-service) and [videos](https://github.com/crossroadchurch/malachi/wiki/User-Guide#adding-a-video-to-the-service) to it.
 
@@ -25,9 +25,9 @@
 
 * Click on `Load` to load a saved service.  If you have made changes to the current service plan you will be given the option to save them before proceeding.  A list of saved services will then be displayed:
 
-  ![image](https://user-images.githubusercontent.com/13667773/210261523-4996a1f0-72c9-4df4-9374-68213ef8bca5.png)
+  ![image](https://github.com/user-attachments/assets/37a925aa-457a-4b15-b5bf-383482d73a2a)
 
-  * Select the correct service by clicking on the dot to the left of its name and then click `Load`.
+  * Select the correct service by clicking on its name and then click `Load`.
 
 * Click on `Save` to save the current service plan.  If this is the first time that you have saved this service plan then you will be prompted to give it a filename.
 
@@ -65,7 +65,7 @@
 ## Adding a song to the service
 * Click on the musical notes icon to access the Songs tab:
 
-  ![image](https://user-images.githubusercontent.com/13667773/210245942-7183004d-5051-463e-9f67-a0e74fb9971b.png)
+  ![image](https://github.com/user-attachments/assets/fad79774-d293-4ffb-9582-c9d9310831db)
 
 * Enter all or part of the song's title in the search box.  Press Enter or click `Search` to find all songs that match your search terms.  You can also search using some of the song's lyrics.
 
@@ -103,7 +103,7 @@
 
 * You can edit the song's name, author and copyright information using the text boxes on the left hand side of the screen.
 
-  ![image](https://user-images.githubusercontent.com/13667773/210230695-e5b30f73-faf3-40c1-b604-451a7ba41718.png)
+  ![image](https://github.com/user-attachments/assets/8ab4b9a3-2231-4d66-b427-1e88dde783b2)
 
 * You can edit the song's lyrics in the large text box on the right of the screen:
   * Different sections of the song, such as verses and choruses can be specified by starting them with a tag in angle brackets, such as `<C1>`.
@@ -114,15 +114,20 @@
 
 * Use the Verse order box to specify the running order for the song, using the section tags that you used in the song's lyrics:
   
-  ![image](https://user-images.githubusercontent.com/13667773/210231674-0e899f85-f826-447d-8ec3-97067e64d4ec.png)
+  ![image](https://github.com/user-attachments/assets/685d15e3-daff-4e92-9aa3-9f80b565ff4c)
 
 * If you have added chords to the song you will also need to specify the song's key:
 
-  ![image](https://user-images.githubusercontent.com/13667773/210231868-1e2ba7cc-a9c7-4c93-85fa-707ae244f259.png)
+  ![image](https://github.com/user-attachments/assets/66ee2a4f-9330-483f-b1d2-ee97e32e3e69)
 
-* The transpose slider can be used to transpose the song into a new key.  The transposed key will be displayed to the right of the slider:
+* The transpose buttons can be used to transpose the song into a new key.  Each button press moves the song up or down by one semitone.  The transposed key will be displayed between the two buttons:
 
-  ![image](https://user-images.githubusercontent.com/13667773/210231938-347b0174-3ce3-4bdd-8678-8a54f92562d2.png)
+  ![image](https://github.com/user-attachments/assets/e897485b-ce36-4cce-a496-c0b46cd2b02a)
+
+* Musical fills, such as intros and outros, can be specified in the fills box.  One fill, containing only chords, should be placed on each line - there is no need to finish the line with an `@`.  Fills can be used in the song's verse order in the same way as other song sections by inserting the fill number, remembering the `:` at the start (e.g. `V1` `:1` `C1`).
+  
+  ![image](https://github.com/user-attachments/assets/6f79a872-b739-4be2-b19a-88f9109328bc)
+
 
 * When you have finished editing the song, click on the `Save` button to save your changes and return to the main Malachi screen.  Alternatively, click `Cancel` to close the Edit Song screen without saving your changes.
 
@@ -152,19 +157,46 @@
 
 * Click on the `+` button in the Audio section of the screen:
 
-  ![image](https://user-images.githubusercontent.com/13667773/210233102-82bc82c9-617d-4dd6-8912-fa7f97933144.png)
+  ![image](https://github.com/user-attachments/assets/e155fa0a-6977-43b6-831e-812dd196dfcf)
 
-* All audio files in the `audio` folder will be displayed in this list. Select the correct recording by clicking on the dot to the left of its name and then click `Attach`.
+* All audio files in the `audio` folder will be displayed in this list. Select the correct recording by clicking on its name and then click `Attach`.
 
-  ![image](https://user-images.githubusercontent.com/13667773/210233296-65ff61d8-1fff-4337-b795-9ab7196a7df5.png)
+  ![image](https://github.com/user-attachments/assets/8144cec1-c7ff-4a0e-9f0a-2598e2c445d9)
 
-* The Audio section is now updated to show the attached audio recording. You can click the `+` button to change the attached track, or the `-` button to unattach the recording.
+* The Audio section is now updated to show the attached audio recording. You can unattach the audio file by clicking the `-` button.
 
-  ![image](https://user-images.githubusercontent.com/13667773/210233384-6cfb8d5d-709c-4495-b35a-0f59e9f0ebe5.png)
+  ![image](https://github.com/user-attachments/assets/9f794726-a402-4e1c-9fa4-ace42339b7c1)
 
 * When you display the song in the service some audio controls will be added above the song lyrics.  These can be used to play, pause and stop the audio recording.
 
   ![image](https://user-images.githubusercontent.com/13667773/210233704-8cca7bd1-c832-4c2a-84a0-67b324bfee26.png)
+</details>
+
+## Deleting a song
+<details><summary><i>Show details</i></summary>
+
+* Open the Songs tab and search for the song.  Click on the Edit button to open the Edit Song screen.
+
+  ![image](https://github.com/user-attachments/assets/f6b19167-9ebe-4553-a61e-8e40dd73bb2b)
+
+* Click the `Delete song` button at bottom left, and then click `Delete` on the confirmation message that appears.
+
+  ![image](https://github.com/user-attachments/assets/40c2c569-0799-49a6-8c19-18d3203be7ba)
+
+* Songs that are deleted will be placed in the Song Recycle Bin.  This can be accessed by going to the Settings tab and then clicking on the three dots next to `Song Recycle Bin`.
+  
+  ![image](https://github.com/user-attachments/assets/56c87906-62b2-4000-a4fd-48692b70a45b)
+
+  ![image](https://github.com/user-attachments/assets/3be61896-2447-47fe-aa16-eff15048d3eb)
+
+* A song that has been deleted by mistake can be undeleted by clicking on the undo arrow to the right of its name.
+
+  ![image](https://github.com/user-attachments/assets/2ad6beca-5362-4bfe-bba8-9bf261a77abd)
+
+* The song recycle bin can be permanently emptied by clicking on the `Empty Song Recycle Bin` button, and then choosing `Empty Bin` on the confirmation message that appears.  This action cannot be reversed.
+
+  ![image](https://github.com/user-attachments/assets/fd48f853-5289-4942-801a-a02bbdc49610)
+
 </details>
 
 ***
