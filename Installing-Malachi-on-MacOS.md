@@ -52,3 +52,24 @@ cd ~/Malachi && pyenv local 3.12.5
 ```
 python -m pip install -r https://raw.githubusercontent.com/crossroadchurch/malachi/master/mac_requirements.txt
 ```
+
+## Desktop shortcut to Malachi
+* Run each of the commands below in order in the terminal window.  This will setup a script called ```RunMalachi.sh``` on your desktop to start the Malachi server.
+
+```
+touch ~/Desktop/RunMalachi.sh
+```
+
+```
+echo '#!/bin/sh' >> ~/Desktop/RunMalachi.sh && echo 'cd ~/Malachi' >> ~/Desktop/RunMalachi.sh && echo 'python Malachi.py' >> ~/Desktop/RunMalachi.sh
+```
+
+```
+chmod 755 ~/Desktop/RunMalachi.sh
+```
+
+* You can now close the terminal window.
+
+## Running Malachi
+* Double click ```RunMalachi.sh``` on your desktop to start the Malachi server.
+* Open your web browser of choice and go to ```localhost:8000/app``` to use the Malachi app.
