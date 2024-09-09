@@ -36,7 +36,7 @@ exec "$SHELL"
 ```
 
 ## Installing Python 3.12.5
-* Run each of the commands below in order in the terminal window.  The first one may take some time to complete.
+* Run each of the commands below in order in the terminal window.  The first and last ones may take some time to complete.
 
 ```
 pyenv install 3.12.5
@@ -44,4 +44,8 @@ pyenv install 3.12.5
 
 ```
 cd ~/Malachi && pyenv local 3.12.5
+```
+
+```
+python -m pip install -r https://raw.githubusercontent.com/crossroadchurch/malachi/master/mac_requirements.txt
 ```
