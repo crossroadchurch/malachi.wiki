@@ -1,10 +1,10 @@
 > [!NOTE]
 > During this guide there will be several commands that need to be run in a terminal window.
 >
-> To quickly copy a command, click on the copy icon that appears on the right hand side of the code block.  Then paste it into the terminal window using <kbd>&#8984;</kbd>+<kbd>V</kbd> and press <kbd>Enter</kbd> to run it.
+> To quickly copy a command, click on the copy icon that appears on the right hand side of the code block.  Then paste it into the terminal window using <kbd>Command &#8984;</kbd>+<kbd>V</kbd> and press <kbd>Enter</kbd> to run it.
 
 ## Download and extract Malachi
-* Press <kbd>&#8984;</kbd>+<kbd>Space</kbd> to bring up the Spotlight search window.  Type <code>terminal</code> and press <kbd>Enter</kbd> to open a terminal window.
+* Press <kbd>Command &#8984;</kbd>+<kbd>Space</kbd> to bring up the Spotlight search window.  Type <code>terminal</code> and press <kbd>Enter</kbd> to open a terminal window.
 * Run the following command which will install Malachi in your home directory (specifically, in `~/Malachi`):
 
 ```
