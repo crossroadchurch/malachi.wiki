@@ -3,7 +3,7 @@ Normally Malachi can be automatically updated from within the app.  However ther
 > [!NOTE]
 > During this guide there will be several commands that need to be run in a terminal window.
 >
-> To quickly copy a command, click on the copy icon that appears on the right hand side of the code block.  Then paste it into the terminal window using <kbd>Command &#8984;</kbd>+<kbd>V</kbd> and press <kbd>Enter</kbd> to run it.
+> To quickly copy a command, click on the copy icon that appears on the right hand side of the code block.  You can then paste it into the terminal window and press <kbd>Enter</kbd> to run it.
 
 ## Windows
 <details><summary><i>Show details</i></summary>
