@@ -24,10 +24,14 @@
 * Click on `New` to start a new, empty service plan.  If you have made changes to the current service plan you will be given the option to save them before proceeding.
 
 * Click on `Load` to load a saved service.  If you have made changes to the current service plan you will be given the option to save them before proceeding.  A list of saved services will then be displayed:
-
-  ![image](https://github.com/user-attachments/assets/37a925aa-457a-4b15-b5bf-383482d73a2a)
+ 
+  ![image](https://github.com/user-attachments/assets/e8980596-0077-4f4c-b487-f4ccaa091c87)
 
   * Select the correct service by clicking on its name and then click `Load`.
+
+  * To import a service that has been exported from another computer, click on `Import`.  This will bring up a file chooser window - find and select the service and then click on `Open`.  The service will be imported into Malachi and added to the list of services.  You will not be able to select and load the service until it has finished copying - the spinner next to its name will disappear once it is ready to be selected.
+    
+    ![image](https://github.com/user-attachments/assets/47d7ac38-e8d3-4c19-afdd-95dbb381cdc4)
 
 * Click on `Save` to save the current service plan.  If this is the first time that you have saved this service plan then you will be prompted to give it a filename.
 
