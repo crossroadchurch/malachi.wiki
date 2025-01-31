@@ -269,19 +269,19 @@
 
 ## Adding a presentation to the service
 
-* The presentation will need to be placed in the `presentations` folder in the main Malachi folder.  All formats that can be opened by LibreOffice Impress are supported (`.ppt`, `.pptx` and `.odp`).
+* Malachi supports presentations that can be opened by LibreOffice Impress (`.ppt`, `.pptx`, `.odp` and `.ppsx`).
 
 * Click on the presentation icon to access the Presentations tab:
 
   ![image](https://github.com/user-attachments/assets/85ef81d5-1f68-4d3f-bc84-e070f60e3c3e)
 
-* Find the presentation file in the list of presentations and click on the `+` button next to it to add it to the service plan.
+* To import a presentation from a USB drive or somewhere on your computer into Malachi, click on the `Import presentation` button.  This will bring up a file chooser window - find and select the presentation and then click on `Open`.  The presentation will be copied into Malachi and added to the list of presentations.
+
+  ![image](https://github.com/user-attachments/assets/2e896330-a9e6-442e-80b9-63c2cb5d3313)
+
+* Find the presentation file in the list of presentations and click on the `+` button next to it to add it to the service plan.  If the presentation is still being imported, the `+` button will not be displayed; the list will automatically refresh itself when the import has completed.
 
   ![image](https://user-images.githubusercontent.com/13667773/210251443-ac5b1dec-90f6-4225-8a21-92c96252c7c0.png)
-
-* If you have copied the presentation to the `presentations` folder after starting Malachi you will need to click the refresh button to make it show up in the list of presentations.
-
-  ![image](https://user-images.githubusercontent.com/13667773/210251610-60c30fd1-8304-4911-8d81-be5445233344.png)
 
 * After adding a presentation to the service plan a confirmation message will briefly appear in the bottom left of your screen.
 
@@ -305,19 +305,19 @@
 
 ## Adding a video to the service
 
-* The video will need to be placed in the `videos` folder in the main Malachi folder.  The following video formats are supported: `.mpg`, `.mp4` and `.mov`.
+* Malachi supports the following videos formats: `.mpg`, `.mp4` and `.mov`.
 
 * Click on the video icon to access the Videos tab:
 
   ![image](https://github.com/user-attachments/assets/231b802c-cea9-4753-8422-7e247d6c6ce8)
 
-* Find the video in the list of videos and click on the `+` button next to it to add it to the service plan.
+* To import a video from a USB drive or somewhere on your computer into Malachi, click on the `Import video` button.  This will bring up a file chooser window - find and select the video and then click on `Open`.  The video will be copied into Malachi and added to the list of videos.
+  
+  ![image](https://github.com/user-attachments/assets/f9db7d25-3360-4673-a464-1ff0a55e697e)
+
+* Find the video in the list of videos and click on the `+` button next to it to add it to the service plan.  If the video is still being imported, the `+` button will not be displayed; the list will automatically refresh itself when the import has completed.
 
   ![image](https://user-images.githubusercontent.com/13667773/210253562-615ef202-860c-49b7-8efa-64a70b86c903.png)
-
-* If you have copied the video to the `videos` folder after starting Malachi you will need to click the refresh button to make it show up in the list of videos.
-
-  ![image](https://user-images.githubusercontent.com/13667773/210251610-60c30fd1-8304-4911-8d81-be5445233344.png)
 
 * After adding a video to the service plan a confirmation message will briefly appear in the bottom left of your screen.
 
@@ -345,19 +345,19 @@ Please note that if you have opted to use a still image as the background for ei
 
 ## Using a looped video background
 
-* The looped video will need to be placed in the `loops` folder in the main Malachi folder.  The following video formats are supported: `.mpg`, `.mp4` and `.mov`.
+* Malachi supports the following video formats for looped videos: `.mpg`, `.mp4` and `.mov`.
 
 * Click on the picture icon to access the Loops and Backgrounds tab:
 
   ![image](https://github.com/user-attachments/assets/77fbbb48-d3d5-44d6-9413-ace26d251b72)
 
-* Click the `+` button next to the looped video that you want to start.  This choice is not saved with a service, so will need to be done each time Malachi is started.
+* To import a looped video from a USB drive or somewhere on your computer into Malachi, click on the `Import loop` button.  This will bring up a file chooser window - find and select the video and then click on `Open`.  The video will be copied into Malachi and added to the list of loops.
+
+  ![image](https://github.com/user-attachments/assets/91696776-02d9-4175-b4b0-b9de2388f0a9)
+
+* Click the `+` button next to the looped video that you want to start.  This choice is not saved with a service, so will need to be done each time Malachi is started.  If the video is still being imported, the `+` button will not be displayed; the list will automatically refresh itself when the import has completed.
 
   ![image](https://user-images.githubusercontent.com/13667773/210438787-aaa63eb2-0a61-40af-9186-c81be57fdc94.png)
-
-* If you have copied the looped video to the `loops` folder after starting Malachi you will need to click the refresh button to make it show up in the list of looped videos.
-
-  ![image](https://user-images.githubusercontent.com/13667773/210251610-60c30fd1-8304-4911-8d81-be5445233344.png)
 
 * To cancel a running loop, click the `Clear loop` button:
 
@@ -365,11 +365,15 @@ Please note that if you have opted to use a still image as the background for ei
 
 ## Using a still image background
 
-* The image will need to be placed in the `backgrounds` folder in the main Malachi folder.  The following image formats are supported: `.jpg` and `.png`.
+* Malachi supports the following image formats: `.jpg` and `.png`.
 
 * Click on the picture icon to access the Loops and Backgrounds tab:
 
   ![image](https://github.com/user-attachments/assets/ec1bfb87-0490-4ceb-b35f-18411e203b0b)
+
+* To import an image from a USB drive or somewhere on your computer into Malachi, click on the `Import background` button.  This will bring up a file chooser window - find and select the image and then click on `Open`.  The image will be copied into Malachi and added to the list of backgrounds.
+
+  ![image](https://github.com/user-attachments/assets/efa94eb8-cd4e-4f4a-ac04-32ca6b6bf410)
 
 * Click on the musical notes icon next to an image to make it the background image for songs, and the book icon next to an image to make it the background image for Bible passages.
 
@@ -378,10 +382,6 @@ Please note that if you have opted to use a still image as the background for ei
 * The chosen background images will be shown at the top of the Backgrounds section. These choices will be saved and do not need to be re-chosen each time Malachi is started. To cancel the chosen background image for songs or Bible passages, click on the `-` sign next to Songs or Bible, as appropriate.
 
   ![image](https://user-images.githubusercontent.com/13667773/210441440-beb2e4a6-b541-4910-b913-2f75b98cb6d9.png)
-
-* If you have copied the image to the `backgrounds` folder after starting Malachi you will need to click the refresh button to make it show up in the list of images.
-
-  ![image](https://user-images.githubusercontent.com/13667773/210251610-60c30fd1-8304-4911-8d81-be5445233344.png)
 
 ***
 
