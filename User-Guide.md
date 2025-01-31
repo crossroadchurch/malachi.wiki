@@ -39,11 +39,7 @@
 
   ![image](https://user-images.githubusercontent.com/13667773/210261572-891cf43e-eff3-4f5f-abe7-961d100d7237.png)
 
-* If you want to use the service plan on a different computer then you will need to export it by clicking the `Export` button.  You will be prompted to enter a filename (the `.zip` file extension will be added automatically).
-
-  ![image](https://user-images.githubusercontent.com/13667773/210261625-e8526f04-a0a0-4d21-b0e2-e5516788e6d6.png)
-
-  * The exported service plan will be saved in the `services` folder in the main Malachi folder and will have a `.zip` file extension. Copy this file to the corresponding `services` folder on the other computer. You can then open it using the `Load` button.
+* If you want to use the service plan on a different computer then you will need to export it by clicking the `Export` button.  This will bring up a file chooser window where you can choose where to save the service (for example, onto a USB stick) and enter a filename for the service (the `.zip` file extension will be added automatically).
 
 </details>
 
@@ -153,19 +149,21 @@
 ## Adding audio to songs
 <details><summary><i>Show details</i></summary>
 
-* An audio file can be attached to a song in Malachi.  First you will need to place the audio file (mp3 format only) in the `audio` folder in the main Malachi folder.
+* An audio file (mp3 format only) can be attached to a song in Malachi.
 
 * Open the Songs tab and search for the song.  Click on the Edit button to open the Edit Song screen.
 
   ![image](https://user-images.githubusercontent.com/13667773/210232606-208fbb9c-e9f8-414d-95a1-3d3d87dea075.png)
 
-* Click on the `+` button in the Audio section of the screen:
+* Click on the `+` button in the Audio section of the screen to bring up the list of recordings.  
 
-  ![image](https://github.com/user-attachments/assets/e155fa0a-6977-43b6-831e-812dd196dfcf)
+  ![image](https://github.com/user-attachments/assets/6feefe18-f6d8-466b-95cf-bc37df48fff3)
 
-* All audio files in the `audio` folder will be displayed in this list. Select the correct recording by clicking on its name and then click `Attach`.
+* Select the correct recording by clicking on its name and then click `Attach`.
 
-  ![image](https://github.com/user-attachments/assets/8144cec1-c7ff-4a0e-9f0a-2598e2c445d9)
+  ![image](https://github.com/user-attachments/assets/58210d99-9a23-49db-b857-4dfb0e1d6b0d)
+
+  * To import an audio file from a USB drive or somewhere on your computer into Malachi, click on the `Import` button.  This will bring up a file chooser window - find and select the MP3 file and then click on `Open`.  The MP3 file will be copied into Malachi and added to the list of recordings.   You will not be able to select and attach the recording until it has finished copying - the spinner next to its name will disappear once it is ready to be selected.
 
 * The Audio section is now updated to show the attached audio recording. You can unattach the audio file by clicking the `-` button.
 
@@ -217,7 +215,7 @@
 
   ![image](https://user-images.githubusercontent.com/13667773/210246866-0bfdbc0d-6b22-4378-ad6b-a233dd015e7d.png)
 
-* _Alternatively you can search for all occurrances of a particular word or phrase by changing the search type from_ `Ref` _to_ `Text` _below the search box._
+* _Alternatively you can search for all occurrences of a particular word or phrase by changing the search type from_ `Ref` _to_ `Text` _below the search box._
 
   ![image](https://user-images.githubusercontent.com/13667773/210247006-e41b8030-bf0b-4d24-8794-1d15602da34f.png)
 
