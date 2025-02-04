@@ -25,7 +25,7 @@
 
 * Click on `Load` to load a saved service.  If you have made changes to the current service plan you will be given the option to save them before proceeding.  A list of saved services will then be displayed:
  
-  ![image](https://github.com/user-attachments/assets/e8980596-0077-4f4c-b487-f4ccaa091c87)
+  ![image](https://github.com/user-attachments/assets/f0502337-9131-4c04-8591-53f58b27916e)
 
   * Select the correct service by clicking on its name and then click `Load`.
 
@@ -33,11 +33,11 @@
     
     ![image](https://github.com/user-attachments/assets/47d7ac38-e8d3-4c19-afdd-95dbb381cdc4)
 
-* Click on `Save` to save the current service plan.  If this is the first time that you have saved this service plan then you will be prompted to give it a filename.
+* Click on `Save` to save the current service plan.  If this is the first time that you have saved this service plan then you will be prompted to give it a name.
 
-* Click on `Save as` to save the current service plan with a new filename.  You will be prompted to enter a filename (the `.json` file extension will be added automatically).
+* Click on `Save as` to save the current service plan with a new name.  You will be prompted to enter a name:
 
-  ![image](https://user-images.githubusercontent.com/13667773/210261572-891cf43e-eff3-4f5f-abe7-961d100d7237.png)
+  ![image](https://github.com/user-attachments/assets/023b9491-6770-4e74-83a9-ac6a3a00c4ae)
 
 * If you want to use the service plan on a different computer then you will need to export it by clicking the `Export` button.  This will bring up a file chooser window where you can choose where to save the service (for example, onto a USB stick) and enter a filename for the service (the `.zip` file extension will be added automatically).
 
@@ -103,7 +103,7 @@
 
 * You can edit the song's name, author and copyright information using the text boxes on the left hand side of the screen.
 
-  ![image](https://github.com/user-attachments/assets/8ab4b9a3-2231-4d66-b427-1e88dde783b2)
+  ![image](https://github.com/user-attachments/assets/61da0fc9-14e5-49f8-9a9a-ba5df133dcf5)
 
 * You can edit the song's lyrics in the large text box on the right of the screen:
   * Different sections of the song, such as verses and choruses can be specified by starting them with a tag in angle brackets, such as `<C1>`.
