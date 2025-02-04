@@ -29,9 +29,9 @@
 
   * Select the correct service by clicking on its name and then click `Load`.
 
-  * To import a service that has been exported from another computer, click on `Import`.  This will bring up a file chooser window - find and select the service and then click on `Open`.  The service will be imported into Malachi and added to the list of services.  You will not be able to select and load the service until it has finished copying - the spinner next to its name will disappear once it is ready to be selected.
-    
-    ![image](https://github.com/user-attachments/assets/47d7ac38-e8d3-4c19-afdd-95dbb381cdc4)
+  * To import a service that has been exported from another computer, click on `Import`.  This will bring up a file chooser window - find and select the service and then click on `Open`.  The service and all media that it includes will be imported into Malachi and the service will be added to the list of services.  You will not be able to select and load the service until it has finished copying, indicated when the "Importing service" message (shown below) is replaced by the name of the service.
+        
+  ![image](https://github.com/user-attachments/assets/b758bf73-79eb-46d2-b584-161082a4cbcd)
 
 * Click on `Save` to save the current service plan.  If this is the first time that you have saved this service plan then you will be prompted to give it a name.
 
@@ -39,7 +39,7 @@
 
   ![image](https://github.com/user-attachments/assets/023b9491-6770-4e74-83a9-ac6a3a00c4ae)
 
-* If you want to use the service plan on a different computer then you will need to export it by clicking the `Export` button.  This will bring up a file chooser window where you can choose where to save the service (for example, onto a USB stick) and enter a filename for the service (the `.zip` file extension will be added automatically).
+* If you want to use the service plan on a different computer then you will need to export it by clicking the `Export` button.  This will bring up a file chooser window where you can choose where to save the service (for example, onto a USB stick) and enter a filename for the service (the `.zip` file extension will be added automatically).  This zip file will include the service plan and all media used in the service (videos, presentations and audio recordings).
 
 </details>
 
