@@ -29,7 +29,7 @@
 
   * Select the correct service by clicking on its name and then click `Load`.
 
-  * To import a service that has been exported from another computer, click on `Import`.  This will bring up a file chooser window - find and select the service and then click on `Open`.  The service and all media that it includes will be imported into Malachi and the service will be added to the list of services.  You will not be able to select and load the service until it has finished copying, indicated when the "Importing service" message (shown below) is replaced by the name of the service.
+  * To import a service that has been exported from another computer, click on `Import`.  This will bring up a file chooser window - find and select the service and then click on `Open`.  The service and all media (presentations, videos and audio) that it uses will be imported into Malachi and the service will be added to the list of services.  You will not be able to select and load the service until it has finished copying, indicated when the "Importing service" message (shown below) is replaced by the name of the service.
         
   ![image](https://github.com/user-attachments/assets/b758bf73-79eb-46d2-b584-161082a4cbcd)
 
