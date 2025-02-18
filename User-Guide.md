@@ -4,13 +4,13 @@
 
 * Click on the list icon to access the Service Plan tab, which is the default view when you start Malachi:
 
-  ![image](https://github.com/user-attachments/assets/0f9cd33e-2a06-47eb-bcfb-51f8c33e83d3)
+  ![image](https://github.com/user-attachments/assets/cf49b966-9697-425c-8a2b-ee8af9fcb0bd)
 
 * The service plan is listed on the right hand side of the page.  Initially it is empty but you can add [songs](https://github.com/crossroadchurch/malachi/wiki/User-Guide#adding-a-song-to-the-service), [Bible passages](https://github.com/crossroadchurch/malachi/wiki/User-Guide#adding-a-passage-to-the-service), [presentations](https://github.com/crossroadchurch/malachi/wiki/User-Guide#adding-a-presentation-to-the-service) and [videos](https://github.com/crossroadchurch/malachi/wiki/User-Guide#adding-a-video-to-the-service) to it.
 
 * The active service item (song, Bible passage etc) is indicated by a yellow highlight in the service plan list.  To change the active service item, click on the <code>&larr;</code> to the left of its name, or double click on its name.  You can also move up and down through the service plan by using the `Page Up` and `Page Down` keys on your keyboard.
 
-  ![image](https://user-images.githubusercontent.com/13667773/210255788-0a8938a1-786f-42f5-93d3-a12f795c500a.png)
+  ![image](https://github.com/user-attachments/assets/11a21278-80f6-4b35-83db-1f876b39dae3)
 
 * You can reorder the service plan by clicking and dragging the items around the list, and you can remove an item from the service plan by clicking the `-` arrow to the right of its name.
 
@@ -19,25 +19,25 @@
 
 * Use the buttons above the service plan to save and load service plans:
 
-  ![image](https://user-images.githubusercontent.com/13667773/210260630-70f3852b-f5f4-403e-9569-ab9041361fcc.png)
+  ![image](https://github.com/user-attachments/assets/936e0c3b-efbd-4c73-bf29-6744b86cd193)
 
 * Click on `New` to start a new, empty service plan.  If you have made changes to the current service plan you will be given the option to save them before proceeding.
 
 * Click on `Load` to load a saved service.  If you have made changes to the current service plan you will be given the option to save them before proceeding.  A list of saved services will then be displayed:
  
-  ![image](https://github.com/user-attachments/assets/f0502337-9131-4c04-8591-53f58b27916e)
+  ![image](https://github.com/user-attachments/assets/4da6ed14-3689-439a-bebb-71fa22c75861)
 
   * Select the correct service by clicking on its name and then click `Load`.
 
   * To import a service that has been exported from another computer, click on `Import`.  This will bring up a file chooser window - find and select the service and then click on `Open`.  The service and all media (presentations, videos and audio) that it uses will be imported into Malachi and the service will be added to the list of services.  You will not be able to select and load the service until it has finished copying, indicated when the "Importing service" message (shown below) is replaced by the name of the service.
         
-  ![image](https://github.com/user-attachments/assets/b758bf73-79eb-46d2-b584-161082a4cbcd)
+  ![image](https://github.com/user-attachments/assets/6de38b8e-3098-470f-a0e9-eeba4876badc)
 
 * Click on `Save` to save the current service plan.  If this is the first time that you have saved this service plan then you will be prompted to give it a name.
 
 * Click on `Save as` to save the current service plan with a new name.  You will be prompted to enter a name:
 
-  ![image](https://github.com/user-attachments/assets/023b9491-6770-4e74-83a9-ac6a3a00c4ae)
+  ![image](https://github.com/user-attachments/assets/859ea959-11ec-4927-949a-84e7b2ed8c0b)
 
 * If you want to use the service plan on a different computer then you will need to export it by clicking the `Export` button.  This will bring up a file chooser window where you can choose where to save the service (for example, onto a USB stick) and enter a filename for the service (the `.zip` file extension will be added automatically).  This zip file will include the service plan and all media used in the service (videos, presentations and audio recordings).
 
@@ -48,11 +48,11 @@
 
   * A pre-service countdown can be displayed using the controls found below the service plan.  
 
-  ![image](https://user-images.githubusercontent.com/13667773/210261829-8ef1c068-48f3-4fac-a4b4-0c9cc6824379.png)
+  ![image](https://github.com/user-attachments/assets/de51f54c-7cee-4f97-ab90-2457cadf6999)
 
   * Enter an end time for the countdown into the box and then press the `Start countdown to:` button to begin the countdown. The countdown will only be displayed if the screen is toggled off. You can either click on the `Screen OFF|ON` toggle or press the `T` button on your keyboard to turn the screen off.
 
-  ![image](https://user-images.githubusercontent.com/13667773/210262314-8498d63b-b2fb-4ad5-91f5-8810035ade8b.png)
+  ![image](https://github.com/user-attachments/assets/2062bd9c-3f72-4918-a6a8-0c994b1a15f3)
 
   * The countdown will automatically disappear when it reaches zero, but you can stop it early by clicking the `Cancel countdown` button.
 
