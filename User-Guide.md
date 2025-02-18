@@ -310,35 +310,35 @@
 
 * Click on the video icon to access the Videos tab:
 
-  ![image](https://github.com/user-attachments/assets/231b802c-cea9-4753-8422-7e247d6c6ce8)
+  ![image](https://github.com/user-attachments/assets/1c5d41a9-753b-49f1-8330-00c22e729650)
 
 * To import a video from a USB drive or somewhere on your computer into Malachi, click on the `Import video` button.  This will bring up a file chooser window - find and select the video and then click on `Open`.  The video will be copied into Malachi and added to the list of videos.
   
-  ![image](https://github.com/user-attachments/assets/f9db7d25-3360-4673-a464-1ff0a55e697e)
+  ![image](https://github.com/user-attachments/assets/4f95dec0-4f41-4965-b39f-7798c8cd27cd)
 
 * Find the video in the list of videos and click on the `+` button next to it to add it to the service plan.  If the video is still being imported, the `+` button will not be displayed; the list will automatically refresh itself when the import has completed.
 
-  ![image](https://user-images.githubusercontent.com/13667773/210253562-615ef202-860c-49b7-8efa-64a70b86c903.png)
+  ![image](https://github.com/user-attachments/assets/388e0821-06f3-4291-a50d-eb52eb5cb75b)
 
 * After adding a video to the service plan a confirmation message will briefly appear in the bottom left of your screen.
 
-  ![image](https://user-images.githubusercontent.com/13667773/210253607-23445e5b-f6f2-45bd-853e-f47ca2d23ba4.png)
+  ![image](https://github.com/user-attachments/assets/81cb6908-f257-4847-a964-dccfc70e5500)
 
 ## Showing a video
 
 * Make the video the active service item by clicking the <code>&larr;</code> button next to it in the service plan.
 
-  ![image](https://user-images.githubusercontent.com/13667773/210253653-f2ff8a9e-9f42-4f8d-ab6c-e9fd5a0a3f67.png)
+  ![image](https://github.com/user-attachments/assets/66fb1a46-989e-4ed0-8306-1b0177fa6025)
 
 * Click on the play button on the left of the screen to start playback of the video.  The bar below the play button shows the progress of the playback and the total duration of the video is listed below this.
 
-  ![image](https://user-images.githubusercontent.com/13667773/210253959-e41bc0b8-50f1-4239-a839-a5daf54a6b68.png)
+  ![image](https://github.com/user-attachments/assets/e7d4695a-4dcd-4303-bc37-822f7d69ef3b)
 
 * At the end of the video, press the Stop button to remove the video from the screen.  If you had a loop running before the video and it does not restart automatically, you can press the `Restore loop` button to restart it manually.
 
 ***
 
-# Loops and backgrounds
+# Backgrounds
 
 The main screen in Malachi can either be blank, have a looped video background, or a still image background.  
 
@@ -348,41 +348,41 @@ Please note that if you have opted to use a still image as the background for ei
 
 * Malachi supports the following video formats for looped videos: `.mpg`, `.mp4` and `.mov`.
 
-* Click on the picture icon to access the Loops and Backgrounds tab:
+* Click on the picture icon to access the Backgrounds tab:
 
-  ![image](https://github.com/user-attachments/assets/77fbbb48-d3d5-44d6-9413-ace26d251b72)
+  ![image](https://github.com/user-attachments/assets/702b6e9c-b25a-4dcc-aaa1-93b611555c76)
 
 * To import a looped video from a USB drive or somewhere on your computer into Malachi, click on the `Import loop` button.  This will bring up a file chooser window - find and select the video and then click on `Open`.  The video will be copied into Malachi and added to the list of loops.
 
-  ![image](https://github.com/user-attachments/assets/91696776-02d9-4175-b4b0-b9de2388f0a9)
+  ![image](https://github.com/user-attachments/assets/54bc6187-acd2-4f38-902c-a41887870907)
 
 * Click the `+` button next to the looped video that you want to start.  This choice is not saved with a service, so will need to be done each time Malachi is started.  If the video is still being imported, the `+` button will not be displayed; the list will automatically refresh itself when the import has completed.
 
-  ![image](https://user-images.githubusercontent.com/13667773/210438787-aaa63eb2-0a61-40af-9186-c81be57fdc94.png)
+  ![image](https://github.com/user-attachments/assets/df26edbb-1223-4f82-b9b5-0a14129e7cd0)
 
 * To cancel a running loop, click the `Clear loop` button:
 
-  ![image](https://user-images.githubusercontent.com/13667773/210438893-b7799e22-e83a-42ed-a380-afc48949c701.png)
+  ![image](https://github.com/user-attachments/assets/7f3b2abf-0a54-4ef3-976c-c952108e612c)
 
 ## Using a still image background
 
 * Malachi supports the following image formats: `.jpg` and `.png`.
 
-* Click on the picture icon to access the Loops and Backgrounds tab:
+* Click on the picture icon to access the Backgrounds tab:
 
-  ![image](https://github.com/user-attachments/assets/ec1bfb87-0490-4ceb-b35f-18411e203b0b)
+  ![image](https://github.com/user-attachments/assets/d4494101-51c7-4bf6-a255-183dd8f7dd60)
 
 * To import an image from a USB drive or somewhere on your computer into Malachi, click on the `Import background` button.  This will bring up a file chooser window - find and select the image and then click on `Open`.  The image will be copied into Malachi and added to the list of backgrounds.
 
-  ![image](https://github.com/user-attachments/assets/efa94eb8-cd4e-4f4a-ac04-32ca6b6bf410)
+  ![image](https://github.com/user-attachments/assets/e3e28b4d-4e22-411e-930e-e396748b918e)
 
 * Click on the musical notes icon next to an image to make it the background image for songs, and the book icon next to an image to make it the background image for Bible passages.
 
-  ![image](https://user-images.githubusercontent.com/13667773/210440700-5990fb6f-fd0e-4759-9f92-7d004faa2c2a.png)
+  ![image](https://github.com/user-attachments/assets/d4a28fbd-9945-44b0-b6f2-c2d596e629b2)
 
 * The chosen background images will be shown at the top of the Backgrounds section. These choices will be saved and do not need to be re-chosen each time Malachi is started. To cancel the chosen background image for songs or Bible passages, click on the `-` sign next to Songs or Bible, as appropriate.
 
-  ![image](https://user-images.githubusercontent.com/13667773/210441440-beb2e4a6-b541-4910-b913-2f75b98cb6d9.png)
+  ![image](https://github.com/user-attachments/assets/d8d69129-4dde-4c9c-a800-6ba1d8010158)
 
 ***
 
@@ -390,11 +390,11 @@ Please note that if you have opted to use a still image as the background for ei
 
 * Click on the gears icon to access the Settings tab:
 
-  ![image](https://github.com/user-attachments/assets/70637fc9-544c-4fe7-bb49-32964ee5ba20)
+  ![image](https://github.com/user-attachments/assets/12936ab2-e73e-4aa0-8669-35bf012b25db)
 
 * Click on the three dots next to the settings section that you want to expand:
 
-  ![image](https://github.com/user-attachments/assets/eab5c613-d888-44d1-9e70-92c19fc0217a)
+  ![image](https://github.com/user-attachments/assets/f1b38a24-ba64-40ae-b9f1-059a15e7f2f8)
 
 ## Main area
 
@@ -408,7 +408,7 @@ This contains settings related to how Songs and Bible passages (without parallel
   * **Top margin** - measured in terms of the available screen height - minimum 0%, maximum 25%.
   * **Song and Bible text colour** - drag the sliders to adjust the red, green and blue components of the colour - the resulting colour will be displayed in the box on the right.  Click on `Save colour` when you are happy with the colour.
   
-    ![image](https://github.com/user-attachments/assets/ee84a340-d8c7-4f94-b381-dd468c5d9402)
+    ![image](https://github.com/user-attachments/assets/587ff111-e743-4d7d-b1ce-f5d0eacf9f41)
 
   * **Text outline** - the available options are `Drop shadow`, `Outlined` or `None`.
 
@@ -481,18 +481,18 @@ See [Deleting a song](https://github.com/crossroadchurch/malachi/wiki/User-Guide
 
 * On startup, Malachi checks to see whether an update is available.  If so, the Update tab will be present and can be accessed by clicking on the update icon:
 
-  ![image](https://github.com/user-attachments/assets/2504c968-5934-457f-adb2-2b76a7d16724)
+  ![image](https://github.com/user-attachments/assets/dc990444-4045-4b21-8fdd-ebdef752a703)
 
 * Before updating save your service and then click on the `Update Malachi` button.
 
-  ![image](https://github.com/user-attachments/assets/2a9bd26f-7a76-4ec8-968e-952ddace0320)
+  ![image](https://github.com/user-attachments/assets/1b7cf238-ca6c-441d-80ca-471b43bb8ac9)
 
 * Depending on the speed of your computer and internet connection it may take a few minutes to complete the update process.  Whilst Malachi is updating the red _Connection refused_ message will pop up at bottom left.
 
-  ![image](https://github.com/user-attachments/assets/d1921749-0b97-44df-bfe7-32ef34111906)
+  ![image](https://github.com/user-attachments/assets/3a7b7556-3737-4b8f-b78e-8bf5addfecde)
 
 * Once the update is complete the green _Connected to Malachi_ server message will pop up at bottom left.
 
-  ![image](https://github.com/user-attachments/assets/a8ded8d4-dee6-4ec4-bd8c-b15fc7293009)
+  ![image](https://github.com/user-attachments/assets/28725b33-ed99-409e-b245-4ca0812f0a20)
 
 * To complete the update and make sure that your browser is using the latest version of the app, refresh it by pressing `Ctrl` + `Shift` + `R`.
