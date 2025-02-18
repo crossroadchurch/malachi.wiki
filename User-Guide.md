@@ -208,41 +208,41 @@
 
 * Click on the book icon to access the Bible tab:
 
-  ![image](https://github.com/user-attachments/assets/2cc2fcf0-164f-4027-bbe6-14ab44038069)
+  ![image](https://github.com/user-attachments/assets/1cd76b0e-221c-4eac-a7ac-821334dee887)
 
 * Enter the Bible reference in the search box, click on the version of the Bible that you want to use and then click on `Search` to locate the passage.
 
-  ![image](https://user-images.githubusercontent.com/13667773/210246866-0bfdbc0d-6b22-4378-ad6b-a233dd015e7d.png)
+  ![image](https://github.com/user-attachments/assets/778bafea-75a1-473f-8f67-25f5a3d438a1)
 
 * _Alternatively you can search for all occurrences of a particular word or phrase by changing the search type from_ `Ref` _to_ `Text` _below the search box._
 
-  ![image](https://user-images.githubusercontent.com/13667773/210247006-e41b8030-bf0b-4d24-8794-1d15602da34f.png)
+  ![image](https://github.com/user-attachments/assets/01c69edb-f60f-45a7-a634-68dc66635601)
 
 * All the verses that match your search will be listed below the search box.  You can add them to the service by clicking `Add to service`.
 
-  ![image](https://user-images.githubusercontent.com/13667773/210247725-d81ecaad-262a-480e-8d30-1bf9cae937c9.png)
+  ![image](https://github.com/user-attachments/assets/d2c8686d-cfef-4570-bdd5-2ec99b8222ac)
 
 * You can toggle which verses are included by clicking on them - only those verses with a blue background will be added to the service when you click `Add to service`.  You can also use the `Select all` and `Select none` buttons to control which verses are selected.
 
-  ![image](https://github.com/user-attachments/assets/e60cf988-c30e-4c66-9691-376d00816810)
+  ![image](https://github.com/user-attachments/assets/efc3a6fb-38cb-4e61-b78a-d826471808bf)
 
 * After adding a passage to the service plan a confirmation message will briefly appear in the bottom left of your screen.
 
-  ![image](https://user-images.githubusercontent.com/13667773/210248136-1cd6ab80-d828-4802-a2b6-51acfedd16d9.png)
+  ![image](https://github.com/user-attachments/assets/852efc0c-52ac-4219-b8f1-c04555e2a343)
 
 ## Showing a Bible passage
 
 * Make the passage the active service item by clicking the <code>&larr;</code> button next to it in the service plan.
 
-  ![image](https://user-images.githubusercontent.com/13667773/210256857-7c6de9eb-489e-4f4c-a405-9271cc354045.png)
+  ![image](https://github.com/user-attachments/assets/fb14cef0-aa0c-4a2c-8841-a953e0063b05)
 
 * Turn on the screen on, if needed, by clicking the `Screen OFF|ON` toggle or pressing the `T` key on your keyboard.
 
-  ![image](https://user-images.githubusercontent.com/13667773/210256474-4065cd24-613f-46ef-b005-2185547215ca.png)
+  ![image](https://github.com/user-attachments/assets/76aba7fe-ae44-457f-b02a-ff7633a24394)
 
 * The active slide is indicated by a yellow highlight in the list of slides.  To move through the passage's slides, use the <code>&uarr;</code> and <code>&darr;</code> arrow keys on your keyboard.  You can also click on a slide in the list of slides to make it the new active slide. If Malachi doesn't respond to the arrow keys then click on the active slide in the slide list, and subsequent key presses will work.
 
-  ![image](https://user-images.githubusercontent.com/13667773/210256944-6119810a-a597-46e9-8a20-90923c8cbd61.png)
+  ![image](https://github.com/user-attachments/assets/aa5f78b1-c095-4418-bf9a-251df32f4827)
 
 ## Versions and parallel versions
 
@@ -250,15 +250,15 @@
 
 * To change the Bible version used for a passage in your service plan, first make it the active service item by clicking the <code>&#8592;</code> button next to it in the service plan.
 
-  ![image](https://user-images.githubusercontent.com/13667773/210249376-20771979-3091-4cab-89f2-81b34d5dba19.png)
+  ![image](https://github.com/user-attachments/assets/31facc5f-2bbc-4462-9fe2-136d4368c4d5)
 
 * Use the Primary version buttons located above the passage (on the left of the screen) to pick the version used for the passage.  It may take Malachi a moment to update the passage to use the new version.
 
-  ![image](https://user-images.githubusercontent.com/13667773/210249603-0180b77b-cf1e-42a6-8f60-8e5972b5bd88.png)
+  ![image](https://github.com/user-attachments/assets/5cc75d52-618a-43ff-83f7-fe50a645930d)
 
 * You can also add a parallel version of the Bible to the current passage by using the Parallel version buttons.  It may take Malachi a moment to add the parallel version to the passage.  The reference of the passage will update to show the two versions of the passage being displayed.
 
-  ![image](https://user-images.githubusercontent.com/13667773/210249866-f917f86a-aec4-4a38-97c2-929b0f722f86.png)
+  ![image](https://github.com/user-attachments/assets/048d92a8-326b-4621-a3af-a1c2d8b28288)
 
 * To remove a parallel version, simply click on the selected parallel version button again to unselect it.
 
@@ -274,29 +274,29 @@
 
 * Click on the presentation icon to access the Presentations tab:
 
-  ![image](https://github.com/user-attachments/assets/85ef81d5-1f68-4d3f-bc84-e070f60e3c3e)
+  ![image](https://github.com/user-attachments/assets/cf5e0839-2703-4501-b8a3-8f630c3062ac)
 
 * To import a presentation from a USB drive or somewhere on your computer into Malachi, click on the `Import presentation` button.  This will bring up a file chooser window - find and select the presentation and then click on `Open`.  The presentation will be copied into Malachi and added to the list of presentations.
 
-  ![image](https://github.com/user-attachments/assets/2e896330-a9e6-442e-80b9-63c2cb5d3313)
+  ![image](https://github.com/user-attachments/assets/55dea0c0-0315-491c-a8a3-72d93e52a065)
 
 * Find the presentation file in the list of presentations and click on the `+` button next to it to add it to the service plan.  If the presentation is still being imported, the `+` button will not be displayed; the list will automatically refresh itself when the import has completed.
 
-  ![image](https://user-images.githubusercontent.com/13667773/210251443-ac5b1dec-90f6-4225-8a21-92c96252c7c0.png)
+  ![image](https://github.com/user-attachments/assets/83bc3a6b-41e0-4436-867d-fbdd87d5f61b)
 
 * After adding a presentation to the service plan a confirmation message will briefly appear in the bottom left of your screen.
 
-  ![image](https://user-images.githubusercontent.com/13667773/210251737-28668a2f-94f4-456e-9b44-666e74c2d959.png)
+  ![image](https://github.com/user-attachments/assets/3e795056-a39c-4fe3-8a4a-78c2552617e0)
 
 ## Showing a presentation
 
 * Make the presentation the active service item by clicking the <code>&larr;</code> button next to it in the service plan.
 
-  ![image](https://user-images.githubusercontent.com/13667773/210252171-26712d8f-64e9-491c-b2c3-e8802b23b06d.png)
+  ![image](https://github.com/user-attachments/assets/8e1238e1-8d42-4a4a-bf04-1cb372507a71)
 
 * Click on the play button on the left of the screen.  This will start the presentation in the presenter view of LibreOffice Impress.
 
-  ![image](https://user-images.githubusercontent.com/13667773/210252303-bea33f74-2212-44ef-9844-80db4d2ed028.png)
+  ![image](https://github.com/user-attachments/assets/98439ae3-7e63-4e88-9590-d5d961cec199)
 
 * Press the `Esc` key on your keyboard to exit the LibreOffice Impress presenter view and return to Malachi.  If you had a loop running before you can restart it by pressing the `Restore loop` button.
 
