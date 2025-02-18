@@ -65,33 +65,33 @@
 ## Adding a song to the service
 * Click on the musical notes icon to access the Songs tab:
 
-  ![image](https://github.com/user-attachments/assets/fad79774-d293-4ffb-9582-c9d9310831db)
+  ![image](https://github.com/user-attachments/assets/4ce7f0a6-fdef-4e91-affa-7dbad1cc130b)
 
 * Enter all or part of the song's title in the search box.  Press Enter or click `Search` to find all songs that match your search terms.  You can also search using some of the song's lyrics.
 
-  ![image](https://user-images.githubusercontent.com/13667773/210229673-422169e1-7555-4dd0-8fbe-1a7d38e3cc3f.png)
+  ![image](https://github.com/user-attachments/assets/e3b15471-139e-4898-be68-7f549344b2ac)
 
 * Locate the song that you want to add in the results list and click on the `+` button to add it to the service plan.  If you want to check the lyrics of the song before adding it to the service then click on the Edit button (to the left of the Plus button).  This will open the Edit song screen (see next section for more details).
 
-  ![image](https://user-images.githubusercontent.com/13667773/210230033-48d6b6a7-e2ad-4041-95ee-8fe5c422b3b4.png)
+  ![image](https://github.com/user-attachments/assets/58ba5e88-0df8-49e5-b18f-81f29adc7fc6)
 
 * After adding a song to the service plan a confirmation message will briefly appear in the bottom left of your screen.
 
-  ![image](https://user-images.githubusercontent.com/13667773/210230131-d24fc9df-8342-48bb-b6a2-ff100fe360fa.png)
+  ![image](https://github.com/user-attachments/assets/28951aed-a751-492b-a709-565d29d9b1f8)
 
 ## Showing a song
 
 * Make the song the active service item by clicking the <code>&larr;</code> button next to it in the service plan.
 
-  ![image](https://user-images.githubusercontent.com/13667773/210256095-8c6f12c6-e67b-46d4-b9c7-cd868998af75.png)
+  ![image](https://github.com/user-attachments/assets/ccd37a26-bcf4-46d4-a9f4-9adbc09876ee)
 
 * Turn on the screen on, if needed, by clicking the `Screen OFF|ON` toggle or pressing the `T` key on your keyboard.
 
-  ![image](https://user-images.githubusercontent.com/13667773/210256474-4065cd24-613f-46ef-b005-2185547215ca.png)
+  ![image](https://github.com/user-attachments/assets/a9bb8f44-2650-40f0-8dde-3a00ac8e369d)
 
 * The active slide is indicated by a yellow highlight in the list of slides.  To move through the song's slides, use the <code>&uarr;</code> and <code>&darr;</code> arrow keys on your keyboard.  You can also click on a slide in the list of slides to make it the new active slide. If Malachi doesn't respond to the arrow keys then click on the active slide in the slide list, and subsequent key presses will work.
 
-  ![image](https://user-images.githubusercontent.com/13667773/210256692-761f494c-defd-4405-9bb1-92d56d1503ee.png)
+  ![image](https://github.com/user-attachments/assets/7eda336d-c8e9-4e23-a13b-e5a3c50f8c5a)
 
 
 ## Editing a song
@@ -99,39 +99,38 @@
 
 * Open the Songs tab and search for the song that you want to edit.  Click on the Edit song button (next to the `+` button) to open the Edit Song screen.
 
-  ![image](https://user-images.githubusercontent.com/13667773/210230510-05af1392-7e93-4fac-8c58-9492f8da0162.png)
+  ![image](https://github.com/user-attachments/assets/29aa6e7c-d379-44c2-950a-24e254c14a0e)
 
 * You can edit the song's name, author and copyright information using the text boxes on the left hand side of the screen.
 
-  ![image](https://github.com/user-attachments/assets/61da0fc9-14e5-49f8-9a9a-ba5df133dcf5)
+  ![image](https://github.com/user-attachments/assets/57a43f5c-07fe-4ea7-8dc2-c0feaa96720d)
 
 * You can edit the song's lyrics in the large text box on the right of the screen:
   * Different sections of the song, such as verses and choruses can be specified by starting them with a tag in angle brackets, such as `<C1>`.
   * Malachi will automatically split the song into slides, but if you want to place a manual slide break then use a `[br]` tag on a line by itself.
   * Chords can be added to a song by placing them on the line above the corresponding lyrics. Make sure to finish the line with an `@`.  You can use `#`, if required, to pad out the lyrics so that they line up with the chords.
 
-  ![image](https://user-images.githubusercontent.com/13667773/210231386-d98f5d8b-db86-45ce-a5e2-ec9116920ac9.png)
+  ![image](https://github.com/user-attachments/assets/8aac9b48-029f-4948-aaee-6250aede2219)
 
 * Use the Verse order box to specify the running order for the song, using the section tags that you used in the song's lyrics:
   
-  ![image](https://github.com/user-attachments/assets/685d15e3-daff-4e92-9aa3-9f80b565ff4c)
+  ![image](https://github.com/user-attachments/assets/fea7bfb7-addb-4bfe-8839-64695aa0b74e)
 
 * If you have added chords to the song you will also need to specify the song's key:
 
-  ![image](https://github.com/user-attachments/assets/66ee2a4f-9330-483f-b1d2-ee97e32e3e69)
+  ![image](https://github.com/user-attachments/assets/320e6b49-a593-4f14-81f2-d653bb66a6ff)
 
 * The transpose buttons can be used to transpose the song into a new key.  Each button press moves the song up or down by one semitone.  The transposed key will be displayed between the two buttons:
 
-  ![image](https://github.com/user-attachments/assets/e897485b-ce36-4cce-a496-c0b46cd2b02a)
+  ![image](https://github.com/user-attachments/assets/f2a237fa-8aa8-43e5-a14c-1714225d3288)
 
 * Musical fills, such as intros and outros, can be specified in the fills box.  One fill, containing only chords, should be placed on each line - there is no need to finish the line with an `@`.  Fills can be used in the song's verse order in the same way as other song sections by inserting the fill number, remembering the `:` at the start (e.g. `V1` `:1` `C1`).
   
-  ![image](https://github.com/user-attachments/assets/6f79a872-b739-4be2-b19a-88f9109328bc)
-
+  ![image](https://github.com/user-attachments/assets/d80930e8-50c7-41d9-8ae0-4bf9b29038ef)
 
 * When you have finished editing the song, click on the `Save` button to save your changes and return to the main Malachi screen.  Alternatively, click `Cancel` to close the Edit Song screen without saving your changes.
 
-  ![image](https://user-images.githubusercontent.com/13667773/210232046-7f80f3a0-d404-492b-8e1b-0440ae5ddd84.png)
+  ![image](https://github.com/user-attachments/assets/9677a9ca-155c-4790-992f-82e3e1c59341)
 
 </details>
 
@@ -140,7 +139,7 @@
 
 * Open the songs tab and click on the `Create song` button:
   
-  ![image](https://user-images.githubusercontent.com/13667773/211147047-1c6cc7fb-143d-48f8-91a1-96c718246319.png)
+  ![image](https://github.com/user-attachments/assets/fa83a722-683b-499a-a92c-e8bc000fa564)
 
 * Enter the song's information into the Create Song screen that appears (refer to the previous section for details of what information can be added) and click `Save` when you have finished.  At a minimum you should add the song's name, lyrics and verse order.
 
@@ -153,25 +152,25 @@
 
 * Open the Songs tab and search for the song.  Click on the Edit button to open the Edit Song screen.
 
-  ![image](https://user-images.githubusercontent.com/13667773/210232606-208fbb9c-e9f8-414d-95a1-3d3d87dea075.png)
+  ![image](https://github.com/user-attachments/assets/240f74d0-8276-42d7-a698-f9e9280f6811)
 
 * Click on the `+` button in the Audio section of the screen to bring up the list of recordings.  
 
-  ![image](https://github.com/user-attachments/assets/6feefe18-f6d8-466b-95cf-bc37df48fff3)
+  ![image](https://github.com/user-attachments/assets/e2433c9c-78ec-42c1-8063-0ae0453d96b6)
 
 * Select the correct recording by clicking on its name and then click `Attach`.
 
-  ![image](https://github.com/user-attachments/assets/58210d99-9a23-49db-b857-4dfb0e1d6b0d)
+  ![image](https://github.com/user-attachments/assets/7f56412d-71ba-40f9-b0cb-8286bd0db9b2)
 
   * To import an audio file from a USB drive or somewhere on your computer into Malachi, click on the `Import` button.  This will bring up a file chooser window - find and select the MP3 file and then click on `Open`.  The MP3 file will be copied into Malachi and added to the list of recordings.   You will not be able to select and attach the recording until it has finished copying - the spinner next to its name will disappear once it is ready to be selected.
 
 * The Audio section is now updated to show the attached audio recording. You can unattach the audio file by clicking the `-` button.
 
-  ![image](https://github.com/user-attachments/assets/9f794726-a402-4e1c-9fa4-ace42339b7c1)
+  ![image](https://github.com/user-attachments/assets/ee3aa53d-642a-4bde-9bf7-bce57b85faf6)
 
 * When you display the song in the service some audio controls will be added above the song lyrics.  These can be used to play, pause and stop the audio recording.
 
-  ![image](https://user-images.githubusercontent.com/13667773/210233704-8cca7bd1-c832-4c2a-84a0-67b324bfee26.png)
+  ![image](https://github.com/user-attachments/assets/c24e2ba2-e78e-4139-865c-12f523e07c07)
 </details>
 
 ## Deleting a song
@@ -179,25 +178,25 @@
 
 * Open the Songs tab and search for the song.  Click on the Edit button to open the Edit Song screen.
 
-  ![image](https://github.com/user-attachments/assets/f6b19167-9ebe-4553-a61e-8e40dd73bb2b)
+  ![image](https://github.com/user-attachments/assets/90ffe0cc-718c-45f8-9ada-6e96bc021f12)
 
 * Click the `Delete song` button at bottom left, and then click `Delete` on the confirmation message that appears.
 
-  ![image](https://github.com/user-attachments/assets/40c2c569-0799-49a6-8c19-18d3203be7ba)
+  ![image](https://github.com/user-attachments/assets/25343397-5449-4faa-8ceb-8c11d12bdeb7)
 
 * Songs that are deleted will be placed in the Song Recycle Bin.  This can be accessed by going to the Settings tab and then clicking on the three dots next to `Song Recycle Bin`.
   
-  ![image](https://github.com/user-attachments/assets/56c87906-62b2-4000-a4fd-48692b70a45b)
+  ![image](https://github.com/user-attachments/assets/fc97e2ad-42d4-458d-b921-94365ddb24d5)
 
-  ![image](https://github.com/user-attachments/assets/3be61896-2447-47fe-aa16-eff15048d3eb)
+  ![image](https://github.com/user-attachments/assets/18ca58d4-c2b5-4112-887a-8d4d23f6ff84)
 
 * A song that has been deleted by mistake can be undeleted by clicking on the undo arrow to the right of its name.
 
-  ![image](https://github.com/user-attachments/assets/2ad6beca-5362-4bfe-bba8-9bf261a77abd)
+  ![image](https://github.com/user-attachments/assets/9a42e7c9-b35b-45f2-baec-fec78f2667ed)
 
 * The song recycle bin can be permanently emptied by clicking on the `Empty Song Recycle Bin` button, and then choosing `Empty Bin` on the confirmation message that appears.  This action cannot be reversed.
 
-  ![image](https://github.com/user-attachments/assets/fd48f853-5289-4942-801a-a02bbdc49610)
+  ![image](https://github.com/user-attachments/assets/e261c53d-d8d2-4270-95f7-84eb7ae1697e)
 
 </details>
 
